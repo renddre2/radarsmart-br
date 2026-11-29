@@ -1,40 +1,40 @@
 [
   {
-    "id": "motorola-458-1903",
-    "slug": "motorola-edge-pro-5g-256gb-motorola-458",
-    "canonicalKey": "motorola-edge-pro-5g-256gb-novo",
-    "title": "Smartphone Motorola Edge 70 Pro 5G 256GB",
+    "id": "fastshop-159261-169349",
+    "slug": "motorola-signature-5g-tela-512gb-fastshop-159261",
+    "canonicalKey": "motorola-signature-5g-tela-512gb-novo",
+    "title": "Smartphone Motorola Signature 5G Preto, Tela 6,8\", 512GB, 12GB RAM + 12GB RAM Boost e Câmera Tripla de 50MP",
     "brand": "Motorola",
-    "storeKey": "motorola",
-    "storeName": "Motorola Oficial",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
     "condition": "novo",
     "isBundle": false,
-    "price": 3499,
-    "listPrice": 3776.67,
-    "effectivePrice": 3149.1,
-    "discountPct": 17,
-    "priceBand": "2200-4000",
+    "price": 5318.09,
+    "listPrice": 7049,
+    "effectivePrice": 4999,
+    "discountPct": 29,
+    "priceBand": "acima-4000",
     "availableQuantity": 0,
-    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/180734/1000X1000PX_01.png?v=639172308165630000",
-    "originalUrl": "https://www.motorola.com.br/smartphone-motorola-edge-70-pro-5g-256gb/p",
-    "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-edge-70-pro-5g-256gb/p",
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5651781/0_64fbddc9-f47f-4017-a056-80e0c3861891.jpeg.jpg?v=639264826046300000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-5g-preto--tela-6-8---512gb--12gb-ram---12gb-ram-boost-e-camera-tripla-de-50mp-mrpbab0024pto_prd/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-5g-preto--tela-6-8---512gb--12gb-ram---12gb-ram-boost-e-camera-tripla-de-50mp-mrpbab0024pto_prd/p",
     "monetizedProgram": "direto-sem-tag",
     "isDirectlyMonetized": false,
     "comparisonLinks": [
       {
-        "storeId": "motorola",
-        "storeLabel": "Motorola Oficial (Oferta Verificada)",
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
         "program": "direto-sem-tag",
-        "url": "https://www.motorola.com.br/smartphone-motorola-edge-70-pro-5g-256gb/p",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-signature-5g-preto--tela-6-8---512gb--12gb-ram---12gb-ram-boost-e-camera-tripla-de-50mp-mrpbab0024pto_prd/p",
         "monetized": false,
         "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 3149,10"
+        "note": "Preço auditado: R$ 4999,00"
       },
       {
         "storeId": "amazon",
         "storeLabel": "Amazon Brasil",
         "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Edge%20Pro%205G%20256GB",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Signature%205G%20%2C%20Tela%20512GB",
         "monetized": false,
         "estimatedCommissionPct": "1%–3%",
         "note": "Comparar preço e entrega Prime"
@@ -43,7 +43,7 @@
         "storeId": "magalu",
         "storeLabel": "Magalu (Parceiro)",
         "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Edge%20Pro%205G%20256GB/",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Signature%205G%20%2C%20Tela%20512GB/",
         "monetized": false,
         "estimatedCommissionPct": "4%–6%",
         "note": "Retira na loja / garantia nacional"
@@ -52,7 +52,7 @@
         "storeId": "mercadolivre",
         "storeLabel": "Mercado Livre",
         "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-edge-pro-5g-256gb",
+        "url": "https://lista.mercadolivre.com.br/motorola-signature-5g-%2C-tela-512gb",
         "monetized": false,
         "estimatedCommissionPct": "2%–4%",
         "note": "Entrega Full em capitais"
@@ -61,7 +61,7 @@
         "storeId": "shopee",
         "storeLabel": "Shopee Lojas Oficiais",
         "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Edge%20Pro%205G%20256GB",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Signature%205G%20%2C%20Tela%20512GB",
         "monetized": false,
         "estimatedCommissionPct": "2%–10%",
         "note": "Cupons de plataforma e lojas oficiais"
@@ -70,60 +70,625 @@
         "storeId": "kabum",
         "storeLabel": "KaBuM! (via Awin)",
         "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-edge-pro-5g-256gb",
+        "url": "https://www.kabum.com.br/busca/motorola-signature-5g-%2C-tela-512gb",
         "monetized": false,
         "estimatedCommissionPct": "2%–4%",
         "note": "Desconto no Pix em hardware/smartphones"
       }
     ],
     "specs": {
-      "canonicalModel": "Motorola Edge Pro 5G",
+      "canonicalModel": "Motorola Signature 5G , Tela",
+      "storageGb": 512,
+      "ramGb": 12,
+      "has5g": true,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Octa-Core",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 26
+    },
+    "priceStats": {
+      "minObservedPrice": 4999,
+      "maxObservedPrice": 4999,
+      "avgObservedPrice": 4999,
+      "observationsCount": 3,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 29,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 87,
+    "scoreBreakdown": {
+      "technical": 26,
+      "discount": 30,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Motorola Signature 5G , Tela (512 GB) por R$ 4.999,00 atinge Score 87/100 (Menor preço observado no histórico).",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
+        "512 GB com 12 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Signature 5G , Tela vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 4.999,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 4.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 4.999,00 e a média é R$ 4.999,00. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "motorola-496-2010",
+    "replacementSlug": "motorola-signature-5g-256gb-256gb-motorola-496"
+  },
+  {
+    "id": "bemol-178561-178561",
+    "slug": "apple-iphone-pro-max-nova-geracao-512gb-bemol-178561",
+    "canonicalKey": "apple-iphone-pro-max-nova-geracao-512gb-novo",
+    "title": "Apple iPhone 18 Pro Max 512GB Prateado",
+    "brand": "Apple",
+    "storeKey": "bemol",
+    "storeName": "Bemol",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 12799,
+    "listPrice": 14499,
+    "effectivePrice": 12799,
+    "discountPct": 12,
+    "priceBand": "acima-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/663484/416580.jpg?v=639259314486100000",
+    "originalUrl": "https://www.bemol.com.br/apple-iphone-18-pro-max-512gb-prateado/p",
+    "monetizedUrl": "https://www.bemol.com.br/apple-iphone-18-pro-max-512gb-prateado/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "bemol",
+        "storeLabel": "Bemol (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.bemol.com.br/apple-iphone-18-pro-max-512gb-prateado/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 12799,00"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20512GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-pro-max-(nova-gera%C3%A7%C3%A3o)-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-pro-max-(nova-gera%C3%A7%C3%A3o)-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone Pro Max (Nova Geração)",
+      "storageGb": 512,
+      "ramGb": 12,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,9\" OLED ProMotion 120Hz",
+      "batteryMah": 4800,
+      "cameraSummary": "48MP Tripla Pro + Teleobjetiva",
+      "chipset": "Apple A-Series Pro",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 35
+    },
+    "priceStats": {
+      "minObservedPrice": 12799,
+      "maxObservedPrice": 14499,
+      "avgObservedPrice": 13365.67,
+      "observationsCount": 11,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 12,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 80,
+    "scoreBreakdown": {
+      "technical": 35,
+      "discount": 16,
+      "trust": 17,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Apple iPhone Pro Max (Nova Geração) (512 GB) por R$ 12.799,00 atinge Score 80/100 (Menor preço observado no histórico).",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "pros": [
+        "Tela 6,9\" OLED ProMotion 120Hz aliada a Apple A-Series Pro",
+        "512 GB com 12 GB de RAM e bateria de 4800 mAh",
+        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone Pro Max (Nova Geração) vendido na Bemol é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 12.799,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 12.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 12.799,00 e a média é R$ 13.365,67. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "bemol-178563-178563",
+    "replacementSlug": "apple-iphone-pro-max-nova-geracao-512gb-bemol-178563"
+  },
+  {
+    "id": "fastshop-152340-162114",
+    "slug": "motorola-moto-g-entrada-256gb-fastshop-152340",
+    "canonicalKey": "motorola-moto-g-entrada-256gb-novo",
+    "title": "Smartphone Motorola G17 Tela 6,7” 256GB 4G Câmera 50MP Roxo",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1162.17,
+    "listPrice": 1526.56,
+    "effectivePrice": 1069.2,
+    "discountPct": 30,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/4092641/17708415919573.jpg?v=639070395727000000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-roxo-152340/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-roxo-152340/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-roxo-152340/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1069,20"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 256,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 19
+    },
+    "priceStats": {
+      "minObservedPrice": 1039.84,
+      "maxObservedPrice": 1299,
+      "avgObservedPrice": 1134.71,
+      "observationsCount": 42,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 30,
+      "priceAlertLabel": "Desconto verificado de 30%"
+    },
+    "opportunityScore": 79,
+    "scoreBreakdown": {
+      "technical": 23,
+      "discount": 25,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Motorola Moto G Entrada (256 GB) por R$ 1.069,20 atinge Score 79/100 (Desconto verificado de 30%).",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.069,20 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.069,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.039,84 e a média é R$ 1.134,71. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "fastshop-198015-208732",
+    "replacementSlug": "motorola-moto-g-entrada-256gb-fastshop-198015"
+  },
+  {
+    "id": "trocafone-63849-25801",
+    "slug": "apple-iphone-11-128gb-128gb-trocafone-63849",
+    "canonicalKey": "apple-iphone-11-128gb-128gb-recondicionado",
+    "title": "iPhone 11 128GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1319,
+    "listPrice": 1619,
+    "effectivePrice": 1121.15,
+    "discountPct": 31,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/437794/smpapl0022bran-p.jpg?v=639015755778200000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-11-128gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-11-128gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-11-128gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 1121,15"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2011%20128GB%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2011%20128GB%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-11-128gb-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2011%20128GB%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-11-128gb-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone 11 128GB",
+      "storageGb": 128,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 1094.77,
+      "maxObservedPrice": 1160.72,
+      "avgObservedPrice": 1134.34,
+      "observationsCount": 5,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 31,
+      "priceAlertLabel": "Desconto verificado de 31%"
+    },
+    "opportunityScore": 75,
+    "scoreBreakdown": {
+      "technical": 24,
+      "discount": 25,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone 11 128GB (128 GB) sai a R$ 1.121,15 com desconto verificado de 31%.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "128 GB e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone 11 128GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 1.121,15 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.121,15 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.094,77 e a média é R$ 1.134,34. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "trocafone-63860-26084",
+    "replacementSlug": "apple-iphone-12-64gb-64gb-trocafone-63860"
+  },
+  {
+    "id": "bemol-178565-178565",
+    "slug": "apple-iphone-pro-nova-geracao-256gb-bemol-178565",
+    "canonicalKey": "apple-iphone-pro-nova-geracao-256gb-novo",
+    "title": "Apple iPhone 18 Pro 256GB Prateado",
+    "brand": "Apple",
+    "storeKey": "bemol",
+    "storeName": "Bemol",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 10799,
+    "listPrice": 11999,
+    "effectivePrice": 10799,
+    "discountPct": 10,
+    "priceBand": "acima-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/663528/416664.jpg?v=639259315634330000",
+    "originalUrl": "https://www.bemol.com.br/apple-iphone-18-pro-256gb-prateado/p",
+    "monetizedUrl": "https://www.bemol.com.br/apple-iphone-18-pro-256gb-prateado/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "bemol",
+        "storeLabel": "Bemol (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.bemol.com.br/apple-iphone-18-pro-256gb-prateado/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 10799,00"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20Pro%20(Nova%20Gera%C3%A7%C3%A3o)%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20Pro%20(Nova%20Gera%C3%A7%C3%A3o)%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-pro-(nova-gera%C3%A7%C3%A3o)-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20Pro%20(Nova%20Gera%C3%A7%C3%A3o)%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-pro-(nova-gera%C3%A7%C3%A3o)-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone Pro (Nova Geração)",
       "storageGb": 256,
       "ramGb": 12,
       "has5g": true,
       "hasNfc": true,
-      "screenSummary": "6,7\" pOLED 144Hz Pantone",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP OIS Sony LYTIA + Tele",
-      "chipset": "Snapdragon / Dimensity Pro",
-      "os": "Android",
+      "screenSummary": "6,3\" OLED ProMotion 120Hz",
+      "batteryMah": 3700,
+      "cameraSummary": "48MP Tripla Pro",
+      "chipset": "Apple A-Series Pro",
+      "os": "iOS",
       "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 33
+      "baseTechnicalScore": 35
     },
     "priceStats": {
-      "minObservedPrice": 3149.1,
-      "maxObservedPrice": 3149.1,
-      "avgObservedPrice": 3149.1,
-      "observationsCount": 10,
+      "minObservedPrice": 10421.5,
+      "maxObservedPrice": 11999,
+      "avgObservedPrice": 11023.72,
+      "observationsCount": 12,
       "suspiciousListPrice": false,
-      "verifiedDiscountPct": 17,
-      "priceAlertLabel": "Menor preço observado no histórico"
+      "verifiedDiscountPct": 10,
+      "priceAlertLabel": "Preço em linha com o varejo"
     },
-    "opportunityScore": 89,
+    "opportunityScore": 73,
     "scoreBreakdown": {
       "technical": 35,
-      "discount": 20,
-      "trust": 20,
-      "commercial": 14
+      "discount": 9,
+      "trust": 17,
+      "commercial": 12
     },
     "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Edge Pro 5G (256 GB) por R$ 3.149,10 atinge Score 89/100 (Menor preço observado no histórico).",
-      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "verdict": "Opção sólida verificada em Bemol: Apple iPhone Pro (Nova Geração) (256 GB) sai a R$ 10.799,00 com preço em linha com o varejo.",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
       "pros": [
-        "Tela 6,7\" pOLED 144Hz Pantone aliada a Snapdragon / Dimensity Pro",
-        "256 GB com 12 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal",
+        "Tela 6,3\" OLED ProMotion 120Hz aliada a Apple A-Series Pro",
+        "256 GB com 12 GB de RAM e bateria de 3700 mAh",
+        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
         "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
       ],
       "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
       "faqs": [
         {
-          "question": "O Motorola Edge Pro 5G vendido na Motorola Oficial é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+          "question": "O Apple iPhone Pro (Nova Geração) vendido na Bemol é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
         },
         {
-          "question": "O preço de R$ 3.149,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.149,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 07:56 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "question": "O preço de R$ 10.799,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 10.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -131,52 +696,52 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 3.149,10 e a média é R$ 3.149,10. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 10.421,50 e a média é R$ 11.023,72. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "expired",
-    "observedAt": "2026-11-28T07:56:28.529Z",
-    "expiredAt": "2026-11-28T20:12:19.420Z",
-    "replacementOfferId": "motorola-412-1798",
-    "replacementSlug": "motorola-edge-5g-256gb-motorola-412"
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "bemol-178566-178566",
+    "replacementSlug": "apple-iphone-pro-nova-geracao-256gb-bemol-178566"
   },
   {
-    "id": "motorola-369-1707",
-    "slug": "motorola-moto-g75-g77-g86-5g-256gb-motorola-369",
-    "canonicalKey": "motorola-moto-g75-g77-g86-5g-256gb-novo",
-    "title": "Smartphone Motorola Moto g86 5G 256GB",
+    "id": "fastshop-199557-210374",
+    "slug": "motorola-moto-g-entrada-128gb-fastshop-199557",
+    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
+    "title": "Smartphone Motorola Moto g06 4G Tela 6,9” 128GB Câmera 50MP Verde",
     "brand": "Motorola",
-    "storeKey": "motorola",
-    "storeName": "Motorola Oficial",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
     "condition": "novo",
     "isBundle": false,
-    "price": 1999,
-    "listPrice": 2221.11,
-    "effectivePrice": 1799.1,
-    "discountPct": 19,
-    "priceBand": "1200-2200",
+    "price": 932.17,
+    "listPrice": 1025.39,
+    "effectivePrice": 857.6,
+    "discountPct": 16,
+    "priceBand": "ate-1200",
     "availableQuantity": 0,
-    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/174409/frente-atras-smartphone-moto-g86-grafite.png?v=638870871964670000",
-    "originalUrl": "https://www.motorola.com.br/smartphone-moto-g86-5g-256gb/p",
-    "monetizedUrl": "https://www.motorola.com.br/smartphone-moto-g86-5g-256gb/p",
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5791640/17948206025402.jpg?v=639305300707070000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69”-128gb-camera-50mp-verde-199557/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69”-128gb-camera-50mp-verde-199557/p",
     "monetizedProgram": "direto-sem-tag",
     "isDirectlyMonetized": false,
     "comparisonLinks": [
       {
-        "storeId": "motorola",
-        "storeLabel": "Motorola Oficial (Oferta Verificada)",
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
         "program": "direto-sem-tag",
-        "url": "https://www.motorola.com.br/smartphone-moto-g86-5g-256gb/p",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69”-128gb-camera-50mp-verde-199557/p",
         "monetized": false,
         "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1799,10"
+        "note": "Preço auditado: R$ 857,60"
       },
       {
         "storeId": "amazon",
         "storeLabel": "Amazon Brasil",
         "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G75%2FG77%2FG86%205G%20256GB",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
         "monetized": false,
         "estimatedCommissionPct": "1%–3%",
         "note": "Comparar preço e entrega Prime"
@@ -185,7 +750,7 @@
         "storeId": "magalu",
         "storeLabel": "Magalu (Parceiro)",
         "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G75%2FG77%2FG86%205G%20256GB/",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
         "monetized": false,
         "estimatedCommissionPct": "4%–6%",
         "note": "Retira na loja / garantia nacional"
@@ -194,7 +759,7 @@
         "storeId": "mercadolivre",
         "storeLabel": "Mercado Livre",
         "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g75%2Fg77%2Fg86-5g-256gb",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
         "monetized": false,
         "estimatedCommissionPct": "2%–4%",
         "note": "Entrega Full em capitais"
@@ -203,7 +768,7 @@
         "storeId": "shopee",
         "storeLabel": "Shopee Lojas Oficiais",
         "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G75%2FG77%2FG86%205G%20256GB",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
         "monetized": false,
         "estimatedCommissionPct": "2%–10%",
         "note": "Cupons de plataforma e lojas oficiais"
@@ -212,76 +777,216 @@
         "storeId": "kabum",
         "storeLabel": "KaBuM! (via Awin)",
         "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g75%2Fg77%2Fg86-5g-256gb",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
         "monetized": false,
         "estimatedCommissionPct": "2%–4%",
         "note": "Desconto no Pix em hardware/smartphones"
       }
     ],
     "specs": {
-      "canonicalModel": "Motorola Moto G75/G77/G86 5G",
-      "storageGb": 256,
-      "ramGb": 8,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\"–6,8\" AMOLED/IPS 120Hz",
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
       "batteryMah": 5000,
-      "cameraSummary": "50MP–108MP OIS",
-      "chipset": "Snapdragon 6 Gen / Dimensity 5G",
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
       "os": "Android",
       "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 28
+      "baseTechnicalScore": 17
     },
     "priceStats": {
-      "minObservedPrice": 1799.1,
-      "maxObservedPrice": 2199,
-      "avgObservedPrice": 2082.87,
-      "observationsCount": 32,
+      "minObservedPrice": 759.9,
+      "maxObservedPrice": 1021.62,
+      "avgObservedPrice": 892.92,
+      "observationsCount": 42,
       "suspiciousListPrice": false,
-      "verifiedDiscountPct": 19,
-      "priceAlertLabel": "Menor preço observado no histórico"
+      "verifiedDiscountPct": 16,
+      "priceAlertLabel": "Preço em linha com o varejo"
     },
-    "opportunityScore": 88,
+    "opportunityScore": 66,
     "scoreBreakdown": {
-      "technical": 32,
-      "discount": 22,
-      "trust": 20,
-      "commercial": 14
+      "technical": 21,
+      "discount": 14,
+      "trust": 19,
+      "commercial": 12
     },
     "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Moto G75/G77/G86 5G (256 GB) por R$ 1.799,10 atinge Score 88/100 (Menor preço observado no histórico).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (128 GB) sai a R$ 857,60 com preço em linha com o varejo.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
       "pros": [
-        "Tela 6,7\"–6,8\" AMOLED/IPS 120Hz aliada a Snapdragon 6 Gen / Dimensity 5G",
-        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
       ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
       "faqs": [
         {
-          "question": "O Motorola Moto G75/G77/G86 5G vendido na Motorola Oficial é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
         },
         {
-          "question": "O preço de R$ 1.799,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.799,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 07:56 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "question": "O preço de R$ 857,60 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 857,60 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.799,10 e a média é R$ 2.082,87. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 759,90 e a média é R$ 892,92. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "expired",
-    "observedAt": "2026-11-28T07:56:28.529Z",
-    "expiredAt": "2026-11-28T20:12:19.420Z",
-    "replacementOfferId": "fastshop-198017-208734",
-    "replacementSlug": "motorola-moto-g75-g77-g86-5g-256gb-fastshop-198017"
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "motorola-407-1788",
+    "replacementSlug": "motorola-moto-g-entrada-128gb-motorola-407"
+  },
+  {
+    "id": "trocafone-91601-66684",
+    "slug": "apple-iphone-x-prateado-std-trocafone-91601",
+    "canonicalKey": "apple-iphone-x-prateado-std-recondicionado",
+    "title": "iPhone X Prateado",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1233,
+    "listPrice": 1233,
+    "effectivePrice": 1109.7,
+    "discountPct": 10,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/404012/image-f4c0e55779ef42d495672a2e962d7487.jpg?v=638780855827300000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 1109,70"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20X%20Prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20X%20Prateado/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-x-prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20X%20Prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-x-prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone X Prateado",
+      "storageGb": null,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 979.2,
+      "maxObservedPrice": 1109.7,
+      "avgObservedPrice": 1022.7,
+      "observationsCount": 4,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 10,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 59,
+    "scoreBreakdown": {
+      "technical": 24,
+      "discount": 9,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone X Prateado (armazenamento padrão) sai a R$ 1.109,70 com preço em linha com o varejo.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "armazenamento padrão e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone X Prateado vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 1.109,70 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.109,70 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 20:12 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 979,20 e a média é R$ 1.022,70. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-11-28T20:12:19.420Z",
+    "expiredAt": "2026-11-29T07:36:34.206Z",
+    "replacementOfferId": "trocafone-63860-26084",
+    "replacementSlug": "apple-iphone-12-64gb-64gb-trocafone-63860"
   },
   {
     "id": "angeloni-715935-1532854",
@@ -422,8 +1127,8 @@
     "status": "expired",
     "observedAt": "2026-11-28T07:56:28.529Z",
     "expiredAt": "2026-11-28T20:12:19.420Z",
-    "replacementOfferId": "fastshop-198017-208734",
-    "replacementSlug": "motorola-moto-g75-g77-g86-5g-256gb-fastshop-198017"
+    "replacementOfferId": "motorola-369-1707",
+    "replacementSlug": "motorola-moto-g75-g77-g86-5g-256gb-motorola-369"
   },
   {
     "id": "angeloni-716988-1533903",
@@ -564,8 +1269,8 @@
     "status": "expired",
     "observedAt": "2026-11-28T07:56:28.529Z",
     "expiredAt": "2026-11-28T20:12:19.420Z",
-    "replacementOfferId": "bemol-178565-178565",
-    "replacementSlug": "apple-iphone-pro-nova-geracao-256gb-bemol-178565"
+    "replacementOfferId": "bemol-178566-178566",
+    "replacementSlug": "apple-iphone-pro-nova-geracao-256gb-bemol-178566"
   },
   {
     "id": "bemol-137872-137872",
@@ -709,147 +1414,6 @@
     "replacementSlug": "samsung-galaxy-a06-a07-256gb-bemol-137873"
   },
   {
-    "id": "fastshop-139100-147809",
-    "slug": "motorola-moto-g-entrada-128gb-fastshop-139100",
-    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
-    "title": "Smartphone Motorola Moto g06 4G Tela 6,9 128GB Câmera 50MP Laranja",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 932.17,
-    "listPrice": 1191.95,
-    "effectivePrice": 857.6,
-    "discountPct": 28,
-    "priceBand": "ate-1200",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/3990837/17707320076125.jpg?v=639063288701300000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69-128gb-camera-50mp-laranja-139100/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69-128gb-camera-50mp-laranja-139100/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69-128gb-camera-50mp-laranja-139100/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 857,60"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G Entrada",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP IA",
-      "chipset": "MediaTek Helio G81/G99",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 17
-    },
-    "priceStats": {
-      "minObservedPrice": 759.9,
-      "maxObservedPrice": 1021.62,
-      "avgObservedPrice": 892.24,
-      "observationsCount": 38,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 28,
-      "priceAlertLabel": "Desconto verificado de 28%"
-    },
-    "opportunityScore": 77,
-    "scoreBreakdown": {
-      "technical": 21,
-      "discount": 25,
-      "trust": 19,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (128 GB) sai a R$ 857,60 com desconto verificado de 28%.",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
-        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 857,60 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 857,60 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-28 07:56 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 759,90 e a média é R$ 892,24. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-11-28T07:56:28.529Z",
-    "expiredAt": "2026-11-28T20:12:19.420Z",
-    "replacementOfferId": "motorola-407-1788",
-    "replacementSlug": "motorola-moto-g-entrada-128gb-motorola-407"
-  },
-  {
     "id": "trocafone-63890-26714",
     "slug": "apple-iphone-se-2020-64gb-64gb-trocafone-63890",
     "canonicalKey": "apple-iphone-se-2020-64gb-64gb-recondicionado",
@@ -987,8 +1551,8 @@
     "status": "expired",
     "observedAt": "2026-11-28T07:56:28.529Z",
     "expiredAt": "2026-11-28T20:12:19.420Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63895-26813",
+    "replacementSlug": "apple-iphone-xr-64gb-64gb-trocafone-63895"
   },
   {
     "id": "fastshop-159535-169618",
@@ -1270,8 +1834,8 @@
     "status": "expired",
     "observedAt": "2026-11-27T21:23:54.553Z",
     "expiredAt": "2026-11-28T07:56:28.529Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63895-26813",
+    "replacementSlug": "apple-iphone-xr-64gb-64gb-trocafone-63895"
   },
   {
     "id": "angeloni-596727-1418318",
@@ -2124,148 +2688,6 @@
     "replacementSlug": "samsung-galaxy-s26-ultra-512gb-bemol-157572"
   },
   {
-    "id": "trocafone-72238-31886",
-    "slug": "apple-iphone-13-256gb-trocafone-72238",
-    "canonicalKey": "apple-iphone-13-256gb-recondicionado",
-    "title": "iPhone 13 256GB",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 2269,
-    "listPrice": 2789,
-    "effectivePrice": 1883.27,
-    "discountPct": 32,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/295674/smpapl0029meno-p.jpg?v=639212167468770000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-13-256gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-13-256gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-13-256gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 1883,27"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2013%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2013%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-13-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2013%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-13-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone 13",
-      "storageGb": 256,
-      "ramGb": 4,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,1\" OLED Super Retina XDR 60Hz",
-      "batteryMah": 3240,
-      "cameraSummary": "12MP Dupla com OIS Sensor-Shift",
-      "chipset": "Apple A15 Bionic",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 25
-    },
-    "priceStats": {
-      "minObservedPrice": 1883.27,
-      "maxObservedPrice": 2146.32,
-      "avgObservedPrice": 2058.64,
-      "observationsCount": 4,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 32,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 85,
-    "scoreBreakdown": {
-      "technical": 27,
-      "discount": 30,
-      "trust": 15,
-      "commercial": 13
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Apple iPhone 13 (256 GB) por R$ 1.883,27 atinge Score 85/100 (Menor preço observado no histórico).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,1\" OLED Super Retina XDR 60Hz aliada a Apple A15 Bionic",
-        "256 GB com 4 GB de RAM e bateria de 3240 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone 13 vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 1.883,27 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.883,27 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-27 08:43 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.883,27 e a média é R$ 2.058,64. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-11-27T08:43:02.182Z",
-    "expiredAt": "2026-11-27T21:23:54.553Z",
-    "replacementOfferId": "trocafone-63849-25801",
-    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
-  },
-  {
     "id": "motorola-364-1695",
     "slug": "motorola-moto-g-5g-std-motorola-364",
     "canonicalKey": "motorola-moto-g-5g-std-novo",
@@ -2408,148 +2830,6 @@
     "replacementSlug": "motorola-moto-g-5g-256gb-bemol-168341"
   },
   {
-    "id": "trocafone-72233-31877",
-    "slug": "apple-iphone-13-128gb-trocafone-72233",
-    "canonicalKey": "apple-iphone-13-128gb-recondicionado",
-    "title": "iPhone 13 128GB",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 2329,
-    "listPrice": 2859,
-    "effectivePrice": 1933.07,
-    "discountPct": 32,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/457613/smpapl0029azul-p.jpg?v=639162680639930000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-13-128gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-13-128gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-13-128gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 1933,07"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2013%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2013%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-13-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2013%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-13-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone 13",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,1\" OLED Super Retina XDR 60Hz",
-      "batteryMah": 3240,
-      "cameraSummary": "12MP Dupla com OIS Sensor-Shift",
-      "chipset": "Apple A15 Bionic",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 23
-    },
-    "priceStats": {
-      "minObservedPrice": 1933.07,
-      "maxObservedPrice": 2155.12,
-      "avgObservedPrice": 2081.1,
-      "observationsCount": 4,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 32,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 83,
-    "scoreBreakdown": {
-      "technical": 25,
-      "discount": 30,
-      "trust": 15,
-      "commercial": 13
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Apple iPhone 13 (128 GB) por R$ 1.933,07 atinge Score 83/100 (Menor preço observado no histórico).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,1\" OLED Super Retina XDR 60Hz aliada a Apple A15 Bionic",
-        "128 GB com 4 GB de RAM e bateria de 3240 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone 13 vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 1.933,07 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.933,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-27 08:43 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.933,07 e a média é R$ 2.081,10. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-11-27T08:43:02.182Z",
-    "expiredAt": "2026-11-27T21:23:54.553Z",
-    "replacementOfferId": "trocafone-63849-25801",
-    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
-  },
-  {
     "id": "trocafone-63889-26694",
     "slug": "apple-iphone-se-2020-256gb-256gb-trocafone-63889",
     "canonicalKey": "apple-iphone-se-2020-256gb-256gb-recondicionado",
@@ -2687,290 +2967,8 @@
     "status": "expired",
     "observedAt": "2026-11-27T08:43:02.182Z",
     "expiredAt": "2026-11-27T21:23:54.553Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
-  },
-  {
-    "id": "trocafone-63895-26813",
-    "slug": "apple-iphone-xr-64gb-64gb-trocafone-63895",
-    "canonicalKey": "apple-iphone-xr-64gb-64gb-recondicionado",
-    "title": "iPhone XR 64GB",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 859,
-    "listPrice": 1059,
-    "effectivePrice": 712.97,
-    "discountPct": 33,
-    "priceBand": "ate-1200",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/332448/smpapl0059pret-p.jpg?v=638884469570570000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-xr-64gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-xr-64gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-xr-64gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 712,97"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20XR%2064GB%2064GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20XR%2064GB%2064GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-xr-64gb-64gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20XR%2064GB%2064GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-xr-64gb-64gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone XR 64GB",
-      "storageGb": 64,
-      "ramGb": null,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 3400,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Apple Silicon",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 20
-    },
-    "priceStats": {
-      "minObservedPrice": 712.97,
-      "maxObservedPrice": 799.92,
-      "avgObservedPrice": 770.94,
-      "observationsCount": 4,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 33,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 80,
-    "scoreBreakdown": {
-      "technical": 24,
-      "discount": 30,
-      "trust": 15,
-      "commercial": 11
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Apple iPhone XR 64GB (64 GB) por R$ 712,97 atinge Score 80/100 (Menor preço observado no histórico).",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
-        "64 GB e bateria de 3400 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone XR 64GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 712,97 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 712,97 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-27 08:43 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 712,97 e a média é R$ 770,94. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-11-27T08:43:02.182Z",
-    "expiredAt": "2026-11-27T21:23:54.553Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
-  },
-  {
-    "id": "trocafone-63860-26084",
-    "slug": "apple-iphone-12-64gb-64gb-trocafone-63860",
-    "canonicalKey": "apple-iphone-12-64gb-64gb-recondicionado",
-    "title": "iPhone 12 64GB",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 1539,
-    "listPrice": 1889,
-    "effectivePrice": 1277.37,
-    "discountPct": 32,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/329732/smpapl0025pret-p.jpg?v=638884473388300000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-12-64gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-12-64gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-12-64gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 1277,37"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2012%2064GB%2064GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2012%2064GB%2064GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-12-64gb-64gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2012%2064GB%2064GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-12-64gb-64gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone 12 64GB",
-      "storageGb": 64,
-      "ramGb": null,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 3400,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Apple Silicon",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 20
-    },
-    "priceStats": {
-      "minObservedPrice": 1277.37,
-      "maxObservedPrice": 1354.32,
-      "avgObservedPrice": 1328.67,
-      "observationsCount": 4,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 32,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 80,
-    "scoreBreakdown": {
-      "technical": 24,
-      "discount": 30,
-      "trust": 15,
-      "commercial": 11
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Apple iPhone 12 64GB (64 GB) por R$ 1.277,37 atinge Score 80/100 (Menor preço observado no histórico).",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
-        "64 GB e bateria de 3400 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone 12 64GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 1.277,37 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.277,37 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-27 08:43 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.277,37 e a média é R$ 1.328,67. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-11-27T08:43:02.182Z",
-    "expiredAt": "2026-11-27T21:23:54.553Z",
-    "replacementOfferId": "trocafone-63849-25801",
-    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
+    "replacementOfferId": "trocafone-63895-26813",
+    "replacementSlug": "apple-iphone-xr-64gb-64gb-trocafone-63895"
   },
   {
     "id": "fastshop-157117-167108",
@@ -3818,8 +3816,8 @@
     "status": "expired",
     "observedAt": "2026-11-26T21:39:21.378Z",
     "expiredAt": "2026-11-27T08:43:02.182Z",
-    "replacementOfferId": "trocafone-63849-25801",
-    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
+    "replacementOfferId": "trocafone-72233-31877",
+    "replacementSlug": "apple-iphone-13-128gb-trocafone-72233"
   },
   {
     "id": "trocafone-63851-25867",
@@ -3959,150 +3957,8 @@
     "status": "expired",
     "observedAt": "2026-11-26T21:39:21.378Z",
     "expiredAt": "2026-11-27T08:43:02.182Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
-  },
-  {
-    "id": "bemol-178563-178563",
-    "slug": "apple-iphone-pro-max-nova-geracao-512gb-bemol-178563",
-    "canonicalKey": "apple-iphone-pro-max-nova-geracao-512gb-novo",
-    "title": "Apple iPhone 18 Pro Max 512GB Glacial",
-    "brand": "Apple",
-    "storeKey": "bemol",
-    "storeName": "Bemol",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 12799,
-    "listPrice": 14499,
-    "effectivePrice": 12799,
-    "discountPct": 12,
-    "priceBand": "acima-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/663506/416662.jpg?v=639269792752400000",
-    "originalUrl": "https://www.bemol.com.br/apple-iphone-18-pro-max-512gb-glacial/p",
-    "monetizedUrl": "https://www.bemol.com.br/apple-iphone-18-pro-max-512gb-glacial/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "bemol",
-        "storeLabel": "Bemol (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.bemol.com.br/apple-iphone-18-pro-max-512gb-glacial/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 12799,00"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20512GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-pro-max-(nova-gera%C3%A7%C3%A3o)-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-pro-max-(nova-gera%C3%A7%C3%A3o)-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone Pro Max (Nova Geração)",
-      "storageGb": 512,
-      "ramGb": 12,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,9\" OLED ProMotion 120Hz",
-      "batteryMah": 4800,
-      "cameraSummary": "48MP Tripla Pro + Teleobjetiva",
-      "chipset": "Apple A-Series Pro",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 35
-    },
-    "priceStats": {
-      "minObservedPrice": 12799,
-      "maxObservedPrice": 14499,
-      "avgObservedPrice": 13649,
-      "observationsCount": 6,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 12,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 80,
-    "scoreBreakdown": {
-      "technical": 35,
-      "discount": 16,
-      "trust": 17,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Apple iPhone Pro Max (Nova Geração) (512 GB) por R$ 12.799,00 atinge Score 80/100 (Menor preço observado no histórico).",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
-      "pros": [
-        "Tela 6,9\" OLED ProMotion 120Hz aliada a Apple A-Series Pro",
-        "512 GB com 12 GB de RAM e bateria de 4800 mAh",
-        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone Pro Max (Nova Geração) vendido na Bemol é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 12.799,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 12.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-11-26 08:29 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 12.799,00 e a média é R$ 13.649,00. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-11-26T08:29:11.749Z",
-    "expiredAt": "2026-11-26T21:39:21.378Z",
-    "replacementOfferId": "bemol-178561-178561",
-    "replacementSlug": "apple-iphone-pro-max-nova-geracao-512gb-bemol-178561"
+    "replacementOfferId": "trocafone-63895-26813",
+    "replacementSlug": "apple-iphone-xr-64gb-64gb-trocafone-63895"
   },
   {
     "id": "fastshop-186415-196746",
@@ -4242,8 +4098,8 @@
     "status": "expired",
     "observedAt": "2026-11-26T08:29:11.749Z",
     "expiredAt": "2026-11-26T21:39:21.378Z",
-    "replacementOfferId": "angeloni-715897-1532817",
-    "replacementSlug": "motorola-moto-g-entrada-256gb-angeloni-715897"
+    "replacementOfferId": "fastshop-198015-208732",
+    "replacementSlug": "motorola-moto-g-entrada-256gb-fastshop-198015"
   },
   {
     "id": "bemol-63091-63094",
@@ -5514,8 +5370,8 @@
     "status": "expired",
     "observedAt": "2026-11-25T08:44:40.165Z",
     "expiredAt": "2026-11-25T21:46:00.880Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63895-26813",
+    "replacementSlug": "apple-iphone-xr-64gb-64gb-trocafone-63895"
   },
   {
     "id": "angeloni-739659-1555059",
@@ -5939,8 +5795,8 @@
     "status": "expired",
     "observedAt": "2026-11-24T22:31:59.091Z",
     "expiredAt": "2026-11-25T08:44:40.165Z",
-    "replacementOfferId": "fastshop-159261-169349",
-    "replacementSlug": "motorola-signature-5g-tela-512gb-fastshop-159261"
+    "replacementOfferId": "motorola-496-2010",
+    "replacementSlug": "motorola-signature-5g-256gb-256gb-motorola-496"
   },
   {
     "id": "motorola-328-1613",
