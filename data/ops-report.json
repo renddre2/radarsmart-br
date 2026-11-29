@@ -1,10 +1,10 @@
 {
-  "runId": "run-2026-11-29T07-36-34-206Z",
-  "executedAt": "2026-11-29T07:36:34.206Z",
-  "durationMs": 5505,
-  "activeOffersCount": 73,
-  "expiredOffersCount": 47,
-  "newOffersCount": 10,
+  "runId": "run-2026-11-29T20-37-40-924Z",
+  "executedAt": "2026-11-29T20:37:40.924Z",
+  "durationMs": 5819,
+  "activeOffersCount": 70,
+  "expiredOffersCount": 50,
+  "newOffersCount": 6,
   "guidesCount": 6,
   "queuedPostsCount": 8,
   "publishedCount": 0,
@@ -14,67 +14,67 @@
       "sourceId": "motorola",
       "sourceName": "Motorola Oficial",
       "status": "ok",
-      "latencyMs": 2408,
+      "latencyMs": 2514,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 25,
-      "rejectedItemsCount": 20,
-      "message": "25 smartphones ativos verificados.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "acceptedOffersCount": 23,
+      "rejectedItemsCount": 23,
+      "message": "23 smartphones ativos verificados.",
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "fastshop",
       "sourceName": "Fast Shop",
       "status": "ok",
-      "latencyMs": 2193,
+      "latencyMs": 3301,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 34,
-      "rejectedItemsCount": 17,
-      "message": "34 smartphones ativos verificados.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "acceptedOffersCount": 33,
+      "rejectedItemsCount": 18,
+      "message": "33 smartphones ativos verificados.",
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "bemol",
       "sourceName": "Bemol",
       "status": "ok",
-      "latencyMs": 2710,
+      "latencyMs": 2569,
       "rawItemsCount": 51,
       "acceptedOffersCount": 47,
       "rejectedItemsCount": 4,
       "message": "47 smartphones ativos verificados.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "angeloni",
       "sourceName": "Angeloni Eletro",
       "status": "ok",
-      "latencyMs": 2199,
+      "latencyMs": 2365,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 26,
-      "rejectedItemsCount": 20,
-      "message": "26 smartphones ativos verificados.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "acceptedOffersCount": 25,
+      "rejectedItemsCount": 21,
+      "message": "25 smartphones ativos verificados.",
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "fujioka",
       "sourceName": "Fujioka",
       "status": "ok",
-      "latencyMs": 1929,
+      "latencyMs": 1964,
       "rawItemsCount": 16,
       "acceptedOffersCount": 3,
       "rejectedItemsCount": 13,
       "message": "3 smartphones ativos verificados.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "trocafone",
       "sourceName": "Trocafone (Recondicionado)",
       "status": "ok",
-      "latencyMs": 4038,
+      "latencyMs": 3928,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 6,
-      "rejectedItemsCount": 45,
-      "message": "6 smartphones ativos verificados.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "acceptedOffersCount": 3,
+      "rejectedItemsCount": 48,
+      "message": "3 smartphones ativos verificados.",
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "shopee",
@@ -85,18 +85,18 @@
       "acceptedOffersCount": 0,
       "rejectedItemsCount": 0,
       "message": "Aguardando SHOPEE_APP_ID e SHOPEE_APP_SECRET (cadastro gratuito com CPF em affiliate.shopee.com.br).",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     },
     {
       "sourceId": "rss-pulse",
       "sourceName": "Pulso Editorial (TudoCelular + Canaltech)",
       "status": "ok",
-      "latencyMs": 1550,
+      "latencyMs": 1509,
       "rawItemsCount": 12,
       "acceptedOffersCount": 12,
       "rejectedItemsCount": 0,
       "message": "12 pautas recentes de smartphones capturadas.",
-      "checkedAt": "2026-11-29T07:36:34.206Z"
+      "checkedAt": "2026-11-29T20:37:40.924Z"
     }
   ],
   "affiliatePrograms": [
