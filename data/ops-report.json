@@ -1,10 +1,10 @@
 {
-  "runId": "run-2026-12-01T02-21-51-901Z",
-  "executedAt": "2026-12-01T02:21:51.901Z",
-  "durationMs": 3765,
-  "activeOffersCount": 70,
+  "runId": "run-2026-12-02T02-48-46-569Z",
+  "executedAt": "2026-12-02T02:48:46.569Z",
+  "durationMs": 6136,
+  "activeOffersCount": 74,
   "expiredOffersCount": 56,
-  "newOffersCount": 13,
+  "newOffersCount": 16,
   "guidesCount": 6,
   "queuedPostsCount": 8,
   "publishedCount": 0,
@@ -14,67 +14,67 @@
       "sourceId": "motorola",
       "sourceName": "Motorola Oficial",
       "status": "ok",
-      "latencyMs": 1284,
+      "latencyMs": 3030,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 21,
-      "rejectedItemsCount": 25,
-      "message": "21 smartphones ativos verificados.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "acceptedOffersCount": 23,
+      "rejectedItemsCount": 23,
+      "message": "23 smartphones ativos verificados.",
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "fastshop",
       "sourceName": "Fast Shop",
       "status": "ok",
-      "latencyMs": 1312,
+      "latencyMs": 1991,
       "rawItemsCount": 51,
       "acceptedOffersCount": 34,
       "rejectedItemsCount": 17,
       "message": "34 smartphones ativos verificados.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "bemol",
       "sourceName": "Bemol",
       "status": "ok",
-      "latencyMs": 1876,
+      "latencyMs": 4027,
       "rawItemsCount": 51,
       "acceptedOffersCount": 45,
       "rejectedItemsCount": 6,
       "message": "45 smartphones ativos verificados.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "angeloni",
       "sourceName": "Angeloni Eletro",
       "status": "ok",
-      "latencyMs": 2385,
+      "latencyMs": 3743,
       "rawItemsCount": 51,
       "acceptedOffersCount": 25,
-      "rejectedItemsCount": 21,
+      "rejectedItemsCount": 20,
       "message": "25 smartphones ativos verificados.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "fujioka",
       "sourceName": "Fujioka",
       "status": "ok",
-      "latencyMs": 1418,
+      "latencyMs": 2014,
       "rawItemsCount": 16,
-      "acceptedOffersCount": 5,
-      "rejectedItemsCount": 11,
-      "message": "5 smartphones ativos verificados.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "acceptedOffersCount": 6,
+      "rejectedItemsCount": 10,
+      "message": "6 smartphones ativos verificados.",
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "trocafone",
       "sourceName": "Trocafone (Recondicionado)",
       "status": "ok",
-      "latencyMs": 3019,
+      "latencyMs": 4825,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 4,
-      "rejectedItemsCount": 47,
-      "message": "4 smartphones ativos verificados.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "acceptedOffersCount": 9,
+      "rejectedItemsCount": 42,
+      "message": "9 smartphones ativos verificados.",
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "shopee",
@@ -85,18 +85,18 @@
       "acceptedOffersCount": 0,
       "rejectedItemsCount": 0,
       "message": "Aguardando SHOPEE_APP_ID e SHOPEE_APP_SECRET (cadastro gratuito com CPF em affiliate.shopee.com.br).",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     },
     {
       "sourceId": "rss-pulse",
       "sourceName": "Pulso Editorial (TudoCelular + Canaltech)",
       "status": "ok",
-      "latencyMs": 1287,
-      "rawItemsCount": 12,
-      "acceptedOffersCount": 12,
+      "latencyMs": 1718,
+      "rawItemsCount": 11,
+      "acceptedOffersCount": 11,
       "rejectedItemsCount": 0,
-      "message": "12 pautas recentes de smartphones capturadas.",
-      "checkedAt": "2026-12-01T02:21:51.901Z"
+      "message": "11 pautas recentes de smartphones capturadas.",
+      "checkedAt": "2026-12-02T02:48:46.569Z"
     }
   ],
   "affiliatePrograms": [
