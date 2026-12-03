@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:48:46.569Z",
+  "updatedAt": "2026-12-03T07:36:54.116Z",
   "brandMultipliers": {
     "Samsung": 1.1,
     "Apple": 1.05,
@@ -11,7 +11,7 @@
     "ate-1200": 1.38,
     "1200-2200": 1.38,
     "2200-4000": 1.38,
-    "acima-4000": 1.12
+    "acima-4000": 1.14
   },
   "storeMultipliers": {
     "motorola": 1.08,
