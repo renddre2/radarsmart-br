@@ -1,10 +1,10 @@
 {
-  "runId": "run-2026-12-04T07-59-27-075Z",
-  "executedAt": "2026-12-04T07:59:27.075Z",
-  "durationMs": 4666,
-  "activeOffersCount": 76,
+  "runId": "run-2026-12-04T20-56-21-699Z",
+  "executedAt": "2026-12-04T20:56:21.699Z",
+  "durationMs": 5119,
+  "activeOffersCount": 74,
   "expiredOffersCount": 60,
-  "newOffersCount": 7,
+  "newOffersCount": 11,
   "guidesCount": 6,
   "queuedPostsCount": 8,
   "publishedCount": 0,
@@ -14,67 +14,67 @@
       "sourceId": "motorola",
       "sourceName": "Motorola Oficial",
       "status": "ok",
-      "latencyMs": 1207,
+      "latencyMs": 2843,
       "rawItemsCount": 51,
       "acceptedOffersCount": 25,
-      "rejectedItemsCount": 19,
+      "rejectedItemsCount": 20,
       "message": "25 smartphones ativos verificados.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "fastshop",
       "sourceName": "Fast Shop",
       "status": "ok",
-      "latencyMs": 1084,
+      "latencyMs": 2889,
       "rawItemsCount": 51,
       "acceptedOffersCount": 34,
       "rejectedItemsCount": 17,
       "message": "34 smartphones ativos verificados.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "bemol",
       "sourceName": "Bemol",
       "status": "ok",
-      "latencyMs": 4119,
+      "latencyMs": 3255,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 44,
-      "rejectedItemsCount": 7,
-      "message": "44 smartphones ativos verificados.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "acceptedOffersCount": 43,
+      "rejectedItemsCount": 8,
+      "message": "43 smartphones ativos verificados.",
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "angeloni",
       "sourceName": "Angeloni Eletro",
       "status": "ok",
-      "latencyMs": 2712,
+      "latencyMs": 3396,
       "rawItemsCount": 51,
       "acceptedOffersCount": 25,
       "rejectedItemsCount": 20,
       "message": "25 smartphones ativos verificados.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "fujioka",
       "sourceName": "Fujioka",
       "status": "ok",
-      "latencyMs": 1509,
+      "latencyMs": 2043,
       "rawItemsCount": 16,
       "acceptedOffersCount": 6,
       "rejectedItemsCount": 10,
       "message": "6 smartphones ativos verificados.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "trocafone",
       "sourceName": "Trocafone (Recondicionado)",
       "status": "ok",
-      "latencyMs": 3147,
+      "latencyMs": 3909,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 8,
-      "rejectedItemsCount": 43,
-      "message": "8 smartphones ativos verificados.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "acceptedOffersCount": 5,
+      "rejectedItemsCount": 46,
+      "message": "5 smartphones ativos verificados.",
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "shopee",
@@ -85,18 +85,18 @@
       "acceptedOffersCount": 0,
       "rejectedItemsCount": 0,
       "message": "Aguardando SHOPEE_APP_ID e SHOPEE_APP_SECRET (cadastro gratuito com CPF em affiliate.shopee.com.br).",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     },
     {
       "sourceId": "rss-pulse",
       "sourceName": "Pulso Editorial (TudoCelular + Canaltech)",
       "status": "ok",
-      "latencyMs": 1578,
-      "rawItemsCount": 11,
-      "acceptedOffersCount": 11,
+      "latencyMs": 1613,
+      "rawItemsCount": 12,
+      "acceptedOffersCount": 12,
       "rejectedItemsCount": 0,
-      "message": "11 pautas recentes de smartphones capturadas.",
-      "checkedAt": "2026-12-04T07:59:27.075Z"
+      "message": "12 pautas recentes de smartphones capturadas.",
+      "checkedAt": "2026-12-04T20:56:21.699Z"
     }
   ],
   "affiliatePrograms": [
