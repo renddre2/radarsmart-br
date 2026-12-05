@@ -367,5 +367,14 @@
     "publishedAt": "2026-12-05T07:56:10.682Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-411-1796",
+    "canonicalKey": "motorola-edge-5g-512gb-motorola-411",
+    "channel": "staged",
+    "publishedPrice": 2969.1,
+    "publishedAt": "2026-12-05T20:36:34.724Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
