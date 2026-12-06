@@ -376,5 +376,32 @@
     "publishedAt": "2026-12-05T20:36:34.724Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-463-1926",
+    "canonicalKey": "motorola-edge-fusion-5g-std-motorola-463",
+    "channel": "staged",
+    "publishedPrice": 1999,
+    "publishedAt": "2026-12-06T07:42:15.550Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-464-1931",
+    "canonicalKey": "motorola-edge-fusion-5g-512gb-motorola-464",
+    "channel": "staged",
+    "publishedPrice": 2699.1,
+    "publishedAt": "2026-12-06T07:42:15.550Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-411-1796",
+    "canonicalKey": "motorola-edge-5g-512gb-motorola-411",
+    "channel": "staged",
+    "publishedPrice": 2969.1,
+    "publishedAt": "2026-12-06T07:42:15.550Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]

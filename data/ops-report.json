@@ -1,9 +1,9 @@
 {
-  "runId": "run-2026-12-05T20-36-34-724Z",
-  "executedAt": "2026-12-05T20:36:34.724Z",
-  "durationMs": 2956,
-  "activeOffersCount": 77,
-  "expiredOffersCount": 60,
+  "runId": "run-2026-12-06T07-42-15-550Z",
+  "executedAt": "2026-12-06T07:42:15.550Z",
+  "durationMs": 5640,
+  "activeOffersCount": 79,
+  "expiredOffersCount": 59,
   "newOffersCount": 4,
   "guidesCount": 6,
   "queuedPostsCount": 8,
@@ -14,67 +14,67 @@
       "sourceId": "motorola",
       "sourceName": "Motorola Oficial",
       "status": "ok",
-      "latencyMs": 1091,
+      "latencyMs": 2524,
       "rawItemsCount": 51,
       "acceptedOffersCount": 25,
-      "rejectedItemsCount": 19,
+      "rejectedItemsCount": 20,
       "message": "25 smartphones ativos verificados.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "fastshop",
       "sourceName": "Fast Shop",
       "status": "ok",
-      "latencyMs": 1334,
+      "latencyMs": 2640,
       "rawItemsCount": 51,
       "acceptedOffersCount": 34,
       "rejectedItemsCount": 17,
       "message": "34 smartphones ativos verificados.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "bemol",
       "sourceName": "Bemol",
       "status": "ok",
-      "latencyMs": 1426,
+      "latencyMs": 2266,
       "rawItemsCount": 51,
       "acceptedOffersCount": 47,
       "rejectedItemsCount": 4,
       "message": "47 smartphones ativos verificados.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "angeloni",
       "sourceName": "Angeloni Eletro",
       "status": "ok",
-      "latencyMs": 2417,
+      "latencyMs": 3589,
       "rawItemsCount": 51,
       "acceptedOffersCount": 24,
       "rejectedItemsCount": 21,
       "message": "24 smartphones ativos verificados.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "fujioka",
       "sourceName": "Fujioka",
       "status": "ok",
-      "latencyMs": 1082,
+      "latencyMs": 2276,
       "rawItemsCount": 16,
       "acceptedOffersCount": 6,
       "rejectedItemsCount": 10,
       "message": "6 smartphones ativos verificados.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "trocafone",
       "sourceName": "Trocafone (Recondicionado)",
       "status": "ok",
-      "latencyMs": 2606,
+      "latencyMs": 4052,
       "rawItemsCount": 51,
-      "acceptedOffersCount": 9,
-      "rejectedItemsCount": 42,
-      "message": "9 smartphones ativos verificados.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "acceptedOffersCount": 10,
+      "rejectedItemsCount": 41,
+      "message": "10 smartphones ativos verificados.",
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "shopee",
@@ -85,18 +85,18 @@
       "acceptedOffersCount": 0,
       "rejectedItemsCount": 0,
       "message": "Aguardando SHOPEE_APP_ID e SHOPEE_APP_SECRET (cadastro gratuito com CPF em affiliate.shopee.com.br).",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     },
     {
       "sourceId": "rss-pulse",
       "sourceName": "Pulso Editorial (TudoCelular + Canaltech)",
       "status": "ok",
-      "latencyMs": 1014,
+      "latencyMs": 1507,
       "rawItemsCount": 11,
       "acceptedOffersCount": 11,
       "rejectedItemsCount": 0,
       "message": "11 pautas recentes de smartphones capturadas.",
-      "checkedAt": "2026-12-05T20:36:34.724Z"
+      "checkedAt": "2026-12-06T07:42:15.550Z"
     }
   ],
   "affiliatePrograms": [
