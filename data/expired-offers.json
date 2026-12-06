@@ -1,7 +1,7 @@
 [
   {
-    "id": "angeloni-728375-1543895",
-    "slug": "samsung-galaxy-a16-a17-128gb-angeloni-728375",
+    "id": "angeloni-696781-1513669",
+    "slug": "samsung-galaxy-a16-a17-128gb-angeloni-696781",
     "canonicalKey": "samsung-galaxy-a16-a17-128gb-novo",
     "title": "Smartphone Samsung Galaxy A17 128GB 4GB RAM Cinza",
     "brand": "Samsung",
@@ -10,14 +10,14 @@
     "condition": "novo",
     "isBundle": false,
     "price": 999,
-    "listPrice": 1499,
+    "listPrice": 1299,
     "effectivePrice": 949.05,
-    "discountPct": 37,
+    "discountPct": 27,
     "priceBand": "ate-1200",
     "availableQuantity": 0,
-    "imageUrl": "https://eletroangeloni.vteximg.com.br/arquivos/ids/4896433/1.png?v=639294189771900000",
-    "originalUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a17-128gb-4gb-ram-cinza-5634541/p",
-    "monetizedUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a17-128gb-4gb-ram-cinza-5634541/p",
+    "imageUrl": "https://eletroangeloni.vteximg.com.br/arquivos/ids/4695207/506448.png?v=639244753381470000",
+    "originalUrl": "https://eletro.angeloni.com.br/5604720|smartphone-samsung-a17-cinza-128gb-ref---zf/p",
+    "monetizedUrl": "https://eletro.angeloni.com.br/5604720|smartphone-samsung-a17-cinza-128gb-ref---zf/p",
     "monetizedProgram": "direto-sem-tag",
     "isDirectlyMonetized": false,
     "comparisonLinks": [
@@ -25,7 +25,7 @@
         "storeId": "angeloni",
         "storeLabel": "Angeloni Eletro (Oferta Verificada)",
         "program": "direto-sem-tag",
-        "url": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a17-128gb-4gb-ram-cinza-5634541/p",
+        "url": "https://eletro.angeloni.com.br/5604720|smartphone-samsung-a17-cinza-128gb-ref---zf/p",
         "monetized": false,
         "estimatedCommissionPct": "2%–5%",
         "note": "Preço auditado: R$ 949,05"
@@ -93,21 +93,21 @@
     "priceStats": {
       "minObservedPrice": 949.05,
       "maxObservedPrice": 1499,
-      "avgObservedPrice": 1015.02,
-      "observationsCount": 41,
+      "avgObservedPrice": 1015.45,
+      "observationsCount": 43,
       "suspiciousListPrice": false,
-      "verifiedDiscountPct": 37,
+      "verifiedDiscountPct": 27,
       "priceAlertLabel": "Menor preço observado no histórico"
     },
-    "opportunityScore": 82,
+    "opportunityScore": 81,
     "scoreBreakdown": {
       "technical": 23,
-      "discount": 30,
+      "discount": 29,
       "trust": 16,
       "commercial": 13
     },
     "analysis": {
-      "verdict": "Excelente janela de compra: Samsung Galaxy A16/A17 (128 GB) por R$ 949,05 atinge Score 82/100 (Menor preço observado no histórico).",
+      "verdict": "Excelente janela de compra: Samsung Galaxy A16/A17 (128 GB) por R$ 949,05 atinge Score 81/100 (Menor preço observado no histórico).",
       "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
       "pros": [
         "Tela 6,7\" Super AMOLED 90Hz aliada a Helio G99 / Exynos",
@@ -122,7 +122,7 @@
         },
         {
           "question": "O preço de R$ 949,05 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 949,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-05 20:36 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 949,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-06 07:42 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -130,19 +130,160 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 949,05 e a média é R$ 1.015,02. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 949,05 e a média é R$ 1.015,45. O preço atual está praticamente no piso histórico."
         }
       ]
     },
     "status": "expired",
-    "observedAt": "2026-12-05T20:36:34.724Z",
-    "expiredAt": "2026-12-06T07:42:15.550Z",
-    "replacementOfferId": "angeloni-696781-1513669",
-    "replacementSlug": "samsung-galaxy-a16-a17-128gb-angeloni-696781"
+    "observedAt": "2026-12-06T07:42:15.550Z",
+    "expiredAt": "2026-12-06T20:38:25.300Z",
+    "replacementOfferId": "angeloni-728375-1543895",
+    "replacementSlug": "samsung-galaxy-a16-a17-128gb-angeloni-728375"
   },
   {
-    "id": "fastshop-161428-171574",
-    "slug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161428",
+    "id": "trocafone-63889-26694",
+    "slug": "apple-iphone-se-2020-256gb-256gb-trocafone-63889",
+    "canonicalKey": "apple-iphone-se-2020-256gb-256gb-recondicionado",
+    "title": "iPhone SE 2020 256GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1129,
+    "listPrice": 1389,
+    "effectivePrice": 959.65,
+    "discountPct": 31,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/230122/61b7bd58-se-2020-preto.png?v=637872027819530000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-se-2020-256-gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-se-2020-256-gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-se-2020-256-gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 959,65"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20SE%202020%20256GB%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20SE%202020%20256GB%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-se-2020-256gb-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20SE%202020%20256GB%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-se-2020-256gb-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone SE 2020 256GB",
+      "storageGb": 256,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 22
+    },
+    "priceStats": {
+      "minObservedPrice": 937.07,
+      "maxObservedPrice": 993.52,
+      "avgObservedPrice": 968.68,
+      "observationsCount": 7,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 31,
+      "priceAlertLabel": "Desconto verificado de 31%"
+    },
+    "opportunityScore": 77,
+    "scoreBreakdown": {
+      "technical": 26,
+      "discount": 25,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone SE 2020 256GB (256 GB) sai a R$ 959,65 com desconto verificado de 31%.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "256 GB e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone SE 2020 256GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 959,65 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 959,65 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-06 07:42 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 937,07 e a média é R$ 968,68. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-06T07:42:15.550Z",
+    "expiredAt": "2026-12-06T20:38:25.300Z",
+    "replacementOfferId": "trocafone-91602-66685",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
+  },
+  {
+    "id": "fastshop-161405-171551",
+    "slug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161405",
     "canonicalKey": "samsung-galaxy-a36-a37-5g-128gb-novo",
     "title": "Smartphone Samsung Galaxy A37 5G Tela 6.7\" 128GB Câmera 50MP Preto",
     "brand": "Samsung",
@@ -156,9 +297,9 @@
     "discountPct": 13,
     "priceBand": "2200-4000",
     "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/4685213/17773862987038.jpg?v=639129953191270000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161428/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161428/p",
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/4684999/17773862705877.jpg?v=639129952179700000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161405/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161405/p",
     "monetizedProgram": "direto-sem-tag",
     "isDirectlyMonetized": false,
     "comparisonLinks": [
@@ -166,7 +307,7 @@
         "storeId": "fastshop",
         "storeLabel": "Fast Shop (Oferta Verificada)",
         "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161428/p",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161405/p",
         "monetized": false,
         "estimatedCommissionPct": "2%–5%",
         "note": "Preço auditado: R$ 2472,71"
@@ -234,8 +375,8 @@
     "priceStats": {
       "minObservedPrice": 2213.16,
       "maxObservedPrice": 3819.11,
-      "avgObservedPrice": 2855.92,
-      "observationsCount": 30,
+      "avgObservedPrice": 2841.73,
+      "observationsCount": 31,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 13,
       "priceAlertLabel": "Abaixo da média observada"
@@ -264,7 +405,7 @@
         },
         {
           "question": "O preço de R$ 2.472,71 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-05 20:36 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-06 07:42 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -272,15 +413,15 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.213,16 e a média é R$ 2.855,92. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.213,16 e a média é R$ 2.841,73. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "expired",
-    "observedAt": "2026-12-05T20:36:34.724Z",
-    "expiredAt": "2026-12-06T07:42:15.550Z",
-    "replacementOfferId": "fastshop-161405-171551",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161405"
+    "observedAt": "2026-12-06T07:42:15.550Z",
+    "expiredAt": "2026-12-06T20:38:25.300Z",
+    "replacementOfferId": "fastshop-161428-171574",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161428"
   },
   {
     "id": "fastshop-159257-169345",
@@ -4809,8 +4950,8 @@
     "status": "expired",
     "observedAt": "2026-12-02T02:48:46.569Z",
     "expiredAt": "2026-12-03T07:36:54.116Z",
-    "replacementOfferId": "angeloni-696781-1513669",
-    "replacementSlug": "samsung-galaxy-a16-a17-128gb-angeloni-696781"
+    "replacementOfferId": "angeloni-728375-1543895",
+    "replacementSlug": "samsung-galaxy-a16-a17-128gb-angeloni-728375"
   },
   {
     "id": "angeloni-727396-1542917",
@@ -8067,8 +8208,8 @@
     "status": "expired",
     "observedAt": "2026-11-27T21:23:54.553Z",
     "expiredAt": "2026-11-28T07:56:28.529Z",
-    "replacementOfferId": "fastshop-161405-171551",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161405"
+    "replacementOfferId": "fastshop-161428-171574",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161428"
   },
   {
     "id": "bemol-156303-156306",
