@@ -475,5 +475,32 @@
     "publishedAt": "2026-12-08T18:39:25.902Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-457-1907",
+    "canonicalKey": "motorola-edge-pro-5g-512gb-motorola-457",
+    "channel": "staged",
+    "publishedPrice": 3869.1,
+    "publishedAt": "2026-12-09T11:34:46.881Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-464-1931",
+    "canonicalKey": "motorola-edge-fusion-5g-512gb-motorola-464",
+    "channel": "staged",
+    "publishedPrice": 3059.1,
+    "publishedAt": "2026-12-09T11:34:46.881Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "angeloni-739655-1555055",
+    "canonicalKey": "samsung-galaxy-s26-256gb-angeloni-739655",
+    "channel": "staged",
+    "publishedPrice": 6394.19,
+    "publishedAt": "2026-12-09T11:34:46.881Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
