@@ -502,5 +502,32 @@
     "publishedAt": "2026-12-09T11:34:46.881Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-457-1907",
+    "canonicalKey": "motorola-edge-pro-5g-512gb-motorola-457",
+    "channel": "staged",
+    "publishedPrice": 3869.1,
+    "publishedAt": "2026-12-10T03:13:06.432Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-464-1931",
+    "canonicalKey": "motorola-edge-fusion-5g-512gb-motorola-464",
+    "channel": "staged",
+    "publishedPrice": 3059.1,
+    "publishedAt": "2026-12-10T03:13:06.432Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "trocafone-74494-44786",
+    "canonicalKey": "motorola-edge-5g-256gb-trocafone-74494",
+    "channel": "staged",
+    "publishedPrice": 849.15,
+    "publishedAt": "2026-12-10T03:13:06.432Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
