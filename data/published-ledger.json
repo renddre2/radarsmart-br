@@ -529,5 +529,14 @@
     "publishedAt": "2026-12-10T03:13:06.432Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "trocafone-99609-78215",
+    "canonicalKey": "motorola-edge-5g-512gb-trocafone-99609",
+    "channel": "staged",
+    "publishedPrice": 1486.65,
+    "publishedAt": "2026-12-10T22:56:59.049Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
