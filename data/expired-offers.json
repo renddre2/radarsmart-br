@@ -1,5 +1,288 @@
 [
   {
+    "id": "motorola-450-1883",
+    "slug": "motorola-moto-g-5g-128gb-motorola-450",
+    "canonicalKey": "motorola-moto-g-5g-128gb-novo",
+    "title": "Smartphone Motorola Moto g47 5G 128GB",
+    "brand": "Motorola",
+    "storeKey": "motorola",
+    "storeName": "Motorola Oficial",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1332.22,
+    "listPrice": 1443.33,
+    "effectivePrice": 1199,
+    "discountPct": 17,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/179847/MOTOG47_1000X1000PX_01.png?v=639131104260870000",
+    "originalUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g47-5g-128gb/p",
+    "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g47-5g-128gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "motorola",
+        "storeLabel": "Motorola Oficial (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.motorola.com.br/smartphone-motorola-moto-g47-5g-128gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1199,00"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G 5G",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" FHD+ 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
+      "chipset": "Dimensity / Snapdragon 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 23
+    },
+    "priceStats": {
+      "minObservedPrice": 989.1,
+      "maxObservedPrice": 1699,
+      "avgObservedPrice": 1265.6,
+      "observationsCount": 102,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 17,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 76,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 15,
+      "trust": 20,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Motorola Oficial: Motorola Moto G 5G (128 GB) sai a R$ 1.199,00 com preço em linha com o varejo.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G 5G vendido na Motorola Oficial é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.199,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.199,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-17 06:01 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.265,60. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-17T06:01:20.104Z",
+    "expiredAt": "2026-12-17T13:17:28.709Z",
+    "replacementOfferId": "motorola-482-1965",
+    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-482"
+  },
+  {
+    "id": "trocafone-91601-66684",
+    "slug": "apple-iphone-x-prateado-std-trocafone-91601",
+    "canonicalKey": "apple-iphone-x-prateado-std-recondicionado",
+    "title": "iPhone X Prateado",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1233,
+    "listPrice": 1233,
+    "effectivePrice": 1109.7,
+    "discountPct": 10,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/404012/image-f4c0e55779ef42d495672a2e962d7487.jpg?v=638780855827300000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 1109,70"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20X%20Prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20X%20Prateado/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-x-prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20X%20Prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-x-prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone X Prateado",
+      "storageGb": null,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 979.2,
+      "maxObservedPrice": 1109.7,
+      "avgObservedPrice": 1005.3,
+      "observationsCount": 19,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 10,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 59,
+    "scoreBreakdown": {
+      "technical": 24,
+      "discount": 9,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone X Prateado (armazenamento padrão) sai a R$ 1.109,70 com preço em linha com o varejo.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "armazenamento padrão e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone X Prateado vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 1.109,70 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.109,70 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-17 06:01 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 979,20 e a média é R$ 1.005,30. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-17T06:01:20.104Z",
+    "expiredAt": "2026-12-17T13:17:28.709Z",
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
+  },
+  {
     "id": "bemol-163841-163842",
     "slug": "samsung-galaxy-s26-256gb-bemol-163841",
     "canonicalKey": "samsung-galaxy-s26-256gb-novo",
@@ -986,8 +1269,8 @@
     "status": "expired",
     "observedAt": "2026-12-16T21:09:20.421Z",
     "expiredAt": "2026-12-17T06:01:20.104Z",
-    "replacementOfferId": "motorola-450-1883",
-    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-450"
+    "replacementOfferId": "motorola-482-1965",
+    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-482"
   },
   {
     "id": "bemol-137873-137873",
@@ -1415,148 +1698,6 @@
     "replacementSlug": "motorola-edge-5g-256gb-trocafone-74494"
   },
   {
-    "id": "motorola-482-1965",
-    "slug": "motorola-moto-g-5g-128gb-motorola-482",
-    "canonicalKey": "motorola-moto-g-5g-128gb-novo",
-    "title": "Smartphone Motorola Moto g37 5G 128GB",
-    "brand": "Motorola",
-    "storeKey": "motorola",
-    "storeName": "Motorola Oficial",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1099,
-    "listPrice": 1199,
-    "effectivePrice": 989.1,
-    "discountPct": 21,
-    "priceBand": "ate-1200",
-    "availableQuantity": 0,
-    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/182912/1.png?v=639264516045930000",
-    "originalUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
-    "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "motorola",
-        "storeLabel": "Motorola Oficial (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 989,10"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G 5G",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" FHD+ 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
-      "chipset": "Dimensity / Snapdragon 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 23
-    },
-    "priceStats": {
-      "minObservedPrice": 989.1,
-      "maxObservedPrice": 1599,
-      "avgObservedPrice": 1253.89,
-      "observationsCount": 97,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 21,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 85,
-    "scoreBreakdown": {
-      "technical": 27,
-      "discount": 24,
-      "trust": 20,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Moto G 5G (128 GB) por R$ 989,10 atinge Score 85/100 (Menor preço observado no histórico).",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
-        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G 5G vendido na Motorola Oficial é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 989,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 989,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-16 08:39 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.253,89. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-16T08:39:29.006Z",
-    "expiredAt": "2026-12-16T21:09:20.421Z",
-    "replacementOfferId": "motorola-450-1883",
-    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-450"
-  },
-  {
     "id": "trocafone-63891-24584",
     "slug": "apple-iphone-x-256gb-256gb-trocafone-63891",
     "canonicalKey": "apple-iphone-x-256gb-256gb-recondicionado",
@@ -1694,8 +1835,8 @@
     "status": "expired",
     "observedAt": "2026-12-16T08:39:29.006Z",
     "expiredAt": "2026-12-16T21:09:20.421Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
   },
   {
     "id": "fastshop-201205-212345",
@@ -3959,8 +4100,8 @@
     "status": "expired",
     "observedAt": "2026-12-15T14:01:05.520Z",
     "expiredAt": "2026-12-16T08:39:29.006Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
   },
   {
     "id": "angeloni-739659-1555059",
@@ -5800,8 +5941,8 @@
     "status": "expired",
     "observedAt": "2026-12-13T04:34:55.359Z",
     "expiredAt": "2026-12-13T21:48:05.180Z",
-    "replacementOfferId": "motorola-450-1883",
-    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-450"
+    "replacementOfferId": "motorola-482-1965",
+    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-482"
   },
   {
     "id": "fastshop-140424-149434",
@@ -6082,8 +6223,8 @@
     "status": "expired",
     "observedAt": "2026-12-12T09:41:29.842Z",
     "expiredAt": "2026-12-13T04:34:55.359Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
   },
   {
     "id": "bemol-9518-9518",
@@ -6365,8 +6506,8 @@
     "status": "expired",
     "observedAt": "2026-12-12T09:41:29.842Z",
     "expiredAt": "2026-12-13T04:34:55.359Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
   },
   {
     "id": "motorola-364-1695",
@@ -7356,8 +7497,8 @@
     "status": "expired",
     "observedAt": "2026-12-10T03:13:06.432Z",
     "expiredAt": "2026-12-10T22:56:59.049Z",
-    "replacementOfferId": "motorola-450-1883",
-    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-450"
+    "replacementOfferId": "motorola-482-1965",
+    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-482"
   },
   {
     "id": "trocafone-63890-26714",
@@ -7497,8 +7638,8 @@
     "status": "expired",
     "observedAt": "2026-12-10T03:13:06.432Z",
     "expiredAt": "2026-12-10T22:56:59.049Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
   },
   {
     "id": "bemol-183625-183608",
@@ -8205,8 +8346,8 @@
     "status": "expired",
     "observedAt": "2026-12-08T18:39:25.902Z",
     "expiredAt": "2026-12-09T11:34:46.881Z",
-    "replacementOfferId": "trocafone-91601-66684",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+    "replacementOfferId": "trocafone-63849-25801",
+    "replacementSlug": "apple-iphone-11-128gb-128gb-trocafone-63849"
   },
   {
     "id": "fastshop-152307-162082",
@@ -8348,147 +8489,5 @@
     "expiredAt": "2026-12-09T11:34:46.881Z",
     "replacementOfferId": "motorola-384-1737",
     "replacementSlug": "motorola-moto-g-entrada-256gb-motorola-384"
-  },
-  {
-    "id": "trocafone-85984-59395",
-    "slug": "motorola-edge-5g-256gb-trocafone-85984",
-    "canonicalKey": "motorola-edge-5g-256gb-recondicionado",
-    "title": "Motorola Edge 50 Pro 256GB",
-    "brand": "Motorola",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 1619,
-    "listPrice": 1989,
-    "effectivePrice": 1376.15,
-    "discountPct": 31,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/375226/smpmot0230lila-p.jpg?v=639033000725200000",
-    "originalUrl": "https://www.trocafone.com.br/motorola-edge-50-pro-256gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/motorola-edge-50-pro-256gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/motorola-edge-50-pro-256gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 1376,15"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Edge%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Edge%205G%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-edge-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Edge%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-edge-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Edge 5G",
-      "storageGb": 256,
-      "ramGb": 8,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,67\" pOLED 120Hz+",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA com OIS",
-      "chipset": "Snapdragon / Dimensity 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 29
-    },
-    "priceStats": {
-      "minObservedPrice": 747.15,
-      "maxObservedPrice": 1376.15,
-      "avgObservedPrice": 941.65,
-      "observationsCount": 25,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 31,
-      "priceAlertLabel": "Desconto verificado de 31%"
-    },
-    "opportunityScore": 87,
-    "scoreBreakdown": {
-      "technical": 33,
-      "discount": 25,
-      "trust": 15,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Edge 5G (256 GB) por R$ 1.376,15 atinge Score 87/100 (Desconto verificado de 31%).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,67\" pOLED 120Hz+ aliada a Snapdragon / Dimensity 5G",
-        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Motorola Edge 5G vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 1.376,15 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.376,15 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-08 02:10 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 747,15 e a média é R$ 941,65. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-08T02:10:57.144Z",
-    "expiredAt": "2026-12-08T18:39:25.902Z",
-    "replacementOfferId": "trocafone-74494-44786",
-    "replacementSlug": "motorola-edge-5g-256gb-trocafone-74494"
   }
 ]
