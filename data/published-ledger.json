@@ -772,5 +772,14 @@
     "publishedAt": "2026-12-18T05:31:02.656Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-345-1656",
+    "canonicalKey": "motorola-edge-5g-512gb-motorola-345",
+    "channel": "staged",
+    "publishedPrice": 2868.93,
+    "publishedAt": "2026-12-18T12:54:36.570Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
