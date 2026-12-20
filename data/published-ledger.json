@@ -835,5 +835,14 @@
     "publishedAt": "2026-12-20T05:11:40.935Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-421-1831",
+    "canonicalKey": "motorola-edge-fusion-5g-256gb-motorola-421",
+    "channel": "staged",
+    "publishedPrice": 2249.1,
+    "publishedAt": "2026-12-20T21:42:14.358Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
