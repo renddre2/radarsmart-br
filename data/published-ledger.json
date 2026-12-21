@@ -871,5 +871,14 @@
     "publishedAt": "2026-12-21T05:48:16.827Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "fastshop-188230-198671",
+    "canonicalKey": "samsung-galaxy-a36-a37-5g-128gb-fastshop-188230",
+    "channel": "staged",
+    "publishedPrice": 1424,
+    "publishedAt": "2026-12-21T15:36:56.763Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
