@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:13:28.335Z",
+  "updatedAt": "2026-12-23T06:08:50.150Z",
   "records": {
     "motorola-edge-pro-5g-256gb-novo": {
       "canonicalKey": "motorola-edge-pro-5g-256gb-novo",
@@ -185,28 +185,10 @@
       "canonicalModel": "Motorola Edge 5G",
       "minObservedPrice": 3220.5,
       "maxObservedPrice": 4599,
-      "avgObservedPrice": 3408.08,
-      "observationsCount": 143,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 3385.86,
+      "observationsCount": 146,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-16",
-          "price": 3220.5,
-          "listPrice": 3665.56,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-16",
-          "price": 4599,
-          "listPrice": 4599,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-16",
-          "price": 3299,
-          "listPrice": 3665.56,
-          "storeKey": "motorola"
-        },
         {
           "date": "2026-12-16",
           "price": 3220.5,
@@ -458,6 +440,24 @@
           "price": 3220.5,
           "listPrice": 3887.76,
           "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 3299,
+          "listPrice": 3665.56,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 3220.5,
+          "listPrice": 4032.12,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 3599,
+          "listPrice": 4599,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -466,36 +466,12 @@
       "canonicalModel": "Motorola Moto G Entrada",
       "minObservedPrice": 899.1,
       "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 997.17,
-      "observationsCount": 194,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 1007.47,
+      "observationsCount": 198,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-18",
-          "price": 899.1,
-          "listPrice": 999,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 1015.11,
-          "listPrice": 1079.9,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 999,
-          "listPrice": 1499,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 899.1,
-          "listPrice": 999,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-18",
           "price": 1015.11,
           "listPrice": 1079.9,
           "storeKey": "fastshop"
@@ -736,6 +712,30 @@
         },
         {
           "date": "2026-12-22",
+          "price": 1362.54,
+          "listPrice": 1362.54,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 899.1,
+          "listPrice": 999,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1015.11,
+          "listPrice": 1079.9,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 999,
+          "listPrice": 1499,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
           "price": 1362.54,
           "listPrice": 1362.54,
           "storeKey": "angeloni"
@@ -747,9 +747,9 @@
       "canonicalModel": "Motorola Edge Fusion 5G",
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
-      "avgObservedPrice": 2056.14,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2054.56,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -960,6 +960,12 @@
           "price": 1999,
           "listPrice": 2776.67,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1999,
+          "listPrice": 2776.67,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -968,9 +974,9 @@
       "canonicalModel": "Motorola Signature 5G 256GB +",
       "minObservedPrice": 4679.1,
       "maxObservedPrice": 5579.1,
-      "avgObservedPrice": 4812.43,
-      "observationsCount": 39,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 4807.67,
+      "observationsCount": 40,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1130,6 +1136,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 4679.1,
+          "listPrice": 6998,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
           "price": 4679.1,
           "listPrice": 6998,
           "storeKey": "motorola"
@@ -1142,8 +1154,8 @@
       "minObservedPrice": 3869.1,
       "maxObservedPrice": 3869.1,
       "avgObservedPrice": 3869.1,
-      "observationsCount": 53,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 54,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1318,6 +1330,12 @@
           "price": 3869.1,
           "listPrice": 4999,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 3869.1,
+          "listPrice": 4999,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -1326,9 +1344,9 @@
       "canonicalModel": "Motorola Razr 70 Ultra 5G",
       "minObservedPrice": 4499.1,
       "maxObservedPrice": 8099.1,
-      "avgObservedPrice": 6241.04,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 6299.1,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1515,6 +1533,12 @@
           "price": 8099.1,
           "listPrice": 11999,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 8099.1,
+          "listPrice": 11999,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -1523,22 +1547,10 @@
       "canonicalModel": "Motorola Edge Fusion 5G",
       "minObservedPrice": 2199,
       "maxObservedPrice": 2999,
-      "avgObservedPrice": 2342.17,
-      "observationsCount": 70,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2346.62,
+      "observationsCount": 72,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-04",
-          "price": 2199,
-          "listPrice": 2969,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-05",
-          "price": 2249.1,
-          "listPrice": 3299,
-          "storeKey": "motorola"
-        },
         {
           "date": "2026-12-05",
           "price": 2199,
@@ -1796,6 +1808,18 @@
           "price": 2399,
           "listPrice": 3299,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2249.1,
+          "listPrice": 3299,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2399,
+          "listPrice": 3299,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -1923,9 +1947,9 @@
       "canonicalModel": "Motorola Moto G Entrada",
       "minObservedPrice": 599,
       "maxObservedPrice": 799,
-      "avgObservedPrice": 669.97,
-      "observationsCount": 53,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 670.88,
+      "observationsCount": 54,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -2112,6 +2136,12 @@
           "price": 699,
           "listPrice": 776.67,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 699,
+          "listPrice": 776.67,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -2120,28 +2150,10 @@
       "canonicalModel": "Motorola Moto G Entrada",
       "minObservedPrice": 1079,
       "maxObservedPrice": 1299,
-      "avgObservedPrice": 1200,
-      "observationsCount": 187,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 1202.21,
+      "observationsCount": 190,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-17",
-          "price": 1079,
-          "listPrice": 1199,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 1168.87,
-          "listPrice": 1346.23,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 1299,
-          "listPrice": 1999,
-          "storeKey": "bemol"
-        },
         {
           "date": "2026-12-18",
           "price": 1079,
@@ -2393,6 +2405,24 @@
           "price": 1299,
           "listPrice": 1999,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1079,
+          "listPrice": 1199,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1268.47,
+          "listPrice": 1465,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1299,
+          "listPrice": 1999,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -2402,33 +2432,9 @@
       "minObservedPrice": 1405.05,
       "maxObservedPrice": 1929,
       "avgObservedPrice": 1570.42,
-      "observationsCount": 214,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 218,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-18",
-          "price": 1405.05,
-          "listPrice": 1599,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 1499,
-          "listPrice": 1665.56,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 1463.66,
-          "listPrice": 1801.31,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 1929,
-          "listPrice": 2999,
-          "storeKey": "bemol"
-        },
         {
           "date": "2026-12-19",
           "price": 1405.05,
@@ -2674,6 +2680,30 @@
           "price": 1405.05,
           "listPrice": 1599,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1499,
+          "listPrice": 1665.56,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1463.66,
+          "listPrice": 1648.78,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1929,
+          "listPrice": 2999,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1405.05,
+          "listPrice": 1599,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -2683,28 +2713,10 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2088.64,
-      "observationsCount": 174,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 177,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
-          "date": "2026-12-17",
-          "price": 1999,
-          "listPrice": 2221.11,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 2067.91,
-          "listPrice": 2199.9,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 2199,
-          "listPrice": 2799,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-18",
           "price": 1999,
           "listPrice": 2221.11,
@@ -2952,6 +2964,24 @@
         },
         {
           "date": "2026-12-22",
+          "price": 2199,
+          "listPrice": 2799,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1999,
+          "listPrice": 2221.11,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2067.91,
+          "listPrice": 2199.9,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
           "price": 2199,
           "listPrice": 2799,
           "storeKey": "bemol"
@@ -2963,9 +2993,9 @@
       "canonicalModel": "Motorola Moto g Max 5G",
       "minObservedPrice": 1999.2,
       "maxObservedPrice": 2499,
-      "avgObservedPrice": 2418.39,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2420.91,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -3152,6 +3182,12 @@
           "price": 2499,
           "listPrice": 2776.67,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2499,
+          "listPrice": 2776.67,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -3160,28 +3196,10 @@
       "canonicalModel": "Motorola Moto G 5G",
       "minObservedPrice": 989.1,
       "maxObservedPrice": 1399,
-      "avgObservedPrice": 1230.43,
-      "observationsCount": 152,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 1235.07,
+      "observationsCount": 155,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-17",
-          "price": 989.1,
-          "listPrice": 1199,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 1290.07,
-          "listPrice": 1387.17,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 1399,
-          "listPrice": 1699,
-          "storeKey": "bemol"
-        },
         {
           "date": "2026-12-18",
           "price": 989.1,
@@ -3433,6 +3451,24 @@
           "price": 1399,
           "listPrice": 1699,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1199,
+          "listPrice": 1443.33,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1288.98,
+          "listPrice": 1486.63,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1399,
+          "listPrice": 1699,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -3442,8 +3478,8 @@
       "minObservedPrice": 899.1,
       "maxObservedPrice": 899.1,
       "avgObservedPrice": 899.1,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -3624,6 +3660,12 @@
           "price": 899.1,
           "listPrice": 999,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 899.1,
+          "listPrice": 999,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -3632,22 +3674,10 @@
       "canonicalModel": "Motorola Edge 5G",
       "minObservedPrice": 2868.93,
       "maxObservedPrice": 5999,
-      "avgObservedPrice": 4464.97,
-      "observationsCount": 146,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 4428.05,
+      "observationsCount": 148,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-16",
-          "price": 5999,
-          "listPrice": 5999,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-16",
-          "price": 4499,
-          "listPrice": 4998.89,
-          "storeKey": "motorola"
-        },
         {
           "date": "2026-12-16",
           "price": 4338.92,
@@ -3905,6 +3935,18 @@
           "price": 4499,
           "listPrice": 5999,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4499,
+          "listPrice": 4998.89,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4337.61,
+          "listPrice": 5148.86,
+          "storeKey": "fastshop"
         }
       ]
     },
@@ -3913,9 +3955,9 @@
       "canonicalModel": "Motorola Edge Fusion 5G",
       "minObservedPrice": 2699.1,
       "maxObservedPrice": 3059.1,
-      "avgObservedPrice": 2745.55,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2744.1,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -4102,6 +4144,12 @@
           "price": 2699.1,
           "listPrice": 4199,
           "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2699.1,
+          "listPrice": 4199,
+          "storeKey": "motorola"
         }
       ]
     },
@@ -4110,16 +4158,10 @@
       "canonicalModel": "Samsung Galaxy A06/A07",
       "minObservedPrice": 874.11,
       "maxObservedPrice": 1152.21,
-      "avgObservedPrice": 966.28,
-      "observationsCount": 120,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 965.99,
+      "observationsCount": 121,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-06",
-          "price": 1002.9,
-          "listPrice": 1021.62,
-          "storeKey": "angeloni"
-        },
         {
           "date": "2026-12-07",
           "price": 921.11,
@@ -4383,6 +4425,12 @@
           "price": 989.9,
           "listPrice": 1362.54,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 989.9,
+          "listPrice": 1362.54,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -4391,9 +4439,9 @@
       "canonicalModel": "Samsung Galaxy A26/A27 5G",
       "minObservedPrice": 1804.05,
       "maxObservedPrice": 2374.05,
-      "avgObservedPrice": 2211.84,
-      "observationsCount": 108,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2216.07,
+      "observationsCount": 110,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-13",
@@ -4402,18 +4450,6 @@
           "storeKey": "angeloni"
         },
         {
-          "date": "2026-12-13",
-          "price": 2301.28,
-          "listPrice": 2556.98,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-13",
-          "price": 1804.05,
-          "listPrice": 2499,
-          "storeKey": "angeloni"
-        },
-        {
           "date": "2026-12-14",
           "price": 2301.28,
           "listPrice": 2556.98,
@@ -4661,6 +4697,18 @@
         },
         {
           "date": "2026-12-22",
+          "price": 1994.05,
+          "listPrice": 2499,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2301.28,
+          "listPrice": 2556.98,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
           "price": 1994.05,
           "listPrice": 2499,
           "storeKey": "angeloni"
@@ -4672,22 +4720,10 @@
       "canonicalModel": "Samsung Galaxy A16/A17",
       "minObservedPrice": 1337.9,
       "maxObservedPrice": 2440.7,
-      "avgObservedPrice": 1680.37,
-      "observationsCount": 133,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 1688.28,
+      "observationsCount": 135,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-10",
-          "price": 1381.19,
-          "listPrice": 1644.27,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-11",
-          "price": 1479.84,
-          "listPrice": 1644.27,
-          "storeKey": "fastshop"
-        },
         {
           "date": "2026-12-11",
           "price": 1599,
@@ -4945,6 +4981,18 @@
           "price": 1337.9,
           "listPrice": 1930.74,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1879,
+          "listPrice": 1899,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1337.9,
+          "listPrice": 1930.74,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -4953,34 +5001,10 @@
       "canonicalModel": "Samsung Galaxy S26",
       "minObservedPrice": 4882.56,
       "maxObservedPrice": 8982.83,
-      "avgObservedPrice": 6109.85,
-      "observationsCount": 187,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 6171.88,
+      "observationsCount": 191,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-18",
-          "price": 4998.84,
-          "listPrice": 9766.28,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 6074.92,
-          "listPrice": 6707.16,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 6199,
-          "listPrice": 7799,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 4899,
-          "listPrice": 5251,
-          "storeKey": "bemol"
-        },
         {
           "date": "2026-12-19",
           "price": 4998.84,
@@ -5226,6 +5250,30 @@
           "price": 4882.56,
           "listPrice": 9766.28,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 8982.83,
+          "listPrice": 10118.91,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 6199,
+          "listPrice": 7799,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4899,
+          "listPrice": 5251,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4882.56,
+          "listPrice": 9766.28,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -5234,16 +5282,10 @@
       "canonicalModel": "Samsung Galaxy A36/A37 5G",
       "minObservedPrice": 1424,
       "maxObservedPrice": 3819.11,
-      "avgObservedPrice": 2646.92,
-      "observationsCount": 63,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2617,
+      "observationsCount": 64,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-11-23",
-          "price": 3819.11,
-          "listPrice": 4339.9,
-          "storeKey": "angeloni"
-        },
         {
           "date": "2026-11-24",
           "price": 2499.3,
@@ -5507,6 +5549,12 @@
           "price": 2472.71,
           "listPrice": 2658.83,
           "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2472.71,
+          "listPrice": 2658.83,
+          "storeKey": "fastshop"
         }
       ]
     },
@@ -5515,28 +5563,10 @@
       "canonicalModel": "Samsung Galaxy A56/A57",
       "minObservedPrice": 2263.9,
       "maxObservedPrice": 3799,
-      "avgObservedPrice": 2903.85,
-      "observationsCount": 128,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2899.41,
+      "observationsCount": 131,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-17",
-          "price": 3799,
-          "listPrice": 3799,
-          "storeKey": "fujioka"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 2537.92,
-          "listPrice": 2887.78,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 2463.9,
-          "listPrice": 2953.5,
-          "storeKey": "angeloni"
-        },
         {
           "date": "2026-12-17",
           "price": 3799,
@@ -5785,6 +5815,24 @@
         },
         {
           "date": "2026-12-22",
+          "price": 3799,
+          "listPrice": 3799,
+          "storeKey": "fujioka"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2537.92,
+          "listPrice": 2887.78,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2263.9,
+          "listPrice": 2953.5,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
           "price": 3799,
           "listPrice": 3799,
           "storeKey": "fujioka"
@@ -6266,9 +6314,9 @@
       "canonicalModel": "Samsung Z Fold 7 12GB",
       "minObservedPrice": 9720,
       "maxObservedPrice": 10800,
-      "avgObservedPrice": 10332,
-      "observationsCount": 53,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 10312.26,
+      "observationsCount": 54,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -6446,6 +6494,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 9720,
+          "listPrice": 13299,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
           "price": 9720,
           "listPrice": 13299,
           "storeKey": "bemol"
@@ -6457,9 +6511,9 @@
       "canonicalModel": "Samsung Galaxy S26",
       "minObservedPrice": 5999,
       "maxObservedPrice": 11299,
-      "avgObservedPrice": 8189.65,
-      "observationsCount": 53,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 8208.69,
+      "observationsCount": 54,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -6646,6 +6700,12 @@
           "price": 8799,
           "listPrice": 11299,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 8799,
+          "listPrice": 11299,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -6654,9 +6714,9 @@
       "canonicalModel": "Samsung Galaxy A16/A17",
       "minObservedPrice": 949.05,
       "maxObservedPrice": 1399,
-      "avgObservedPrice": 1164.58,
-      "observationsCount": 107,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 1166.8,
+      "observationsCount": 109,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-13",
@@ -6665,18 +6725,6 @@
           "storeKey": "angeloni"
         },
         {
-          "date": "2026-12-13",
-          "price": 1299,
-          "listPrice": 1499,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-13",
-          "price": 949.05,
-          "listPrice": 1499,
-          "storeKey": "angeloni"
-        },
-        {
           "date": "2026-12-14",
           "price": 1299,
           "listPrice": 1499,
@@ -6926,6 +6974,18 @@
           "date": "2026-12-22",
           "price": 949.05,
           "listPrice": 1499,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1399,
+          "listPrice": 1499,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 949.05,
+          "listPrice": 1299,
           "storeKey": "angeloni"
         }
       ]
@@ -7102,9 +7162,9 @@
       "canonicalModel": "Apple iPhone 15",
       "minObservedPrice": 4699,
       "maxObservedPrice": 5299,
-      "avgObservedPrice": 4734,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 4732.87,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -7285,6 +7345,12 @@
           "price": 4699,
           "listPrice": 5499,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4699,
+          "listPrice": 5499,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -7328,9 +7394,9 @@
       "canonicalModel": "Apple iPhone Pro (Nova Geração)",
       "minObservedPrice": 10421.5,
       "maxObservedPrice": 11999,
-      "avgObservedPrice": 11444.53,
-      "observationsCount": 55,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 11417.31,
+      "observationsCount": 56,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -7529,6 +7595,12 @@
           "price": 10519,
           "listPrice": 11999,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 10519,
+          "listPrice": 11999,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -7537,9 +7609,9 @@
       "canonicalModel": "Apple iPhone Pro Max (Nova Geração)",
       "minObservedPrice": 12799,
       "maxObservedPrice": 14499,
-      "avgObservedPrice": 14102.33,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 14115.13,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -7717,6 +7789,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 14499,
+          "listPrice": 14499,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
           "price": 14499,
           "listPrice": 14499,
           "storeKey": "bemol"
@@ -7728,9 +7806,9 @@
       "canonicalModel": "Apple iPhone Pro Max (Nova Geração)",
       "minObservedPrice": 11399,
       "maxObservedPrice": 12999,
-      "avgObservedPrice": 12092.55,
-      "observationsCount": 54,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 12070.88,
+      "observationsCount": 55,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -7917,6 +7995,12 @@
           "price": 11399,
           "listPrice": 12999,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 11399,
+          "listPrice": 12999,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -7925,9 +8009,9 @@
       "canonicalModel": "Apple iPhone 16e",
       "minObservedPrice": 3499,
       "maxObservedPrice": 3999,
-      "avgObservedPrice": 3647.28,
-      "observationsCount": 48,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 3642.33,
+      "observationsCount": 49,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -8099,6 +8183,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 3499,
+          "listPrice": 3699,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
           "price": 3499,
           "listPrice": 3699,
           "storeKey": "bemol"
@@ -8312,22 +8402,10 @@
       "canonicalModel": "Samsung Galaxy A56/A57",
       "minObservedPrice": 2673.26,
       "maxObservedPrice": 4068.6,
-      "avgObservedPrice": 2873.19,
-      "observationsCount": 61,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2881.36,
+      "observationsCount": 63,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-11-26",
-          "price": 2673.26,
-          "listPrice": 6045.35,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-11-27",
-          "price": 2673.26,
-          "listPrice": 6045.35,
-          "storeKey": "angeloni"
-        },
         {
           "date": "2026-11-28",
           "price": 2673.26,
@@ -8585,6 +8663,18 @@
           "price": 2894.19,
           "listPrice": 6510.47,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2819.92,
+          "listPrice": 3176.56,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2894.19,
+          "listPrice": 6510.47,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -8593,22 +8683,10 @@
       "canonicalModel": "Samsung Galaxy A36/A37 5G",
       "minObservedPrice": 2205.81,
       "maxObservedPrice": 3475.58,
-      "avgObservedPrice": 2568.09,
-      "observationsCount": 102,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2537.23,
+      "observationsCount": 104,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-13",
-          "price": 3475.58,
-          "listPrice": 5580.23,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-13",
-          "price": 2494.41,
-          "listPrice": 2682.16,
-          "storeKey": "fastshop"
-        },
         {
           "date": "2026-12-13",
           "price": 3475.58,
@@ -8866,6 +8944,18 @@
           "price": 2205.81,
           "listPrice": 5463.95,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2375.63,
+          "listPrice": 2887.78,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2205.81,
+          "listPrice": 5463.95,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -8874,28 +8964,10 @@
       "canonicalModel": "Samsung Galaxy A26/A27 5G",
       "minObservedPrice": 1973.26,
       "maxObservedPrice": 2549,
-      "avgObservedPrice": 2241.14,
-      "observationsCount": 133,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2241.09,
+      "observationsCount": 136,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
-        {
-          "date": "2026-12-17",
-          "price": 2199,
-          "listPrice": 2469,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 1975.58,
-          "listPrice": 3719.77,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-17",
-          "price": 2549,
-          "listPrice": 2549,
-          "storeKey": "fujioka"
-        },
         {
           "date": "2026-12-18",
           "price": 2199,
@@ -9147,6 +9219,24 @@
           "price": 2549,
           "listPrice": 2549,
           "storeKey": "fujioka"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2199,
+          "listPrice": 2469,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1973.26,
+          "listPrice": 3719.77,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2549,
+          "listPrice": 2549,
+          "storeKey": "fujioka"
         }
       ]
     },
@@ -9184,9 +9274,9 @@
       "canonicalModel": "Apple iPhone X 256GB",
       "minObservedPrice": 663.17,
       "maxObservedPrice": 703.12,
-      "avgObservedPrice": 686.57,
-      "observationsCount": 19,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 686.07,
+      "observationsCount": 20,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -9271,6 +9361,12 @@
           "price": 679.15,
           "listPrice": 979,
           "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 679.15,
+          "listPrice": 979,
+          "storeKey": "trocafone"
         }
       ]
     },
@@ -9350,9 +9446,9 @@
       "canonicalModel": "Motorola Edge 5G",
       "minObservedPrice": 747.15,
       "maxObservedPrice": 1376.15,
-      "avgObservedPrice": 898.73,
-      "observationsCount": 49,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 897.36,
+      "observationsCount": 50,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -9563,6 +9659,12 @@
           "price": 849.15,
           "listPrice": 1229,
           "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 849.15,
+          "listPrice": 1229,
+          "storeKey": "trocafone"
         }
       ]
     },
@@ -9624,9 +9726,9 @@
       "canonicalModel": "Apple iPhone 13",
       "minObservedPrice": 1933.07,
       "maxObservedPrice": 2155.12,
-      "avgObservedPrice": 2079.13,
-      "observationsCount": 31,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2078.85,
+      "observationsCount": 32,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -9753,6 +9855,12 @@
           "price": 2073.15,
           "listPrice": 2999,
           "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2073.15,
+          "listPrice": 2999,
+          "storeKey": "trocafone"
         }
       ]
     },
@@ -9761,9 +9869,9 @@
       "canonicalModel": "Apple iPhone 13",
       "minObservedPrice": 1883.27,
       "maxObservedPrice": 2146.32,
-      "avgObservedPrice": 2042.28,
-      "observationsCount": 31,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2038.66,
+      "observationsCount": 32,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -9887,6 +9995,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 1962.65,
+          "listPrice": 2839,
+          "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
           "price": 1962.65,
           "listPrice": 2839,
           "storeKey": "trocafone"
@@ -10105,9 +10219,9 @@
       "canonicalModel": "Apple iPhone X Prateado",
       "minObservedPrice": 979.2,
       "maxObservedPrice": 1109.7,
-      "avgObservedPrice": 1004.06,
-      "observationsCount": 30,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 1002.93,
+      "observationsCount": 31,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -10234,6 +10348,12 @@
           "price": 979.2,
           "listPrice": 1088,
           "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 979.2,
+          "listPrice": 1088,
+          "storeKey": "trocafone"
         }
       ]
     },
@@ -10318,9 +10438,9 @@
       "canonicalModel": "Apple iPhone 17 256GB iOS",
       "minObservedPrice": 6199,
       "maxObservedPrice": 7999,
-      "avgObservedPrice": 7913.29,
-      "observationsCount": 39,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 7917.18,
+      "observationsCount": 40,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-11-25",
@@ -10444,6 +10564,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 7999,
+          "listPrice": 7999,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
           "price": 7999,
           "listPrice": 7999,
           "storeKey": "bemol"
@@ -10727,8 +10853,8 @@
       "minObservedPrice": 2192.15,
       "maxObservedPrice": 2192.15,
       "avgObservedPrice": 2192.15,
-      "observationsCount": 6,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 7,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-01",
@@ -10759,6 +10885,12 @@
           "price": 2192.15,
           "listPrice": 3169,
           "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2192.15,
+          "listPrice": 3169,
+          "storeKey": "trocafone"
         }
       ]
     },
@@ -10767,9 +10899,9 @@
       "canonicalModel": "Apple iPhone 13",
       "minObservedPrice": 2289.97,
       "maxObservedPrice": 2427.92,
-      "avgObservedPrice": 2362.71,
-      "observationsCount": 37,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 2361.94,
+      "observationsCount": 38,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-03",
@@ -10902,6 +11034,12 @@
           "price": 2345.15,
           "listPrice": 3389,
           "storeKey": "trocafone"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2345.15,
+          "listPrice": 3389,
+          "storeKey": "trocafone"
         }
       ]
     },
@@ -10910,9 +11048,9 @@
       "canonicalModel": "Motorola Signature 6.8” 512GB 5G",
       "minObservedPrice": 5565.07,
       "maxObservedPrice": 5983.95,
-      "avgObservedPrice": 5653.26,
-      "observationsCount": 37,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 5648.85,
+      "observationsCount": 38,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-04",
@@ -11027,6 +11165,12 @@
           "price": 5565.07,
           "listPrice": 5983.95,
           "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 5565.07,
+          "listPrice": 6699,
+          "storeKey": "fastshop"
         }
       ]
     },
@@ -11035,9 +11179,9 @@
       "canonicalModel": "Apple Iphone 17 256GB Tela",
       "minObservedPrice": 6999,
       "maxObservedPrice": 8159,
-      "avgObservedPrice": 7901.22,
-      "observationsCount": 35,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "avgObservedPrice": 7853.74,
+      "observationsCount": 36,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-05",
@@ -11143,6 +11287,12 @@
         },
         {
           "date": "2026-12-22",
+          "price": 6999,
+          "listPrice": 8159,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
           "price": 6999,
           "listPrice": 8159,
           "storeKey": "bemol"
@@ -11253,8 +11403,8 @@
       "minObservedPrice": 17499,
       "maxObservedPrice": 17499,
       "avgObservedPrice": 17499,
-      "observationsCount": 26,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 27,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-10",
@@ -11333,6 +11483,12 @@
           "price": 17499,
           "listPrice": 17499,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 17499,
+          "listPrice": 17499,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -11393,8 +11549,8 @@
       "minObservedPrice": 4199,
       "maxObservedPrice": 4199,
       "avgObservedPrice": 4199,
-      "observationsCount": 19,
-      "lastObservedAt": "2026-12-22T23:13:28.335Z",
+      "observationsCount": 20,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-16",
@@ -11437,6 +11593,12 @@
           "price": 4199,
           "listPrice": 4551,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 4199,
+          "listPrice": 4551,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -11445,9 +11607,9 @@
       "canonicalModel": "Samsung Galaxy A08 Tela 6,7",
       "minObservedPrice": 1072.2,
       "maxObservedPrice": 1073.17,
-      "avgObservedPrice": 1072.36,
-      "observationsCount": 12,
-      "lastObservedAt": "2026-12-22T00:43:29.985Z",
+      "avgObservedPrice": 1072.34,
+      "observationsCount": 13,
+      "lastObservedAt": "2026-12-23T06:08:50.150Z",
       "points": [
         {
           "date": "2026-12-18",
@@ -11483,6 +11645,12 @@
           "date": "2026-12-22",
           "price": 1072.2,
           "listPrice": 1327.1,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 1072.2,
+          "listPrice": 1263.9,
           "storeKey": "fastshop"
         }
       ]
