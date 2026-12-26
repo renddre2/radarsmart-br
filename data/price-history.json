@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:17:04.949Z",
+  "updatedAt": "2026-12-26T21:57:08.719Z",
   "records": {
     "motorola-edge-pro-5g-256gb-novo": {
       "canonicalKey": "motorola-edge-pro-5g-256gb-novo",
@@ -191,28 +191,10 @@
       "canonicalModel": "Motorola Edge 5G",
       "minObservedPrice": 3220.5,
       "maxObservedPrice": 3599,
-      "avgObservedPrice": 3357.76,
-      "observationsCount": 176,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 3364.42,
+      "observationsCount": 179,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
-        {
-          "date": "2026-12-21",
-          "price": 3299,
-          "listPrice": 3665.56,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 3220.5,
-          "listPrice": 3462.9,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 3299,
-          "listPrice": 3665.56,
-          "storeKey": "motorola"
-        },
         {
           "date": "2026-12-21",
           "price": 3220.5,
@@ -464,6 +446,24 @@
           "price": 3599,
           "listPrice": 4599,
           "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 3299,
+          "listPrice": 3665.56,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 3220.5,
+          "listPrice": 3462.9,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 3599,
+          "listPrice": 4599,
+          "storeKey": "bemol"
         }
       ]
     },
@@ -472,35 +472,11 @@
       "canonicalModel": "Motorola Moto G Entrada",
       "minObservedPrice": 899.1,
       "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 1077.55,
-      "observationsCount": 238,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 1077.97,
+      "observationsCount": 242,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-22",
-          "price": 1362.54,
-          "listPrice": 1362.54,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-23",
-          "price": 899.1,
-          "listPrice": 999,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-23",
-          "price": 1015.11,
-          "listPrice": 1079.9,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-23",
-          "price": 999,
-          "listPrice": 1499,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-23",
           "price": 1362.54,
           "listPrice": 1362.54,
@@ -694,6 +670,30 @@
         },
         {
           "date": "2026-12-25",
+          "price": 1362.54,
+          "listPrice": 1362.54,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 899.1,
+          "listPrice": 999,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1033.91,
+          "listPrice": 1099.9,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 999,
+          "listPrice": 1499,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
           "price": 1362.54,
           "listPrice": 1362.54,
           "storeKey": "angeloni"
@@ -754,8 +754,8 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2052.66,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1011,8 +1011,8 @@
       "minObservedPrice": 4679.1,
       "maxObservedPrice": 5579.1,
       "avgObservedPrice": 4795.23,
-      "observationsCount": 48,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 49,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1208,8 +1208,8 @@
       "minObservedPrice": 3869.1,
       "maxObservedPrice": 3869.1,
       "avgObservedPrice": 3869.1,
-      "observationsCount": 64,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 65,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1417,8 +1417,8 @@
       "minObservedPrice": 4499.1,
       "maxObservedPrice": 8099.1,
       "avgObservedPrice": 6453.39,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -1638,8 +1638,8 @@
       "minObservedPrice": 2249.1,
       "maxObservedPrice": 2999,
       "avgObservedPrice": 2361.06,
-      "observationsCount": 83,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 84,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-08",
@@ -2038,8 +2038,8 @@
       "minObservedPrice": 599,
       "maxObservedPrice": 799,
       "avgObservedPrice": 673.29,
-      "observationsCount": 64,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 65,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -2259,28 +2259,10 @@
       "minObservedPrice": 1079,
       "maxObservedPrice": 1299,
       "avgObservedPrice": 1215.49,
-      "observationsCount": 220,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 223,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-21",
-          "price": 1079,
-          "listPrice": 1199,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 1268.47,
-          "listPrice": 1538.25,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 1299,
-          "listPrice": 1999,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-22",
           "price": 1079,
           "listPrice": 1199,
@@ -2492,6 +2474,24 @@
         },
         {
           "date": "2026-12-25",
+          "price": 1299,
+          "listPrice": 1999,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1079,
+          "listPrice": 1199,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1268.47,
+          "listPrice": 1465,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
           "price": 1299,
           "listPrice": 1999,
           "storeKey": "bemol"
@@ -2539,35 +2539,11 @@
       "canonicalModel": "Motorola Moto G 5G",
       "minObservedPrice": 1405.05,
       "maxObservedPrice": 1929,
-      "avgObservedPrice": 1574.01,
-      "observationsCount": 258,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 1575.2,
+      "observationsCount": 262,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-22",
-          "price": 1405.05,
-          "listPrice": 1599,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-23",
-          "price": 1499,
-          "listPrice": 1665.56,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-23",
-          "price": 1463.66,
-          "listPrice": 1648.78,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-23",
-          "price": 1929,
-          "listPrice": 2999,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-23",
           "price": 1405.05,
           "listPrice": 1599,
@@ -2799,6 +2775,30 @@
           "date": "2026-12-26",
           "price": 1463.66,
           "listPrice": 1648.78,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1929,
+          "listPrice": 2999,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1405.05,
+          "listPrice": 1599,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1499,
+          "listPrice": 1665.56,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1517.48,
+          "listPrice": 1715.53,
           "storeKey": "fastshop"
         },
         {
@@ -2821,8 +2821,8 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2091.55,
-      "observationsCount": 205,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 208,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-21",
@@ -2837,24 +2837,6 @@
           "storeKey": "bemol"
         },
         {
-          "date": "2026-12-21",
-          "price": 1999,
-          "listPrice": 2221.11,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 2067.91,
-          "listPrice": 2199.9,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 2199,
-          "listPrice": 2799,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-22",
           "price": 1999,
           "listPrice": 2221.11,
@@ -3054,6 +3036,24 @@
         },
         {
           "date": "2026-12-25",
+          "price": 2199,
+          "listPrice": 2799,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1999,
+          "listPrice": 2221.11,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2067.91,
+          "listPrice": 2199.9,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
           "price": 2199,
           "listPrice": 2799,
           "storeKey": "bemol"
@@ -3102,8 +3102,8 @@
       "minObservedPrice": 1999.2,
       "maxObservedPrice": 2499,
       "avgObservedPrice": 2427.6,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -3322,29 +3322,11 @@
       "canonicalModel": "Motorola Moto G 5G",
       "minObservedPrice": 989.1,
       "maxObservedPrice": 1499,
-      "avgObservedPrice": 1239.47,
-      "observationsCount": 185,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 1241.69,
+      "observationsCount": 188,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-21",
-          "price": 989.1,
-          "listPrice": 1199,
-          "storeKey": "motorola"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 1288.98,
-          "listPrice": 1560.96,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 1399,
-          "listPrice": 1699,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-22",
           "price": 989.1,
           "listPrice": 1199,
@@ -3558,6 +3540,24 @@
           "date": "2026-12-25",
           "price": 1399,
           "listPrice": 1699,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 989.1,
+          "listPrice": 1199,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1288.98,
+          "listPrice": 1386,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1499,
+          "listPrice": 2399,
           "storeKey": "bemol"
         },
         {
@@ -3604,8 +3604,8 @@
       "minObservedPrice": 899.1,
       "maxObservedPrice": 899.1,
       "avgObservedPrice": 899.1,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -3819,21 +3819,9 @@
       "minObservedPrice": 4337.61,
       "maxObservedPrice": 4499,
       "avgObservedPrice": 4423.68,
-      "observationsCount": 168,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 170,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
-        {
-          "date": "2026-12-19",
-          "price": 4337.61,
-          "listPrice": 5012.14,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 4499,
-          "listPrice": 5999,
-          "storeKey": "bemol"
-        },
         {
           "date": "2026-12-19",
           "price": 4337.61,
@@ -4091,6 +4079,18 @@
           "price": 4337.61,
           "listPrice": 5148.86,
           "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 4499,
+          "listPrice": 4998.89,
+          "storeKey": "motorola"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 4337.61,
+          "listPrice": 4773.47,
+          "storeKey": "fastshop"
         }
       ]
     },
@@ -4100,8 +4100,8 @@
       "minObservedPrice": 2699.1,
       "maxObservedPrice": 3059.1,
       "avgObservedPrice": 2740.24,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -4321,8 +4321,8 @@
       "minObservedPrice": 874.11,
       "maxObservedPrice": 1152.21,
       "avgObservedPrice": 967.98,
-      "observationsCount": 131,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 132,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-08",
@@ -4600,24 +4600,12 @@
       "canonicalKey": "samsung-galaxy-a26-a27-5g-256gb-novo",
       "canonicalModel": "Samsung Galaxy A26/A27 5G",
       "minObservedPrice": 1994.05,
-      "maxObservedPrice": 2374.05,
-      "avgObservedPrice": 2152.7,
-      "observationsCount": 130,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "maxObservedPrice": 2301.28,
+      "avgObservedPrice": 2144.25,
+      "observationsCount": 132,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-18",
-          "price": 2374.05,
-          "listPrice": 2499,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 2301.28,
-          "listPrice": 2556.98,
-          "storeKey": "fastshop"
-        },
-        {
           "date": "2026-12-19",
           "price": 1994.05,
           "listPrice": 2499,
@@ -4847,6 +4835,18 @@
         },
         {
           "date": "2026-12-25",
+          "price": 1994.05,
+          "listPrice": 2499,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2301.28,
+          "listPrice": 2556.98,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
           "price": 1994.05,
           "listPrice": 2499,
           "storeKey": "angeloni"
@@ -4882,22 +4882,10 @@
       "canonicalModel": "Samsung Galaxy A16/A17",
       "minObservedPrice": 1337.9,
       "maxObservedPrice": 2440.7,
-      "avgObservedPrice": 1729.88,
-      "observationsCount": 155,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 1726.73,
+      "observationsCount": 157,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
-        {
-          "date": "2026-12-16",
-          "price": 1479.84,
-          "listPrice": 1644.27,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-16",
-          "price": 1879,
-          "listPrice": 1899,
-          "storeKey": "bemol"
-        },
         {
           "date": "2026-12-16",
           "price": 1381.19,
@@ -5155,6 +5143,18 @@
           "price": 1337.9,
           "listPrice": 1930.74,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1879,
+          "listPrice": 1899,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1337.9,
+          "listPrice": 1930.74,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -5163,30 +5163,12 @@
       "canonicalModel": "Samsung Galaxy S26",
       "minObservedPrice": 4882.56,
       "maxObservedPrice": 8982.83,
-      "avgObservedPrice": 6194.38,
-      "observationsCount": 222,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 6191.8,
+      "observationsCount": 225,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-22",
-          "price": 4899,
-          "listPrice": 5251,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-22",
-          "price": 4998.84,
-          "listPrice": 9766.28,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-22",
-          "price": 8982.83,
-          "listPrice": 10624.86,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-22",
           "price": 6199,
           "listPrice": 7799,
           "storeKey": "bemol"
@@ -5397,6 +5379,24 @@
         },
         {
           "date": "2026-12-25",
+          "price": 4882.56,
+          "listPrice": 9766.28,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 8982.83,
+          "listPrice": 10118.91,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 4899,
+          "listPrice": 6299,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
           "price": 4882.56,
           "listPrice": 9766.28,
           "storeKey": "angeloni"
@@ -5445,8 +5445,8 @@
       "minObservedPrice": 1424,
       "maxObservedPrice": 3819.11,
       "avgObservedPrice": 2585.9,
-      "observationsCount": 74,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 75,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -5726,27 +5726,9 @@
       "minObservedPrice": 2263.9,
       "maxObservedPrice": 3799,
       "avgObservedPrice": 2866.94,
-      "observationsCount": 161,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 164,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
-        {
-          "date": "2026-12-21",
-          "price": 2537.92,
-          "listPrice": 3032.17,
-          "storeKey": "fastshop"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 2263.9,
-          "listPrice": 2953.5,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 3799,
-          "listPrice": 3799,
-          "storeKey": "fujioka"
-        },
         {
           "date": "2026-12-22",
           "price": 2537.92,
@@ -5998,6 +5980,24 @@
           "price": 3799,
           "listPrice": 3799,
           "storeKey": "fujioka"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2537.92,
+          "listPrice": 3176.56,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2263.9,
+          "listPrice": 2953.5,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 3799,
+          "listPrice": 3799,
+          "storeKey": "fujioka"
         }
       ]
     },
@@ -6007,8 +6007,8 @@
       "minObservedPrice": 8999,
       "maxObservedPrice": 13599,
       "avgObservedPrice": 11374.1,
-      "observationsCount": 57,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 58,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -6501,8 +6501,8 @@
       "minObservedPrice": 9720,
       "maxObservedPrice": 10800,
       "avgObservedPrice": 10260,
-      "observationsCount": 64,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 65,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -6716,8 +6716,8 @@
       "minObservedPrice": 5999,
       "maxObservedPrice": 11299,
       "avgObservedPrice": 8259.29,
-      "observationsCount": 64,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 65,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -6937,22 +6937,10 @@
       "minObservedPrice": 949.05,
       "maxObservedPrice": 1399,
       "avgObservedPrice": 1169.03,
-      "observationsCount": 129,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 131,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-18",
-          "price": 949.05,
-          "listPrice": 1299,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 1399,
-          "listPrice": 1499,
-          "storeKey": "bemol"
-        },
-        {
           "date": "2026-12-19",
           "price": 949.05,
           "listPrice": 1299,
@@ -7184,6 +7172,18 @@
           "date": "2026-12-25",
           "price": 949.05,
           "listPrice": 1299,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1399,
+          "listPrice": 1499,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 949.05,
+          "listPrice": 1499,
           "storeKey": "angeloni"
         },
         {
@@ -7385,8 +7385,8 @@
       "minObservedPrice": 4299,
       "maxObservedPrice": 5299,
       "avgObservedPrice": 4718.12,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -7635,8 +7635,8 @@
       "minObservedPrice": 10421.5,
       "maxObservedPrice": 11999,
       "avgObservedPrice": 11344.47,
-      "observationsCount": 66,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 67,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -7868,8 +7868,8 @@
       "minObservedPrice": 12799,
       "maxObservedPrice": 14499,
       "avgObservedPrice": 14149,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -8083,8 +8083,8 @@
       "minObservedPrice": 11399,
       "maxObservedPrice": 12999,
       "avgObservedPrice": 12013.29,
-      "observationsCount": 65,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 66,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -8304,8 +8304,8 @@
       "minObservedPrice": 3499,
       "maxObservedPrice": 3999,
       "avgObservedPrice": 3629.3,
-      "observationsCount": 59,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 60,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -8715,21 +8715,9 @@
       "minObservedPrice": 2819.92,
       "maxObservedPrice": 4068.6,
       "avgObservedPrice": 2910.08,
-      "observationsCount": 83,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 85,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
-        {
-          "date": "2026-12-18",
-          "price": 2894.19,
-          "listPrice": 6510.47,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 2819.92,
-          "listPrice": 3191,
-          "storeKey": "fastshop"
-        },
         {
           "date": "2026-12-19",
           "price": 2894.19,
@@ -8987,6 +8975,18 @@
           "price": 2894.19,
           "listPrice": 6510.47,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2819.92,
+          "listPrice": 3176.56,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2894.19,
+          "listPrice": 6510.47,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -8995,22 +8995,10 @@
       "canonicalModel": "Samsung Galaxy A36/A37 5G",
       "minObservedPrice": 2205.81,
       "maxObservedPrice": 2494.41,
-      "avgObservedPrice": 2336.91,
-      "observationsCount": 124,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 2336.86,
+      "observationsCount": 126,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
-        {
-          "date": "2026-12-18",
-          "price": 2208.14,
-          "listPrice": 5463.95,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-19",
-          "price": 2494.41,
-          "listPrice": 3027.12,
-          "storeKey": "fastshop"
-        },
         {
           "date": "2026-12-19",
           "price": 2208.14,
@@ -9268,6 +9256,18 @@
           "price": 2205.81,
           "listPrice": 5463.95,
           "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2494.41,
+          "listPrice": 2882.97,
+          "storeKey": "fastshop"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2205.81,
+          "listPrice": 5463.95,
+          "storeKey": "angeloni"
         }
       ]
     },
@@ -9276,29 +9276,11 @@
       "canonicalModel": "Samsung Galaxy A26/A27 5G",
       "minObservedPrice": 1973.26,
       "maxObservedPrice": 2549,
-      "avgObservedPrice": 2240.57,
-      "observationsCount": 166,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "avgObservedPrice": 2240.52,
+      "observationsCount": 169,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
-          "date": "2026-12-21",
-          "price": 2199,
-          "listPrice": 2469,
-          "storeKey": "bemol"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 1975.58,
-          "listPrice": 3719.77,
-          "storeKey": "angeloni"
-        },
-        {
-          "date": "2026-12-21",
-          "price": 2549,
-          "listPrice": 2549,
-          "storeKey": "fujioka"
-        },
-        {
           "date": "2026-12-22",
           "price": 2199,
           "listPrice": 2469,
@@ -9510,6 +9492,24 @@
         },
         {
           "date": "2026-12-25",
+          "price": 2549,
+          "listPrice": 2549,
+          "storeKey": "fujioka"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 2199,
+          "listPrice": 2469,
+          "storeKey": "bemol"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 1973.26,
+          "listPrice": 3719.77,
+          "storeKey": "angeloni"
+        },
+        {
+          "date": "2026-12-26",
           "price": 2549,
           "listPrice": 2549,
           "storeKey": "fujioka"
@@ -9771,8 +9771,8 @@
       "minObservedPrice": 747.15,
       "maxObservedPrice": 1376.15,
       "avgObservedPrice": 893.28,
-      "observationsCount": 60,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 61,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-23",
@@ -10075,8 +10075,8 @@
       "minObservedPrice": 1933.07,
       "maxObservedPrice": 2155.12,
       "avgObservedPrice": 2081.1,
-      "observationsCount": 39,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 40,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -10236,8 +10236,8 @@
       "minObservedPrice": 1883.27,
       "maxObservedPrice": 2146.32,
       "avgObservedPrice": 2032.31,
-      "observationsCount": 39,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 40,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -10498,8 +10498,8 @@
       "minObservedPrice": 1248.65,
       "maxObservedPrice": 1354.32,
       "avgObservedPrice": 1280.68,
-      "observationsCount": 18,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 19,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -10628,8 +10628,8 @@
       "minObservedPrice": 979.2,
       "maxObservedPrice": 1109.7,
       "avgObservedPrice": 1005.3,
-      "observationsCount": 37,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 38,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -10830,8 +10830,8 @@
       "minObservedPrice": 1322.05,
       "maxObservedPrice": 1398.32,
       "avgObservedPrice": 1337.3,
-      "observationsCount": 7,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 8,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-24",
@@ -10871,8 +10871,8 @@
       "minObservedPrice": 6199,
       "maxObservedPrice": 7999,
       "avgObservedPrice": 7927,
-      "observationsCount": 50,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 51,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-11-25",
@@ -11499,8 +11499,8 @@
       "minObservedPrice": 5565.07,
       "maxObservedPrice": 5983.95,
       "avgObservedPrice": 5637.92,
-      "observationsCount": 48,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 49,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-04",
@@ -11648,8 +11648,8 @@
       "minObservedPrice": 6999,
       "maxObservedPrice": 8159,
       "avgObservedPrice": 7737.18,
-      "observationsCount": 46,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 47,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-05",
@@ -11791,8 +11791,8 @@
       "minObservedPrice": 679.77,
       "maxObservedPrice": 720.72,
       "avgObservedPrice": 697.17,
-      "observationsCount": 13,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 14,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-06",
@@ -11907,8 +11907,8 @@
       "minObservedPrice": 17499,
       "maxObservedPrice": 17499,
       "avgObservedPrice": 17499,
-      "observationsCount": 37,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 38,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-10",
@@ -12054,8 +12054,8 @@
       "minObservedPrice": 2599,
       "maxObservedPrice": 2729,
       "avgObservedPrice": 2625,
-      "observationsCount": 10,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 11,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-15",
@@ -12154,8 +12154,8 @@
       "minObservedPrice": 1072.2,
       "maxObservedPrice": 1073.17,
       "avgObservedPrice": 1072.3,
-      "observationsCount": 23,
-      "lastObservedAt": "2026-12-26T13:17:04.949Z",
+      "observationsCount": 24,
+      "lastObservedAt": "2026-12-26T21:57:08.719Z",
       "points": [
         {
           "date": "2026-12-18",
