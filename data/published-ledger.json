@@ -1060,5 +1060,14 @@
     "publishedAt": "2026-12-27T05:53:35.784Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-457-1907",
+    "canonicalKey": "motorola-edge-pro-5g-512gb-motorola-457",
+    "channel": "staged",
+    "publishedPrice": 3869.1,
+    "publishedAt": "2026-12-27T13:28:32.907Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
