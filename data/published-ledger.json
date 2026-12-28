@@ -1096,5 +1096,14 @@
     "publishedAt": "2026-12-28T06:48:08.338Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-413-1803",
+    "canonicalKey": "motorola-edge-fusion-5g-std-motorola-413",
+    "channel": "staged",
+    "publishedPrice": 1999,
+    "publishedAt": "2026-12-28T22:35:00.583Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]
