@@ -14,7 +14,7 @@
     "effectivePrice": 2699.1,
     "discountPct": 36,
     "priceBand": "2200-4000",
-    "availableQuantity": 99999,
+    "availableQuantity": 100,
     "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/181282/EDGE70FUSION_PLUS_1000X1000PX_01.png?v=639174055476830000",
     "originalUrl": "https://www.motorola.com.br/smartphone-motorola-edge-70-fusion-512gb-5g/p",
     "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-edge-70-fusion-512gb-5g/p",
@@ -94,7 +94,7 @@
       "minObservedPrice": 2699.1,
       "maxObservedPrice": 3059.1,
       "avgObservedPrice": 2736.99,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 36,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -123,7 +123,7 @@
         },
         {
           "question": "O preço de R$ 2.699,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.699,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.699,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -136,7 +136,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-413-1803",
@@ -233,7 +233,7 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2047.89,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 28,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -262,7 +262,7 @@
         },
         {
           "question": "O preço de R$ 1.999,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -275,7 +275,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-457-1907",
@@ -372,7 +372,7 @@
       "minObservedPrice": 3869.1,
       "maxObservedPrice": 3869.1,
       "avgObservedPrice": 3869.1,
-      "observationsCount": 71,
+      "observationsCount": 72,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 23,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -401,7 +401,7 @@
         },
         {
           "question": "O preço de R$ 3.869,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.869,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 3.869,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -414,7 +414,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-739655-1555055",
@@ -510,8 +510,8 @@
     "priceStats": {
       "minObservedPrice": 4882.56,
       "maxObservedPrice": 8982.83,
-      "avgObservedPrice": 6288.02,
-      "observationsCount": 242,
+      "avgObservedPrice": 6321.61,
+      "observationsCount": 245,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 30,
       "priceAlertLabel": "Desconto verificado de 30%"
@@ -540,7 +540,7 @@
         },
         {
           "question": "O preço de R$ 6.394,19 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 6.394,19 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 6.394,19 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -548,12 +548,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 4.882,56 e a média é R$ 6.288,02. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 4.882,56 e a média é R$ 6.321,61. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "trocafone-80425-51294",
@@ -650,7 +650,7 @@
       "minObservedPrice": 747.15,
       "maxObservedPrice": 1376.15,
       "avgObservedPrice": 898.4,
-      "observationsCount": 67,
+      "observationsCount": 68,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 29,
       "priceAlertLabel": "Desconto verificado de 29%"
@@ -679,7 +679,7 @@
         },
         {
           "question": "O preço de R$ 1.019,92 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.019,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.019,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -692,7 +692,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-739366-1554767",
@@ -789,7 +789,7 @@
       "minObservedPrice": 2263.9,
       "maxObservedPrice": 3799,
       "avgObservedPrice": 2866.94,
-      "observationsCount": 181,
+      "observationsCount": 184,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 23,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -818,7 +818,7 @@
         },
         {
           "question": "O preço de R$ 2.263,90 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.263,90 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.263,90 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -831,7 +831,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-496-2010",
@@ -928,7 +928,7 @@
       "minObservedPrice": 4679.1,
       "maxObservedPrice": 5579.1,
       "avgObservedPrice": 4784.98,
-      "observationsCount": 55,
+      "observationsCount": 56,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 33,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -956,7 +956,7 @@
         },
         {
           "question": "O preço de R$ 4.679,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.679,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 4.679,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -969,7 +969,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-183626-183609",
@@ -1065,8 +1065,8 @@
     "priceStats": {
       "minObservedPrice": 4882.56,
       "maxObservedPrice": 8982.83,
-      "avgObservedPrice": 6254.8,
-      "observationsCount": 241,
+      "avgObservedPrice": 6288.39,
+      "observationsCount": 244,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 22,
       "priceAlertLabel": "Desconto verificado de 22%"
@@ -1095,7 +1095,7 @@
         },
         {
           "question": "O preço de R$ 4.899,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.899,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 4.899,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -1103,12 +1103,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 4.882,56 e a média é R$ 6.254,80. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 4.882,56 e a média é R$ 6.288,39. O preço atual está praticamente no piso histórico."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-156263-156266",
@@ -1205,7 +1205,7 @@
       "minObservedPrice": 5999,
       "maxObservedPrice": 11299,
       "avgObservedPrice": 8301.89,
-      "observationsCount": 70,
+      "observationsCount": 71,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 22,
       "priceAlertLabel": "Desconto verificado de 22%"
@@ -1234,7 +1234,7 @@
         },
         {
           "question": "O preço de R$ 8.799,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 8.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 8.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -1247,7 +1247,146 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "motorola-482-1965",
+    "slug": "motorola-moto-g-5g-128gb-motorola-482",
+    "canonicalKey": "motorola-moto-g-5g-128gb-novo",
+    "title": "Smartphone Motorola Moto g37 5G 128GB",
+    "brand": "Motorola",
+    "storeKey": "motorola",
+    "storeName": "Motorola Oficial",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1099,
+    "listPrice": 1199,
+    "effectivePrice": 989.1,
+    "discountPct": 21,
+    "priceBand": "ate-1200",
+    "availableQuantity": 99999,
+    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/182912/1.png?v=639264516045930000",
+    "originalUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
+    "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "motorola",
+        "storeLabel": "Motorola Oficial (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 989,10"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G 5G",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" FHD+ 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
+      "chipset": "Dimensity / Snapdragon 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 23
+    },
+    "priceStats": {
+      "minObservedPrice": 989.1,
+      "maxObservedPrice": 1499,
+      "avgObservedPrice": 1245.69,
+      "observationsCount": 207,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 21,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 85,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 24,
+      "trust": 20,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Motorola Moto G 5G (128 GB) por R$ 989,10 atinge Score 85/100 (Menor preço observado no histórico).",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G 5G vendido na Motorola Oficial é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 989,10 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 989,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.245,69. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-670849-1487980",
@@ -1343,8 +1482,8 @@
     "priceStats": {
       "minObservedPrice": 1337.9,
       "maxObservedPrice": 2269,
-      "avgObservedPrice": 1635.15,
-      "observationsCount": 168,
+      "avgObservedPrice": 1631.8,
+      "observationsCount": 170,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 31,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -1372,7 +1511,7 @@
         },
         {
           "question": "O preço de R$ 1.337,90 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.337,90 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.337,90 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -1380,12 +1519,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.337,90 e a média é R$ 1.635,15. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.337,90 e a média é R$ 1.631,80. O preço atual está praticamente no piso histórico."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-155312-155315",
@@ -1402,7 +1541,7 @@
     "effectivePrice": 4499,
     "discountPct": 25,
     "priceBand": "acima-4000",
-    "availableQuantity": 10,
+    "availableQuantity": 1,
     "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/579869/390546.jpg?v=639104955787900000",
     "originalUrl": "https://www.bemol.com.br/smartphone-motorola-edge-70-swarovski-branco-512gb-5gtela-68-3-cameras-50mp-24gb-12gb-ram-12gb-ram-boost-inteligente/p",
     "monetizedUrl": "https://www.bemol.com.br/smartphone-motorola-edge-70-swarovski-branco-512gb-5gtela-68-3-cameras-50mp-24gb-12gb-ram-12gb-ram-boost-inteligente/p",
@@ -1482,7 +1621,7 @@
       "minObservedPrice": 4337.61,
       "maxObservedPrice": 4499,
       "avgObservedPrice": 4423.68,
-      "observationsCount": 184,
+      "observationsCount": 187,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 25,
       "priceAlertLabel": "Desconto verificado de 25%"
@@ -1511,7 +1650,7 @@
         },
         {
           "question": "O preço de R$ 4.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 4.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -1524,146 +1663,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "motorola-482-1965",
-    "slug": "motorola-moto-g-5g-128gb-motorola-482",
-    "canonicalKey": "motorola-moto-g-5g-128gb-novo",
-    "title": "Smartphone Motorola Moto g37 5G 128GB",
-    "brand": "Motorola",
-    "storeKey": "motorola",
-    "storeName": "Motorola Oficial",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1099,
-    "listPrice": 1199,
-    "effectivePrice": 989.1,
-    "discountPct": 20,
-    "priceBand": "ate-1200",
-    "availableQuantity": 99999,
-    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/182912/1.png?v=639264516045930000",
-    "originalUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
-    "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "motorola",
-        "storeLabel": "Motorola Oficial (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.motorola.com.br/smartphone-motorola-moto-g37-5g-128gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 989,10"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G 5G",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" FHD+ 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
-      "chipset": "Dimensity / Snapdragon 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 23
-    },
-    "priceStats": {
-      "minObservedPrice": 989.1,
-      "maxObservedPrice": 1499,
-      "avgObservedPrice": 1243.47,
-      "observationsCount": 204,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 20,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 84,
-    "scoreBreakdown": {
-      "technical": 27,
-      "discount": 23,
-      "trust": 20,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Moto G 5G (128 GB) por R$ 989,10 atinge Score 84/100 (Menor preço observado no histórico).",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
-        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G 5G vendido na Motorola Oficial é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 989,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 989,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.243,47. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-727396-1542917",
@@ -1759,8 +1759,8 @@
     "priceStats": {
       "minObservedPrice": 1899.05,
       "maxObservedPrice": 2301.28,
-      "avgObservedPrice": 2137.92,
-      "observationsCount": 144,
+      "avgObservedPrice": 2135.81,
+      "observationsCount": 146,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 24,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -1789,7 +1789,7 @@
         },
         {
           "question": "O preço de R$ 1.899,05 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.899,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.899,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -1797,12 +1797,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.899,05 e a média é R$ 2.137,92. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.899,05 e a média é R$ 2.135,81. O preço atual está praticamente no piso histórico."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-8545-8545",
@@ -1899,7 +1899,7 @@
       "minObservedPrice": 4299,
       "maxObservedPrice": 5299,
       "avgObservedPrice": 4684.14,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 22,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -1928,7 +1928,7 @@
         },
         {
           "question": "O preço de R$ 4.299,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.299,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 4.299,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -1941,7 +1941,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-155239-155242",
@@ -2037,8 +2037,8 @@
     "priceStats": {
       "minObservedPrice": 989.1,
       "maxObservedPrice": 1499,
-      "avgObservedPrice": 1245.69,
-      "observationsCount": 206,
+      "avgObservedPrice": 1247.92,
+      "observationsCount": 209,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 38,
       "priceAlertLabel": "Desconto verificado de 38%"
@@ -2067,7 +2067,7 @@
         },
         {
           "question": "O preço de R$ 1.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2075,12 +2075,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.245,69. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.247,92. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-155314-155317",
@@ -2097,7 +2097,7 @@
     "effectivePrice": 1929,
     "discountPct": 36,
     "priceBand": "1200-2200",
-    "availableQuantity": 100,
+    "availableQuantity": 10,
     "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/579889/390561.jpg?v=639104954024070000",
     "originalUrl": "https://www.bemol.com.br/smartphone-motorola-g67-5g-4gb-ram-256gb-camera-yt1a-600-50mp-chumbo/p",
     "monetizedUrl": "https://www.bemol.com.br/smartphone-motorola-g67-5g-4gb-ram-256gb-camera-yt1a-600-50mp-chumbo/p",
@@ -2176,8 +2176,8 @@
     "priceStats": {
       "minObservedPrice": 1405.05,
       "maxObservedPrice": 1929,
-      "avgObservedPrice": 1585.65,
-      "observationsCount": 285,
+      "avgObservedPrice": 1586.82,
+      "observationsCount": 289,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 36,
       "priceAlertLabel": "Desconto verificado de 36%"
@@ -2206,7 +2206,7 @@
         },
         {
           "question": "O preço de R$ 1.929,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.929,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.929,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2214,12 +2214,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.405,05 e a média é R$ 1.585,65. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.405,05 e a média é R$ 1.586,82. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-189251-189234",
@@ -2316,7 +2316,7 @@
       "minObservedPrice": 2599,
       "maxObservedPrice": 2729,
       "avgObservedPrice": 2615.25,
-      "observationsCount": 16,
+      "observationsCount": 17,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 28,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -2344,7 +2344,7 @@
         },
         {
           "question": "O preço de R$ 2.599,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.599,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.599,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2357,7 +2357,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-728375-1543895",
@@ -2454,7 +2454,7 @@
       "minObservedPrice": 949.05,
       "maxObservedPrice": 1399,
       "avgObservedPrice": 1169.03,
-      "observationsCount": 142,
+      "observationsCount": 144,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 37,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -2482,7 +2482,7 @@
         },
         {
           "question": "O preço de R$ 949,05 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 949,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 949,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2495,44 +2495,44 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
-    "id": "fastshop-201210-212350",
-    "slug": "motorola-edge-5g-512gb-fastshop-201210",
-    "canonicalKey": "motorola-edge-5g-512gb-novo",
-    "title": "Smartphone Motorola Edge 70 6.7” 512GB 5G Câmera Dupla 50MP",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
+    "id": "trocafone-72237-31890",
+    "slug": "apple-iphone-13-512gb-trocafone-72237",
+    "canonicalKey": "apple-iphone-13-512gb-recondicionado",
+    "title": "iPhone 13 512GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
     "isBundle": false,
-    "price": 4664.1,
-    "listPrice": 5148.86,
-    "effectivePrice": 4337.61,
-    "discountPct": 16,
-    "priceBand": "acima-4000",
-    "availableQuantity": 100,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814485/17950323534826.jpg?v=639318986408670000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-512gb-5g-camera-dupla-50mp-201210/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-512gb-5g-camera-dupla-50mp-201210/p",
+    "price": 2759,
+    "listPrice": 3389,
+    "effectivePrice": 2427.92,
+    "discountPct": 28,
+    "priceBand": "2200-4000",
+    "availableQuantity": 1,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/297512/smpapl0029meno-p.jpg?v=639063455302800000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-13-512gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-13-512gb/p",
     "monetizedProgram": "direto-sem-tag",
     "isDirectlyMonetized": false,
     "comparisonLinks": [
       {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
         "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-512gb-5g-camera-dupla-50mp-201210/p",
+        "url": "https://www.trocafone.com.br/iphone-13-512gb/p",
         "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 4337,61"
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 2427,92"
       },
       {
         "storeId": "amazon",
         "storeLabel": "Amazon Brasil",
         "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Edge%205G%20512GB",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2013%20512GB",
         "monetized": false,
         "estimatedCommissionPct": "1%–3%",
         "note": "Comparar preço e entrega Prime"
@@ -2541,7 +2541,7 @@
         "storeId": "magalu",
         "storeLabel": "Magalu (Parceiro)",
         "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Edge%205G%20512GB/",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2013%20512GB/",
         "monetized": false,
         "estimatedCommissionPct": "4%–6%",
         "note": "Retira na loja / garantia nacional"
@@ -2550,7 +2550,7 @@
         "storeId": "mercadolivre",
         "storeLabel": "Mercado Livre",
         "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-edge-5g-512gb",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-13-512gb",
         "monetized": false,
         "estimatedCommissionPct": "2%–4%",
         "note": "Entrega Full em capitais"
@@ -2559,7 +2559,7 @@
         "storeId": "shopee",
         "storeLabel": "Shopee Lojas Oficiais",
         "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Edge%205G%20512GB",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2013%20512GB",
         "monetized": false,
         "estimatedCommissionPct": "2%–10%",
         "note": "Cupons de plataforma e lojas oficiais"
@@ -2568,60 +2568,60 @@
         "storeId": "kabum",
         "storeLabel": "KaBuM! (via Awin)",
         "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-edge-5g-512gb",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-13-512gb",
         "monetized": false,
         "estimatedCommissionPct": "2%–4%",
         "note": "Desconto no Pix em hardware/smartphones"
       }
     ],
     "specs": {
-      "canonicalModel": "Motorola Edge 5G",
+      "canonicalModel": "Apple iPhone 13",
       "storageGb": 512,
-      "ramGb": 8,
+      "ramGb": 4,
       "has5g": true,
       "hasNfc": true,
-      "screenSummary": "6,67\" pOLED 120Hz+",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA com OIS",
-      "chipset": "Snapdragon / Dimensity 5G",
-      "os": "Android",
+      "screenSummary": "6,1\" OLED Super Retina XDR 60Hz",
+      "batteryMah": 3240,
+      "cameraSummary": "12MP Dupla com OIS Sensor-Shift",
+      "chipset": "Apple A15 Bionic",
+      "os": "iOS",
       "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 30
+      "baseTechnicalScore": 26
     },
     "priceStats": {
-      "minObservedPrice": 4337.61,
-      "maxObservedPrice": 4499,
-      "avgObservedPrice": 4423.68,
-      "observationsCount": 183,
+      "minObservedPrice": 2289.97,
+      "maxObservedPrice": 2427.92,
+      "avgObservedPrice": 2364.69,
+      "observationsCount": 40,
       "suspiciousListPrice": false,
-      "verifiedDiscountPct": 16,
-      "priceAlertLabel": "Menor preço observado no histórico"
+      "verifiedDiscountPct": 28,
+      "priceAlertLabel": "Desconto verificado de 28%"
     },
     "opportunityScore": 82,
     "scoreBreakdown": {
-      "technical": 30,
-      "discount": 19,
-      "trust": 19,
+      "technical": 28,
+      "discount": 25,
+      "trust": 15,
       "commercial": 14
     },
     "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Edge 5G (512 GB) por R$ 4.337,61 atinge Score 82/100 (Menor preço observado no histórico).",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "verdict": "Excelente janela de compra: Apple iPhone 13 (512 GB) por R$ 2.427,92 atinge Score 82/100 (Desconto verificado de 28%).",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
       "pros": [
-        "Tela 6,67\" pOLED 120Hz+ aliada a Snapdragon / Dimensity 5G",
-        "512 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Tela 6,1\" OLED Super Retina XDR 60Hz aliada a Apple A15 Bionic",
+        "512 GB com 4 GB de RAM e bateria de 3240 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
         "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
       ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
       "faqs": [
         {
-          "question": "O Motorola Edge 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+          "question": "O Apple iPhone 13 vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
         },
         {
-          "question": "O preço de R$ 4.337,61 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.337,61 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "question": "O preço de R$ 2.427,92 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.427,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2629,12 +2629,151 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 4.337,61 e a média é R$ 4.423,68. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.289,97 e a média é R$ 2.364,69. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "angeloni-739656-1555056",
+    "slug": "samsung-galaxy-a36-a37-5g-256gb-angeloni-739656",
+    "canonicalKey": "samsung-galaxy-a36-a37-5g-256gb-novo",
+    "title": "Smartphone Samsung Galaxy A37 Câmera Tripla 256GB 5G Preto A376MB - Preto",
+    "brand": "Samsung",
+    "storeKey": "angeloni",
+    "storeName": "Angeloni Eletro",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 3475.58,
+    "listPrice": 5580.23,
+    "effectivePrice": 3475.58,
+    "discountPct": 38,
+    "priceBand": "2200-4000",
+    "availableQuantity": 100,
+    "imageUrl": "https://eletroangeloni.vteximg.com.br/arquivos/ids/5250235/17927766901968.jpg?v=639306217400630000",
+    "originalUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a37-camera-tripla-256gb-5g-preto-a376mb---preto-739656/p",
+    "monetizedUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a37-camera-tripla-256gb-5g-preto-a376mb---preto-739656/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "angeloni",
+        "storeLabel": "Angeloni Eletro (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a37-camera-tripla-256gb-5g-preto-a376mb---preto-739656/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 3475,58"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A36/A37 5G",
+      "storageGb": 256,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP OIS + IP67",
+      "chipset": "Snapdragon / Exynos 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 27
+    },
+    "priceStats": {
+      "minObservedPrice": 2205.81,
+      "maxObservedPrice": 3475.58,
+      "avgObservedPrice": 2364.72,
+      "observationsCount": 140,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 38,
+      "priceAlertLabel": "Desconto verificado de 38%"
+    },
+    "opportunityScore": 82,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 25,
+      "trust": 16,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Samsung Galaxy A36/A37 5G (256 GB) por R$ 3.475,58 atinge Score 82/100 (Desconto verificado de 38%).",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
+        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Angeloni Eletro) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A36/A37 5G vendido na Angeloni Eletro é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Angeloni Eletro no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 3.475,58 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 3.475,58 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.205,81 e a média é R$ 2.364,72. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-138228-138228",
@@ -2731,7 +2870,7 @@
       "minObservedPrice": 9720,
       "maxObservedPrice": 10800,
       "avgObservedPrice": 10216.22,
-      "observationsCount": 70,
+      "observationsCount": 71,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 27,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -2759,7 +2898,7 @@
         },
         {
           "question": "O preço de R$ 9.720,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 9.720,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 9.720,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2772,7 +2911,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-178558-178558",
@@ -2869,7 +3008,7 @@
       "minObservedPrice": 11399,
       "maxObservedPrice": 12999,
       "avgObservedPrice": 11964.79,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 12,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -2898,7 +3037,7 @@
         },
         {
           "question": "O preço de R$ 11.399,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 11.399,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 11.399,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -2911,7 +3050,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "trocafone-72238-31886",
@@ -3008,7 +3147,7 @@
       "minObservedPrice": 1883.27,
       "maxObservedPrice": 2146.32,
       "avgObservedPrice": 2032.28,
-      "observationsCount": 44,
+      "observationsCount": 45,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 28,
       "priceAlertLabel": "Desconto verificado de 28%"
@@ -3037,7 +3176,7 @@
         },
         {
           "question": "O preço de R$ 2.031,92 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.031,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.031,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3050,13 +3189,13 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
-    "id": "bemol-133396-133398",
-    "slug": "motorola-moto-g75-g77-g86-5g-256gb-bemol-133396",
+    "id": "bemol-133395-133397",
+    "slug": "motorola-moto-g75-g77-g86-5g-256gb-bemol-133395",
     "canonicalKey": "motorola-moto-g75-g77-g86-5g-256gb-novo",
-    "title": "Smartphone Motorola Moto G86 Vermelho 256GB 5G Tela 6.7\" Câmera 50MP 8GB RAM + 16GB RAM Boost Inteligente",
+    "title": "Smartphone Motorola Moto G86 Grafite 256GB 5G Tela 6.7\" Câmera 50MP 8GB RAM + 16GB RAM Boost Inteligente",
     "brand": "Motorola",
     "storeKey": "bemol",
     "storeName": "Bemol",
@@ -3068,9 +3207,9 @@
     "discountPct": 21,
     "priceBand": "1200-2200",
     "availableQuantity": 99999,
-    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/495518/359778.jpg?v=639064356828130000",
-    "originalUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g86-vermelho-256gb-5g-tela-67-camera-50mp-24gb-8gb-ram-16gb-ram-boost-inteligente/p",
-    "monetizedUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g86-vermelho-256gb-5g-tela-67-camera-50mp-24gb-8gb-ram-16gb-ram-boost-inteligente/p",
+    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/495514/359777.jpg?v=639064355792470000",
+    "originalUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g86-grafite-256gb-5g-tela-67-camera-50mp-24gb-8gb-ram-16gb-ram-boost-inteligente/p",
+    "monetizedUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g86-grafite-256gb-5g-tela-67-camera-50mp-24gb-8gb-ram-16gb-ram-boost-inteligente/p",
     "monetizedProgram": "direto-sem-tag",
     "isDirectlyMonetized": false,
     "comparisonLinks": [
@@ -3078,7 +3217,7 @@
         "storeId": "bemol",
         "storeLabel": "Bemol (Oferta Verificada)",
         "program": "direto-sem-tag",
-        "url": "https://www.bemol.com.br/smartphone-motorola-moto-g86-vermelho-256gb-5g-tela-67-camera-50mp-24gb-8gb-ram-16gb-ram-boost-inteligente/p",
+        "url": "https://www.bemol.com.br/smartphone-motorola-moto-g86-grafite-256gb-5g-tela-67-camera-50mp-24gb-8gb-ram-16gb-ram-boost-inteligente/p",
         "monetized": false,
         "estimatedCommissionPct": "2%–5%",
         "note": "Preço auditado: R$ 2199,00"
@@ -3147,7 +3286,7 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2091.55,
-      "observationsCount": 226,
+      "observationsCount": 229,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 21,
       "priceAlertLabel": "Desconto verificado de 21%"
@@ -3176,7 +3315,7 @@
         },
         {
           "question": "O preço de R$ 2.199,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.199,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.199,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3189,7 +3328,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-155334-155337",
@@ -3286,7 +3425,7 @@
       "minObservedPrice": 3220.5,
       "maxObservedPrice": 3599,
       "avgObservedPrice": 3372.83,
-      "observationsCount": 197,
+      "observationsCount": 200,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 22,
       "priceAlertLabel": "Desconto verificado de 22%"
@@ -3315,7 +3454,7 @@
         },
         {
           "question": "O preço de R$ 3.599,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.599,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 3.599,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3328,7 +3467,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-369-1707",
@@ -3425,7 +3564,7 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2090.02,
-      "observationsCount": 224,
+      "observationsCount": 227,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -3454,7 +3593,7 @@
         },
         {
           "question": "O preço de R$ 1.999,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3467,7 +3606,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-161440-171586",
@@ -3563,8 +3702,8 @@
     "priceStats": {
       "minObservedPrice": 2819.92,
       "maxObservedPrice": 4068.6,
-      "avgObservedPrice": 2934.52,
-      "observationsCount": 96,
+      "avgObservedPrice": 2960.62,
+      "observationsCount": 98,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 11,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -3593,7 +3732,7 @@
         },
         {
           "question": "O preço de R$ 2.819,92 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.819,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.819,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3601,12 +3740,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.819,92 e a média é R$ 2.934,52. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.819,92 e a média é R$ 2.960,62. O preço atual está praticamente no piso histórico."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-456-1902",
@@ -3623,7 +3762,7 @@
     "effectivePrice": 8099.1,
     "discountPct": 33,
     "priceBand": "acima-4000",
-    "availableQuantity": 99999,
+    "availableQuantity": 100,
     "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/180658/RAZR70ULTRA_1000X1000PX_01.png?v=639167328239570000",
     "originalUrl": "https://www.motorola.com.br/smartphone-motorola-razr-70-ultra-5g/p",
     "monetizedUrl": "https://www.motorola.com.br/smartphone-motorola-razr-70-ultra-5g/p",
@@ -3703,7 +3842,7 @@
       "minObservedPrice": 4499.1,
       "maxObservedPrice": 8099.1,
       "avgObservedPrice": 6583.31,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 33,
       "priceAlertLabel": "Desconto verificado de 33%"
@@ -3731,7 +3870,7 @@
         },
         {
           "question": "O preço de R$ 8.099,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 8.099,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 8.099,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3744,7 +3883,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "trocafone-72233-31877",
@@ -3841,7 +3980,7 @@
       "minObservedPrice": 1933.07,
       "maxObservedPrice": 2155.12,
       "avgObservedPrice": 2088.08,
-      "observationsCount": 45,
+      "observationsCount": 46,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 28,
       "priceAlertLabel": "Desconto verificado de 28%"
@@ -3870,7 +4009,7 @@
         },
         {
           "question": "O preço de R$ 2.146,32 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.146,32 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.146,32 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -3883,7 +4022,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-739657-1555057",
@@ -3979,8 +4118,8 @@
     "priceStats": {
       "minObservedPrice": 1973.26,
       "maxObservedPrice": 2549,
-      "avgObservedPrice": 2243.47,
-      "observationsCount": 185,
+      "avgObservedPrice": 2251.53,
+      "observationsCount": 188,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 33,
       "priceAlertLabel": "Desconto verificado de 33%"
@@ -4009,7 +4148,7 @@
         },
         {
           "question": "O preço de R$ 2.336,05 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.336,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.336,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4017,12 +4156,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.973,26 e a média é R$ 2.243,47. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.973,26 e a média é R$ 2.251,53. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-686171-1503111",
@@ -4118,8 +4257,8 @@
     "priceStats": {
       "minObservedPrice": 2819.92,
       "maxObservedPrice": 4068.6,
-      "avgObservedPrice": 2962.27,
-      "observationsCount": 97,
+      "avgObservedPrice": 2988.37,
+      "observationsCount": 99,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 20,
       "priceAlertLabel": "Desconto verificado de 20%"
@@ -4148,7 +4287,7 @@
         },
         {
           "question": "O preço de R$ 4.068,60 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.068,60 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 4.068,60 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4156,12 +4295,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.819,92 e a média é R$ 2.962,27. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.819,92 e a média é R$ 2.988,37. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-152105-152106",
@@ -4257,8 +4396,8 @@
     "priceStats": {
       "minObservedPrice": 1079,
       "maxObservedPrice": 1299,
-      "avgObservedPrice": 1215.49,
-      "observationsCount": 241,
+      "avgObservedPrice": 1215.47,
+      "observationsCount": 244,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 35,
       "priceAlertLabel": "Desconto verificado de 35%"
@@ -4286,7 +4425,7 @@
         },
         {
           "question": "O preço de R$ 1.299,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.299,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.299,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4294,12 +4433,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.079,00 e a média é R$ 1.215,49. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.079,00 e a média é R$ 1.215,47. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-178564-178564",
@@ -4396,7 +4535,7 @@
       "minObservedPrice": 10421.5,
       "maxObservedPrice": 11999,
       "avgObservedPrice": 11282.56,
-      "observationsCount": 73,
+      "observationsCount": 74,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 12,
       "priceAlertLabel": "Abaixo da média observada"
@@ -4425,7 +4564,7 @@
         },
         {
           "question": "O preço de R$ 10.519,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 10.519,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 10.519,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4438,7 +4577,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-151054-151056",
@@ -4534,8 +4673,8 @@
     "priceStats": {
       "minObservedPrice": 899.1,
       "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 1075.98,
-      "observationsCount": 265,
+      "avgObservedPrice": 1077.98,
+      "observationsCount": 269,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 33,
       "priceAlertLabel": "Desconto verificado de 33%"
@@ -4563,7 +4702,7 @@
         },
         {
           "question": "O preço de R$ 999,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4571,12 +4710,151 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.075,98. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.077,98. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "fastshop-193960-204511",
+    "slug": "motorola-moto-g-5g-256gb-fastshop-193960",
+    "canonicalKey": "motorola-moto-g-5g-256gb-novo",
+    "title": "Smartphone Motorola Moto G47 6.7” 256GB 5G Câmera Dupla 50MP Rosa",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1630.65,
+    "listPrice": 1801.31,
+    "effectivePrice": 1516.5,
+    "discountPct": 16,
+    "priceBand": "1200-2200",
+    "availableQuantity": 100,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5856725/17980200198047.jpg?v=639336586628400000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g47-6-7”-256gb-5g-camera-dupla-50mp-rosa-193960/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g47-6-7”-256gb-5g-camera-dupla-50mp-rosa-193960/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g47-6-7”-256gb-5g-camera-dupla-50mp-rosa-193960/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1516,50"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G 5G",
+      "storageGb": 256,
+      "ramGb": 4,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" FHD+ 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
+      "chipset": "Dimensity / Snapdragon 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 25
+    },
+    "priceStats": {
+      "minObservedPrice": 1405.05,
+      "maxObservedPrice": 1929,
+      "avgObservedPrice": 1576.48,
+      "observationsCount": 288,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 16,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 76,
+    "scoreBreakdown": {
+      "technical": 29,
+      "discount": 14,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G 5G (256 GB) sai a R$ 1.516,50 com preço em linha com o varejo.",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
+        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.516,50 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.516,50 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.405,05 e a média é R$ 1.576,48. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-483-1969",
@@ -4673,7 +4951,7 @@
       "minObservedPrice": 899.1,
       "maxObservedPrice": 899.1,
       "avgObservedPrice": 899.1,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -4702,7 +4980,7 @@
         },
         {
           "question": "O preço de R$ 899,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 899,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 899,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4715,7 +4993,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-691758-1508644",
@@ -4811,8 +5089,8 @@
     "priceStats": {
       "minObservedPrice": 1405.05,
       "maxObservedPrice": 1929,
-      "avgObservedPrice": 1574.01,
-      "observationsCount": 286,
+      "avgObservedPrice": 1575.18,
+      "observationsCount": 290,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 12,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -4841,7 +5119,7 @@
         },
         {
           "question": "O preço de R$ 1.405,05 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.405,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.405,05 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -4849,150 +5127,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.405,05 e a média é R$ 1.574,01. O preço atual está praticamente no piso histórico."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.405,05 e a média é R$ 1.575,18. O preço atual está praticamente no piso histórico."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "trocafone-97897-74800",
-    "slug": "samsung-galaxy-z-flip7-512gb-512gb-trocafone-97897",
-    "canonicalKey": "samsung-galaxy-z-flip7-512gb-512gb-recondicionado",
-    "title": "Samsung Galaxy Z Flip7 512GB",
-    "brand": "Samsung",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 3899,
-    "listPrice": 5999,
-    "effectivePrice": 3431.12,
-    "discountPct": 43,
-    "priceBand": "2200-4000",
-    "availableQuantity": 1,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/471556/smpsam0917azul-p.jpg.jpg?v=639286239570130000",
-    "originalUrl": "https://www.trocafone.com.br/samsung-galaxy-z-flip7-512gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/samsung-galaxy-z-flip7-512gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/samsung-galaxy-z-flip7-512gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 3431,12"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20Z%20Flip7%20512GB%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20Z%20Flip7%20512GB%20512GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-z-flip7-512gb-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20Z%20Flip7%20512GB%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-z-flip7-512gb-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy Z Flip7 512GB",
-      "storageGb": 512,
-      "ramGb": null,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Octa-Core",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 23
-    },
-    "priceStats": {
-      "minObservedPrice": 3314.15,
-      "maxObservedPrice": 3431.12,
-      "avgObservedPrice": 3401.88,
-      "observationsCount": 5,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 43,
-      "priceAlertLabel": "Desconto verificado de 43%"
-    },
-    "opportunityScore": 75,
-    "scoreBreakdown": {
-      "technical": 23,
-      "discount": 25,
-      "trust": 15,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Samsung Galaxy Z Flip7 512GB (512 GB) sai a R$ 3.431,12 com desconto verificado de 43%.",
-      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
-        "512 GB e bateria de 5000 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy Z Flip7 512GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 3.431,12 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.431,12 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 3.314,15 e a média é R$ 3.401,88. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-201195-212335",
@@ -5089,7 +5229,7 @@
       "minObservedPrice": 1072.2,
       "maxObservedPrice": 1073.17,
       "avgObservedPrice": 1072.27,
-      "observationsCount": 30,
+      "observationsCount": 31,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 15,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -5117,7 +5257,7 @@
         },
         {
           "question": "O preço de R$ 1.072,20 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.072,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.072,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5130,7 +5270,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-161422-171568",
@@ -5226,8 +5366,8 @@
     "priceStats": {
       "minObservedPrice": 2205.81,
       "maxObservedPrice": 2494.41,
-      "avgObservedPrice": 2342.97,
-      "observationsCount": 137,
+      "avgObservedPrice": 2342.91,
+      "observationsCount": 139,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 13,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -5256,7 +5396,7 @@
         },
         {
           "question": "O preço de R$ 2.494,41 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.494,41 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.494,41 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5264,12 +5404,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.205,81 e a média é R$ 2.342,97. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.205,81 e a média é R$ 2.342,91. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-172580-182736",
@@ -5366,7 +5506,7 @@
       "minObservedPrice": 2263.9,
       "maxObservedPrice": 3799,
       "avgObservedPrice": 2866.94,
-      "observationsCount": 180,
+      "observationsCount": 183,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 12,
       "priceAlertLabel": "Abaixo da média observada"
@@ -5395,7 +5535,7 @@
         },
         {
           "question": "O preço de R$ 2.537,92 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.537,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.537,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5408,7 +5548,146 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "fastshop-201210-212350",
+    "slug": "motorola-edge-5g-512gb-fastshop-201210",
+    "canonicalKey": "motorola-edge-5g-512gb-novo",
+    "title": "Smartphone Motorola Edge 70 6.7” 512GB 5G Câmera Dupla 50MP",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 4664.1,
+    "listPrice": 4664.1,
+    "effectivePrice": 4337.61,
+    "discountPct": 7,
+    "priceBand": "acima-4000",
+    "availableQuantity": 100,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814485/17950323534826.jpg?v=639318986408670000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-512gb-5g-camera-dupla-50mp-201210/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-512gb-5g-camera-dupla-50mp-201210/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-512gb-5g-camera-dupla-50mp-201210/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 4337,61"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Edge%205G%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Edge%205G%20512GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-edge-5g-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Edge%205G%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-edge-5g-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Edge 5G",
+      "storageGb": 512,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,67\" pOLED 120Hz+",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Sony LYTIA com OIS",
+      "chipset": "Snapdragon / Dimensity 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 30
+    },
+    "priceStats": {
+      "minObservedPrice": 4337.61,
+      "maxObservedPrice": 4499,
+      "avgObservedPrice": 4420.1,
+      "observationsCount": 186,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 7,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 74,
+    "scoreBreakdown": {
+      "technical": 30,
+      "discount": 11,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Edge 5G (512 GB) sai a R$ 4.337,61 com menor preço observado no histórico.",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "pros": [
+        "Tela 6,67\" pOLED 120Hz+ aliada a Snapdragon / Dimensity 5G",
+        "512 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Edge 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 4.337,61 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 4.337,61 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 4.337,61 e a média é R$ 4.420,10. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-160403-170513",
@@ -5504,8 +5783,8 @@
     "priceStats": {
       "minObservedPrice": 4882.56,
       "maxObservedPrice": 8982.83,
-      "avgObservedPrice": 6345.55,
-      "observationsCount": 240,
+      "avgObservedPrice": 6379.14,
+      "observationsCount": 243,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 7,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -5534,7 +5813,7 @@
         },
         {
           "question": "O preço de R$ 8.982,83 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 8.982,83 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 8.982,83 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5542,12 +5821,150 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 4.882,56 e a média é R$ 6.345,55. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 4.882,56 e a média é R$ 6.379,14. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "trocafone-74029-26023",
+    "slug": "apple-iphone-12-128gb-128gb-trocafone-74029",
+    "canonicalKey": "apple-iphone-12-128gb-128gb-recondicionado",
+    "title": "iPhone 12 128GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1629,
+    "listPrice": 1999,
+    "effectivePrice": 1433.52,
+    "discountPct": 28,
+    "priceBand": "1200-2200",
+    "availableQuantity": 1,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/299303/smpapl0025pret-p.jpg?v=638726390890730000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-12-128gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-12-128gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-12-128gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 1433,52"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2012%20128GB%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2012%20128GB%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-12-128gb-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2012%20128GB%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-12-128gb-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone 12 128GB",
+      "storageGb": 128,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 1433.52,
+      "maxObservedPrice": 1433.52,
+      "avgObservedPrice": 1433.52,
+      "observationsCount": 1,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 28,
+      "priceAlertLabel": "Desconto verificado de 28%"
+    },
+    "opportunityScore": 73,
+    "scoreBreakdown": {
+      "technical": 22,
+      "discount": 25,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone 12 128GB (128 GB) sai a R$ 1.433,52 com desconto verificado de 28%.",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "128 GB e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone 12 128GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 1.433,52 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.433,52 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "Primeira janela registrada neste ciclo a R$ 1.433,52. Recomendamos checar os links comparativos (Amazon, Magalu, Mercado Livre e Shopee) nesta página antes de finalizar."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-201209-212349",
@@ -5644,7 +6061,7 @@
       "minObservedPrice": 3220.5,
       "maxObservedPrice": 3599,
       "avgObservedPrice": 3372.83,
-      "observationsCount": 196,
+      "observationsCount": 199,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 7,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -5673,7 +6090,7 @@
         },
         {
           "question": "O preço de R$ 3.220,50 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.220,50 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 3.220,50 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5686,7 +6103,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-411-1796",
@@ -5783,7 +6200,7 @@
       "minObservedPrice": 4337.61,
       "maxObservedPrice": 4499,
       "avgObservedPrice": 4423.68,
-      "observationsCount": 182,
+      "observationsCount": 185,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -5812,7 +6229,7 @@
         },
         {
           "question": "O preço de R$ 4.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 4.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 4.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5825,7 +6242,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-156257-156260",
@@ -5922,7 +6339,7 @@
       "minObservedPrice": 8999,
       "maxObservedPrice": 13599,
       "avgObservedPrice": 11449.09,
-      "observationsCount": 63,
+      "observationsCount": 64,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 8,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -5951,7 +6368,7 @@
         },
         {
           "question": "O preço de R$ 12.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 12.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 12.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -5964,284 +6381,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "motorola-385-1738",
-    "slug": "motorola-moto-g-entrada-128gb-motorola-385",
-    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
-    "title": "Smartphone Motorola Moto g06 128GB",
-    "brand": "Motorola",
-    "storeKey": "motorola",
-    "storeName": "Motorola Oficial",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 999,
-    "listPrice": 999,
-    "effectivePrice": 899.1,
-    "discountPct": 16,
-    "priceBand": "ate-1200",
-    "availableQuantity": 99999,
-    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/177228/render-moto-g06-128gb-azul-marinho.png?v=639032390532300000",
-    "originalUrl": "https://www.motorola.com.br/smartphone-moto-g06-128-gb/p",
-    "monetizedUrl": "https://www.motorola.com.br/smartphone-moto-g06-128-gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "motorola",
-        "storeLabel": "Motorola Oficial (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.motorola.com.br/smartphone-moto-g06-128-gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 899,10"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G Entrada",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP IA",
-      "chipset": "MediaTek Helio G81/G99",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 17
-    },
-    "priceStats": {
-      "minObservedPrice": 899.1,
-      "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 1073.76,
-      "observationsCount": 263,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 16,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 72,
-    "scoreBreakdown": {
-      "technical": 21,
-      "discount": 19,
-      "trust": 20,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Motorola Oficial: Motorola Moto G Entrada (128 GB) sai a R$ 899,10 com menor preço observado no histórico.",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
-        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G Entrada vendido na Motorola Oficial é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 899,10 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 899,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.073,76. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "fastshop-193739-204280",
-    "slug": "motorola-moto-g-5g-256gb-fastshop-193739",
-    "canonicalKey": "motorola-moto-g-5g-256gb-novo",
-    "title": "Smartphone Motorola Moto G47 6.7” 256GB 5G Câmera Dupla 50MP Rosa",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1573.83,
-    "listPrice": 1648.78,
-    "effectivePrice": 1463.66,
-    "discountPct": 11,
-    "priceBand": "1200-2200",
-    "availableQuantity": 100,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5856876/17978941584186.jpg?v=639336589965000000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g47-6-7”-256gb-5g-camera-dupla-50mp-rosa-193739/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g47-6-7”-256gb-5g-camera-dupla-50mp-rosa-193739/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g47-6-7”-256gb-5g-camera-dupla-50mp-rosa-193739/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1463,66"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G 5G",
-      "storageGb": 256,
-      "ramGb": 4,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" FHD+ 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
-      "chipset": "Dimensity / Snapdragon 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 25
-    },
-    "priceStats": {
-      "minObservedPrice": 1405.05,
-      "maxObservedPrice": 1929,
-      "avgObservedPrice": 1575.31,
-      "observationsCount": 284,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 11,
-      "priceAlertLabel": "Abaixo da média observada"
-    },
-    "opportunityScore": 72,
-    "scoreBreakdown": {
-      "technical": 29,
-      "discount": 10,
-      "trust": 19,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G 5G (256 GB) sai a R$ 1.463,66 com abaixo da média observada.",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
-        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 1.463,66 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.463,66 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.405,05 e a média é R$ 1.575,31. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-451-1887",
@@ -6338,7 +6478,7 @@
       "minObservedPrice": 1405.05,
       "maxObservedPrice": 1929,
       "avgObservedPrice": 1576.09,
-      "observationsCount": 283,
+      "observationsCount": 287,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -6367,7 +6507,7 @@
         },
         {
           "question": "O preço de R$ 1.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -6380,7 +6520,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-412-1798",
@@ -6477,7 +6617,7 @@
       "minObservedPrice": 3220.5,
       "maxObservedPrice": 3599,
       "avgObservedPrice": 3372.83,
-      "observationsCount": 195,
+      "observationsCount": 198,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -6506,7 +6646,7 @@
         },
         {
           "question": "O preço de R$ 3.299,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.299,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 3.299,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -6519,7 +6659,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-670853-1487984",
@@ -6616,7 +6756,7 @@
       "minObservedPrice": 874.11,
       "maxObservedPrice": 1152.21,
       "avgObservedPrice": 972.07,
-      "observationsCount": 138,
+      "observationsCount": 139,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 27,
       "priceAlertLabel": "Desconto verificado de 27%"
@@ -6644,7 +6784,7 @@
         },
         {
           "question": "O preço de R$ 989,90 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 989,90 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 989,90 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -6657,7 +6797,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-193614-193593",
@@ -6754,7 +6894,7 @@
       "minObservedPrice": 17499,
       "maxObservedPrice": 17499,
       "avgObservedPrice": 17499,
-      "observationsCount": 44,
+      "observationsCount": 45,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 0,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -6783,7 +6923,7 @@
         },
         {
           "question": "O preço de R$ 17.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 17.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 17.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -6796,7 +6936,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-384-1737",
@@ -6893,7 +7033,7 @@
       "minObservedPrice": 1079,
       "maxObservedPrice": 1299,
       "avgObservedPrice": 1215.49,
-      "observationsCount": 239,
+      "observationsCount": 242,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 11,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -6921,7 +7061,7 @@
         },
         {
           "question": "O preço de R$ 1.079,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.079,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.079,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -6934,7 +7074,145 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "fastshop-173046-183200",
+    "slug": "motorola-moto-g-entrada-256gb-fastshop-173046",
+    "canonicalKey": "motorola-moto-g-entrada-256gb-novo",
+    "title": "Smartphone Motorola G17 Tela 6,7” 256GB 4G Câmera 50MP Bordeaux",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1362.9,
+    "listPrice": 1538.25,
+    "effectivePrice": 1267.5,
+    "discountPct": 18,
+    "priceBand": "1200-2200",
+    "availableQuantity": 99999,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5853225/17980201039314.jpg?v=639336550669930000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1267,50"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 256,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 19
+    },
+    "priceStats": {
+      "minObservedPrice": 1079,
+      "maxObservedPrice": 1299,
+      "avgObservedPrice": 1215.47,
+      "observationsCount": 243,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 18,
+      "priceAlertLabel": "Desconto verificado de 18%"
+    },
+    "opportunityScore": 70,
+    "scoreBreakdown": {
+      "technical": 23,
+      "discount": 16,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (256 GB) sai a R$ 1.267,50 com desconto verificado de 18%.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.267,50 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.267,50 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.079,00 e a média é R$ 1.215,47. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-148468-148471",
@@ -7031,7 +7309,7 @@
       "minObservedPrice": 3499,
       "maxObservedPrice": 3999,
       "avgObservedPrice": 3618.44,
-      "observationsCount": 66,
+      "observationsCount": 67,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 5,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -7060,7 +7338,7 @@
         },
         {
           "question": "O preço de R$ 3.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 3.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -7073,146 +7351,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "angeloni-739656-1555056",
-    "slug": "samsung-galaxy-a36-a37-5g-256gb-angeloni-739656",
-    "canonicalKey": "samsung-galaxy-a36-a37-5g-256gb-novo",
-    "title": "Smartphone Samsung Galaxy A37 Câmera Tripla 256GB 5G Preto A376MB - Preto",
-    "brand": "Samsung",
-    "storeKey": "angeloni",
-    "storeName": "Angeloni Eletro",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 2205.81,
-    "listPrice": 5463.95,
-    "effectivePrice": 2205.81,
-    "discountPct": 6,
-    "priceBand": "2200-4000",
-    "availableQuantity": 100,
-    "imageUrl": "https://eletroangeloni.vteximg.com.br/arquivos/ids/5250235/17927766901968.jpg?v=639306217400630000",
-    "originalUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a37-camera-tripla-256gb-5g-preto-a376mb---preto-739656/p",
-    "monetizedUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a37-camera-tripla-256gb-5g-preto-a376mb---preto-739656/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "angeloni",
-        "storeLabel": "Angeloni Eletro (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-a37-camera-tripla-256gb-5g-preto-a376mb---preto-739656/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 2205,81"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy A36/A37 5G",
-      "storageGb": 256,
-      "ramGb": 8,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" Super AMOLED 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP OIS + IP67",
-      "chipset": "Snapdragon / Exynos 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 27
-    },
-    "priceStats": {
-      "minObservedPrice": 2205.81,
-      "maxObservedPrice": 2494.41,
-      "avgObservedPrice": 2336.55,
-      "observationsCount": 138,
-      "suspiciousListPrice": true,
-      "verifiedDiscountPct": 6,
-      "priceAlertLabel": "Preço de tabela inflado filtrado (desconto real recalculado)"
-    },
-    "opportunityScore": 69,
-    "scoreBreakdown": {
-      "technical": 29,
-      "discount": 10,
-      "trust": 16,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Angeloni Eletro: Samsung Galaxy A36/A37 5G (256 GB) sai a R$ 2.205,81 com preço de tabela inflado filtrado (desconto real recalculado).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
-        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Angeloni Eletro) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Detectamos preço de tabela anterior elevado na loja; o RadarSmart filtrou o desconto real para 6% com base no histórico.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy A36/A37 5G vendido na Angeloni Eletro é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Angeloni Eletro no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 2.205,81 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.205,81 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.205,81 e a média é R$ 2.336,55. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-185038-195370",
@@ -7308,8 +7447,8 @@
     "priceStats": {
       "minObservedPrice": 1899.05,
       "maxObservedPrice": 2301.28,
-      "avgObservedPrice": 2146.86,
-      "observationsCount": 143,
+      "avgObservedPrice": 2144.75,
+      "observationsCount": 145,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -7338,7 +7477,7 @@
         },
         {
           "question": "O preço de R$ 2.301,28 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.301,28 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.301,28 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -7346,12 +7485,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.899,05 e a média é R$ 2.146,86. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.899,05 e a média é R$ 2.144,75. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-168702-168706",
@@ -7448,7 +7587,7 @@
       "minObservedPrice": 6999,
       "maxObservedPrice": 8159,
       "avgObservedPrice": 7648.6,
-      "observationsCount": 53,
+      "observationsCount": 54,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 14,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -7476,7 +7615,7 @@
         },
         {
           "question": "O preço de R$ 6.999,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 6.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 6.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -7489,7 +7628,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-198017-208734",
@@ -7586,7 +7725,7 @@
       "minObservedPrice": 1999,
       "maxObservedPrice": 2199,
       "avgObservedPrice": 2087.11,
-      "observationsCount": 225,
+      "observationsCount": 228,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 6,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -7615,7 +7754,7 @@
         },
         {
           "question": "O preço de R$ 2.067,91 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.067,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.067,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -7628,7 +7767,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-156303-156306",
@@ -7724,8 +7863,8 @@
     "priceStats": {
       "minObservedPrice": 1337.9,
       "maxObservedPrice": 2269,
-      "avgObservedPrice": 1651.91,
-      "observationsCount": 167,
+      "avgObservedPrice": 1643.82,
+      "observationsCount": 169,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 17,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -7754,7 +7893,7 @@
         },
         {
           "question": "O preço de R$ 2.269,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.269,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.269,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -7762,12 +7901,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.337,90 e a média é R$ 1.651,91. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.337,90 e a média é R$ 1.643,82. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-201222-212362",
@@ -7864,7 +8003,7 @@
       "minObservedPrice": 5565.07,
       "maxObservedPrice": 5983.95,
       "avgObservedPrice": 5629.51,
-      "observationsCount": 55,
+      "observationsCount": 56,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 7,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -7892,7 +8031,7 @@
         },
         {
           "question": "O preço de R$ 5.565,07 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 5.565,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 5.565,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -7905,145 +8044,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "fastshop-173046-183200",
-    "slug": "motorola-moto-g-entrada-256gb-fastshop-173046",
-    "canonicalKey": "motorola-moto-g-entrada-256gb-novo",
-    "title": "Smartphone Motorola G17 Tela 6,7” 256GB 4G Câmera 50MP Bordeaux",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1363.95,
-    "listPrice": 1465,
-    "effectivePrice": 1268.47,
-    "discountPct": 13,
-    "priceBand": "1200-2200",
-    "availableQuantity": 99999,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5853225/17980201039314.jpg?v=639336550669930000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1268,47"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G Entrada",
-      "storageGb": 256,
-      "ramGb": 4,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP IA",
-      "chipset": "MediaTek Helio G81/G99",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 19
-    },
-    "priceStats": {
-      "minObservedPrice": 1079,
-      "maxObservedPrice": 1299,
-      "avgObservedPrice": 1215.49,
-      "observationsCount": 240,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 13,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 66,
-    "scoreBreakdown": {
-      "technical": 23,
-      "discount": 12,
-      "trust": 19,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (256 GB) sai a R$ 1.268,47 com preço em linha com o varejo.",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
-        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 1.268,47 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.268,47 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.079,00 e a média é R$ 1.215,49. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-201200-212340",
@@ -8139,8 +8140,8 @@
     "priceStats": {
       "minObservedPrice": 989.1,
       "maxObservedPrice": 1499,
-      "avgObservedPrice": 1243.47,
-      "observationsCount": 205,
+      "avgObservedPrice": 1245.69,
+      "observationsCount": 208,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 7,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -8169,7 +8170,7 @@
         },
         {
           "question": "O preço de R$ 1.288,98 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.288,98 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.288,98 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -8177,12 +8178,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.243,47. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.245,69. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-188313-188297",
@@ -8199,7 +8200,7 @@
     "effectivePrice": 2199,
     "discountPct": 11,
     "priceBand": "1200-2200",
-    "availableQuantity": 100,
+    "availableQuantity": 10,
     "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/693912/406807.jpg?v=639317371850430000",
     "originalUrl": "https://www.bemol.com.br/smartphone-samsung-galaxy-a27-5g-128gb-rosa-tela-6-7--camera-50mp-6gb-ram/p",
     "monetizedUrl": "https://www.bemol.com.br/smartphone-samsung-galaxy-a27-5g-128gb-rosa-tela-6-7--camera-50mp-6gb-ram/p",
@@ -8278,8 +8279,8 @@
     "priceStats": {
       "minObservedPrice": 1973.26,
       "maxObservedPrice": 2549,
-      "avgObservedPrice": 2240.42,
-      "observationsCount": 184,
+      "avgObservedPrice": 2248.48,
+      "observationsCount": 187,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 11,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -8308,7 +8309,7 @@
         },
         {
           "question": "O preço de R$ 2.199,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.199,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.199,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -8316,12 +8317,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.973,26 e a média é R$ 2.240,42. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.973,26 e a média é R$ 2.248,48. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-161410-171556",
@@ -8418,7 +8419,7 @@
       "minObservedPrice": 1424,
       "maxObservedPrice": 3819.11,
       "avgObservedPrice": 2525.47,
-      "observationsCount": 81,
+      "observationsCount": 82,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 7,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -8447,7 +8448,7 @@
         },
         {
           "question": "O preço de R$ 2.472,71 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -8460,7 +8461,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-178563-178563",
@@ -8557,7 +8558,7 @@
       "minObservedPrice": 12799,
       "maxObservedPrice": 14499,
       "avgObservedPrice": 14177.38,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 0,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -8586,7 +8587,7 @@
         },
         {
           "question": "O preço de R$ 14.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 14.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 14.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -8599,7 +8600,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "trocafone-91602-66685",
@@ -8696,7 +8697,7 @@
       "minObservedPrice": 979.2,
       "maxObservedPrice": 1109.7,
       "avgObservedPrice": 1007.16,
-      "observationsCount": 44,
+      "observationsCount": 45,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Menor preço observado no histórico"
@@ -8724,7 +8725,7 @@
         },
         {
           "question": "O preço de R$ 979,20 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 979,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 979,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -8737,7 +8738,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-459-1911",
@@ -8834,7 +8835,7 @@
       "minObservedPrice": 1999.2,
       "maxObservedPrice": 2499,
       "avgObservedPrice": 2433.24,
-      "observationsCount": 72,
+      "observationsCount": 73,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -8862,7 +8863,7 @@
         },
         {
           "question": "O preço de R$ 2.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -8875,7 +8876,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "motorola-484-1973",
@@ -8972,7 +8973,7 @@
       "minObservedPrice": 599,
       "maxObservedPrice": 799,
       "avgObservedPrice": 675.32,
-      "observationsCount": 71,
+      "observationsCount": 72,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 10,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9000,7 +9001,7 @@
         },
         {
           "question": "O preço de R$ 699,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 699,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 699,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9013,7 +9014,145 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
+  },
+  {
+    "id": "motorola-407-1788",
+    "slug": "motorola-moto-g-entrada-128gb-motorola-407",
+    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
+    "title": "Smartphone Motorola Moto g17 128GB",
+    "brand": "Motorola",
+    "storeKey": "motorola",
+    "storeName": "Motorola Oficial",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1099,
+    "listPrice": 1099,
+    "effectivePrice": 989.1,
+    "discountPct": 10,
+    "priceBand": "ate-1200",
+    "availableQuantity": 99999,
+    "imageUrl": "https://brmotorolanew.vteximg.com.br/arquivos/ids/177598/MOTOG77_1000X1000PX_01.png?v=639052259631500000",
+    "originalUrl": "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p",
+    "monetizedUrl": "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "motorola",
+        "storeLabel": "Motorola Oficial (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.motorola.com.br/smartphone-moto-g17-128-gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 989,10"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 17
+    },
+    "priceStats": {
+      "minObservedPrice": 899.1,
+      "maxObservedPrice": 1362.54,
+      "avgObservedPrice": 1075.76,
+      "observationsCount": 267,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 10,
+      "priceAlertLabel": "Abaixo da média observada"
+    },
+    "opportunityScore": 62,
+    "scoreBreakdown": {
+      "technical": 21,
+      "discount": 9,
+      "trust": 20,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Motorola Oficial: Motorola Moto G Entrada (128 GB) sai a R$ 989,10 com abaixo da média observada.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Motorola Oficial) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G Entrada vendido na Motorola Oficial é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Motorola Oficial no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 989,10 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 989,10 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.075,76. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "active",
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fujioka-41130-41690",
@@ -9110,7 +9249,7 @@
       "minObservedPrice": 2263.9,
       "maxObservedPrice": 3799,
       "avgObservedPrice": 2866.94,
-      "observationsCount": 182,
+      "observationsCount": 185,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 0,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9139,7 +9278,7 @@
         },
         {
           "question": "O preço de R$ 3.799,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 3.799,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9152,7 +9291,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fastshop-198012-208729",
@@ -9248,8 +9387,8 @@
     "priceStats": {
       "minObservedPrice": 899.1,
       "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 1076.75,
-      "observationsCount": 264,
+      "avgObservedPrice": 1078.75,
+      "observationsCount": 268,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 6,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9277,7 +9416,7 @@
         },
         {
           "question": "O preço de R$ 1.033,91 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.033,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.033,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9285,12 +9424,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.076,75. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.078,75. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-141040-141034",
@@ -9387,7 +9526,7 @@
       "minObservedPrice": 949.05,
       "maxObservedPrice": 1399,
       "avgObservedPrice": 1169.03,
-      "observationsCount": 141,
+      "observationsCount": 143,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 7,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9415,7 +9554,7 @@
         },
         {
           "question": "O preço de R$ 1.399,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.399,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.399,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9428,7 +9567,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "fujioka-41515-42091",
@@ -9524,8 +9663,8 @@
     "priceStats": {
       "minObservedPrice": 1973.26,
       "maxObservedPrice": 2549,
-      "avgObservedPrice": 2256.26,
-      "observationsCount": 186,
+      "avgObservedPrice": 2264.32,
+      "observationsCount": 189,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 0,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9554,7 +9693,7 @@
         },
         {
           "question": "O preço de R$ 2.549,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.549,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 2.549,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9562,150 +9701,12 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.973,26 e a média é R$ 2.256,26. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.973,26 e a média é R$ 2.264,32. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
-  },
-  {
-    "id": "trocafone-63895-26813",
-    "slug": "apple-iphone-xr-64gb-64gb-trocafone-63895",
-    "canonicalKey": "apple-iphone-xr-64gb-64gb-recondicionado",
-    "title": "iPhone XR 64GB",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 859,
-    "listPrice": 1329,
-    "effectivePrice": 755.92,
-    "discountPct": 1,
-    "priceBand": "ate-1200",
-    "availableQuantity": 1,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/332448/smpapl0059pret-p.jpg?v=638884469570570000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-xr-64gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-xr-64gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-xr-64gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 755,92"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20XR%2064GB%2064GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20XR%2064GB%2064GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-xr-64gb-64gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20XR%2064GB%2064GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-xr-64gb-64gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone XR 64GB",
-      "storageGb": 64,
-      "ramGb": null,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 3400,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Apple Silicon",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 20
-    },
-    "priceStats": {
-      "minObservedPrice": 712.97,
-      "maxObservedPrice": 799.92,
-      "avgObservedPrice": 767.35,
-      "observationsCount": 21,
-      "suspiciousListPrice": true,
-      "verifiedDiscountPct": 1,
-      "priceAlertLabel": "Preço de tabela inflado filtrado (desconto real recalculado)"
-    },
-    "opportunityScore": 51,
-    "scoreBreakdown": {
-      "technical": 24,
-      "discount": 1,
-      "trust": 15,
-      "commercial": 11
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone XR 64GB (64 GB) sai a R$ 755,92 com preço de tabela inflado filtrado (desconto real recalculado).",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
-        "64 GB e bateria de 3400 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
-      ],
-      "watchout": "Detectamos preço de tabela anterior elevado na loja; o RadarSmart filtrou o desconto real para 1% com base no histórico.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone XR 64GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 755,92 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 755,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 712,97 e a média é R$ 767,35. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "bemol-144204-144205",
@@ -9802,7 +9803,7 @@
       "minObservedPrice": 6199,
       "maxObservedPrice": 7999,
       "avgObservedPrice": 7934.71,
-      "observationsCount": 57,
+      "observationsCount": 58,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 0,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9830,7 +9831,7 @@
         },
         {
           "question": "O preço de R$ 7.999,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 7.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 7.999,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9843,7 +9844,7 @@
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   },
   {
     "id": "angeloni-596727-1418318",
@@ -9939,8 +9940,8 @@
     "priceStats": {
       "minObservedPrice": 899.1,
       "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 1084.06,
-      "observationsCount": 266,
+      "avgObservedPrice": 1086.06,
+      "observationsCount": 270,
       "suspiciousListPrice": false,
       "verifiedDiscountPct": 0,
       "priceAlertLabel": "Preço em linha com o varejo"
@@ -9968,7 +9969,7 @@
         },
         {
           "question": "O preço de R$ 1.362,54 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.362,54 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 07:16 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+          "answer": "O valor R$ 1.362,54 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
         },
         {
           "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
@@ -9976,11 +9977,11 @@
         },
         {
           "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.084,06. Considere comparar na matriz de lojas parceiras antes de fechar."
+          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.086,06. Considere comparar na matriz de lojas parceiras antes de fechar."
         }
       ]
     },
     "status": "active",
-    "observedAt": "2026-12-29T07:16:40.977Z"
+    "observedAt": "2026-12-29T20:03:28.839Z"
   }
 ]
