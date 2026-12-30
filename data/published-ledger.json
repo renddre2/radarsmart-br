@@ -1132,5 +1132,32 @@
     "publishedAt": "2026-12-29T07:16:40.977Z",
     "status": "staged_in_queue",
     "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-464-1931",
+    "canonicalKey": "motorola-edge-fusion-5g-512gb-motorola-464",
+    "channel": "staged",
+    "publishedPrice": 2699.1,
+    "publishedAt": "2026-12-30T06:40:25.539Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "motorola-413-1803",
+    "canonicalKey": "motorola-edge-fusion-5g-std-motorola-413",
+    "channel": "staged",
+    "publishedPrice": 1999,
+    "publishedAt": "2026-12-30T06:40:25.539Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
+  },
+  {
+    "offerId": "fastshop-186221-196553",
+    "canonicalKey": "samsung-galaxy-a36-a37-5g-256gb-fastshop-186221",
+    "channel": "staged",
+    "publishedPrice": 1664,
+    "publishedAt": "2026-12-30T06:40:25.539Z",
+    "status": "staged_in_queue",
+    "detail": "Pronto na fila multicanal (aguardando TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID para disparo automático)."
   }
 ]

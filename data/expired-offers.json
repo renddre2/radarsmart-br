@@ -1,5 +1,1704 @@
 [
   {
+    "id": "trocafone-72238-31886",
+    "slug": "apple-iphone-13-256gb-trocafone-72238",
+    "canonicalKey": "apple-iphone-13-256gb-recondicionado",
+    "title": "iPhone 13 256GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 2309,
+    "listPrice": 2839,
+    "effectivePrice": 2031.92,
+    "discountPct": 28,
+    "priceBand": "1200-2200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/295674/smpapl0029meno-p.jpg?v=639212167468770000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-13-256gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-13-256gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-13-256gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 2031,92"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2013%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2013%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-13-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2013%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-13-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone 13",
+      "storageGb": 256,
+      "ramGb": 4,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,1\" OLED Super Retina XDR 60Hz",
+      "batteryMah": 3240,
+      "cameraSummary": "12MP Dupla com OIS Sensor-Shift",
+      "chipset": "Apple A15 Bionic",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 25
+    },
+    "priceStats": {
+      "minObservedPrice": 1883.27,
+      "maxObservedPrice": 2146.32,
+      "avgObservedPrice": 2032.28,
+      "observationsCount": 45,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 28,
+      "priceAlertLabel": "Desconto verificado de 28%"
+    },
+    "opportunityScore": 81,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 25,
+      "trust": 15,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Apple iPhone 13 (256 GB) por R$ 2.031,92 atinge Score 81/100 (Desconto verificado de 28%).",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,1\" OLED Super Retina XDR 60Hz aliada a Apple A15 Bionic",
+        "256 GB com 4 GB de RAM e bateria de 3240 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone 13 vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 2.031,92 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.031,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.883,27 e a média é R$ 2.032,28. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "trocafone-72237-31890",
+    "replacementSlug": "apple-iphone-13-512gb-trocafone-72237"
+  },
+  {
+    "id": "trocafone-72233-31877",
+    "slug": "apple-iphone-13-128gb-trocafone-72233",
+    "canonicalKey": "apple-iphone-13-128gb-recondicionado",
+    "title": "iPhone 13 128GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 2439,
+    "listPrice": 2999,
+    "effectivePrice": 2146.32,
+    "discountPct": 28,
+    "priceBand": "1200-2200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/457613/smpapl0029azul-p.jpg?v=639162680639930000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-13-128gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-13-128gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-13-128gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 2146,32"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2013%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2013%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-13-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2013%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-13-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone 13",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,1\" OLED Super Retina XDR 60Hz",
+      "batteryMah": 3240,
+      "cameraSummary": "12MP Dupla com OIS Sensor-Shift",
+      "chipset": "Apple A15 Bionic",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 23
+    },
+    "priceStats": {
+      "minObservedPrice": 1933.07,
+      "maxObservedPrice": 2155.12,
+      "avgObservedPrice": 2088.08,
+      "observationsCount": 46,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 28,
+      "priceAlertLabel": "Desconto verificado de 28%"
+    },
+    "opportunityScore": 79,
+    "scoreBreakdown": {
+      "technical": 25,
+      "discount": 25,
+      "trust": 15,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Apple iPhone 13 (128 GB) por R$ 2.146,32 atinge Score 79/100 (Desconto verificado de 28%).",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,1\" OLED Super Retina XDR 60Hz aliada a Apple A15 Bionic",
+        "128 GB com 4 GB de RAM e bateria de 3240 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone 13 vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 2.146,32 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.146,32 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.933,07 e a média é R$ 2.088,08. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "trocafone-72237-31890",
+    "replacementSlug": "apple-iphone-13-512gb-trocafone-72237"
+  },
+  {
+    "id": "fastshop-201195-212335",
+    "slug": "samsung-galaxy-a08-tela-6-7-128gb-fastshop-201195",
+    "canonicalKey": "samsung-galaxy-a08-tela-6-7-128gb-novo",
+    "title": "Smartphone Samsung Galaxy A08 Tela 6,7 128GB Câmera 50 MP Verde",
+    "brand": "Samsung",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1152.9,
+    "listPrice": 1263.9,
+    "effectivePrice": 1072.2,
+    "discountPct": 15,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5855651/17980215796880.jpg?v=639336568971570000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a08-tela-67-128gb-camera-50-mp-verde-201195/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a08-tela-67-128gb-camera-50-mp-verde-201195/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a08-tela-67-128gb-camera-50-mp-verde-201195/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1072,20"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A08%20Tela%206%2C7%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A08%20Tela%206%2C7%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a08-tela-6%2C7-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A08%20Tela%206%2C7%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a08-tela-6%2C7-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A08 Tela 6,7",
+      "storageGb": 128,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Octa-Core",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 1072.2,
+      "maxObservedPrice": 1073.17,
+      "avgObservedPrice": 1072.27,
+      "observationsCount": 31,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 15,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 74,
+    "scoreBreakdown": {
+      "technical": 24,
+      "discount": 19,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A08 Tela 6,7 (128 GB) sai a R$ 1.072,20 com menor preço observado no histórico.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
+        "128 GB e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A08 Tela 6,7 vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.072,20 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.072,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.072,20 e a média é R$ 1.072,27. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "fastshop-201192-212331",
+    "replacementSlug": "samsung-galaxy-a08-tela-6-7-128gb-fastshop-201192"
+  },
+  {
+    "id": "fastshop-161422-171568",
+    "slug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-161422",
+    "canonicalKey": "samsung-galaxy-a36-a37-5g-256gb-novo",
+    "title": "Smartphone Samsung Galaxy A37 5G Tela 6.7\" 256GB Câmera 50MP Preto",
+    "brand": "Samsung",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2682.16,
+    "listPrice": 2882.97,
+    "effectivePrice": 2494.41,
+    "discountPct": 13,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5867102/17979820332960.jpg?v=639337013014800000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--256gb-camera-50mp-preto-161422/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--256gb-camera-50mp-preto-161422/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--256gb-camera-50mp-preto-161422/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2494,41"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A36/A37 5G",
+      "storageGb": 256,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP OIS + IP67",
+      "chipset": "Snapdragon / Exynos 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 27
+    },
+    "priceStats": {
+      "minObservedPrice": 2205.81,
+      "maxObservedPrice": 2494.41,
+      "avgObservedPrice": 2342.91,
+      "observationsCount": 139,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 13,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 74,
+    "scoreBreakdown": {
+      "technical": 29,
+      "discount": 12,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A36/A37 5G (256 GB) sai a R$ 2.494,41 com preço em linha com o varejo.",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
+        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A36/A37 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.494,41 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.494,41 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.205,81 e a média é R$ 2.342,91. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "fastshop-186221-196553",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-186221"
+  },
+  {
+    "id": "fastshop-172580-182736",
+    "slug": "samsung-galaxy-a56-a57-128gb-fastshop-172580",
+    "canonicalKey": "samsung-galaxy-a56-a57-128gb-novo",
+    "title": "Smartphone Samsung Galaxy A57 5G Tela 6.7\" 128GB Câmera 50MP Azul Escuro",
+    "brand": "Samsung",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2728.95,
+    "listPrice": 2887.78,
+    "effectivePrice": 2537.92,
+    "discountPct": 12,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5866007/17980186243147.jpg?v=639336901820930000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-172580/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-172580/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-172580/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2537,92"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A56%2FA57%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A56%2FA57%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a56%2Fa57-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A56%2FA57%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a56%2Fa57-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A56/A57",
+      "storageGb": 128,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP OIS + 12MP + 5MP (IP67)",
+      "chipset": "Exynos 1580 / 1680",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 28
+    },
+    "priceStats": {
+      "minObservedPrice": 2263.9,
+      "maxObservedPrice": 3799,
+      "avgObservedPrice": 2866.94,
+      "observationsCount": 183,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 12,
+      "priceAlertLabel": "Abaixo da média observada"
+    },
+    "opportunityScore": 74,
+    "scoreBreakdown": {
+      "technical": 30,
+      "discount": 11,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A56/A57 (128 GB) sai a R$ 2.537,92 com abaixo da média observada.",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 120Hz aliada a Exynos 1580 / 1680",
+        "128 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A56/A57 vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.537,92 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.537,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.263,90 e a média é R$ 2.866,94. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "angeloni-739366-1554767",
+    "replacementSlug": "samsung-galaxy-a56-a57-128gb-angeloni-739366"
+  },
+  {
+    "id": "trocafone-74029-26023",
+    "slug": "apple-iphone-12-128gb-128gb-trocafone-74029",
+    "canonicalKey": "apple-iphone-12-128gb-128gb-recondicionado",
+    "title": "iPhone 12 128GB",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1629,
+    "listPrice": 1999,
+    "effectivePrice": 1433.52,
+    "discountPct": 28,
+    "priceBand": "1200-2200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/299303/smpapl0025pret-p.jpg?v=638726390890730000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-12-128gb/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-12-128gb/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-12-128gb/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 1433,52"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2012%20128GB%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2012%20128GB%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-12-128gb-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2012%20128GB%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-12-128gb-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone 12 128GB",
+      "storageGb": 128,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 1433.52,
+      "maxObservedPrice": 1433.52,
+      "avgObservedPrice": 1433.52,
+      "observationsCount": 1,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 28,
+      "priceAlertLabel": "Desconto verificado de 28%"
+    },
+    "opportunityScore": 73,
+    "scoreBreakdown": {
+      "technical": 22,
+      "discount": 25,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone 12 128GB (128 GB) sai a R$ 1.433,52 com desconto verificado de 28%.",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "128 GB e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone 12 128GB vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 1.433,52 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.433,52 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "Primeira janela registrada neste ciclo a R$ 1.433,52. Recomendamos checar os links comparativos (Amazon, Magalu, Mercado Livre e Shopee) nesta página antes de finalizar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+  },
+  {
+    "id": "bemol-156257-156260",
+    "slug": "samsung-galaxy-s26-ultra-512gb-bemol-156257",
+    "canonicalKey": "samsung-galaxy-s26-ultra-512gb-novo",
+    "title": "Smartphone Samsung Galaxy S26 Ultra Azul 512GB Tela 6.9\" Câmera 200MP 12GB RAM",
+    "brand": "Samsung",
+    "storeKey": "bemol",
+    "storeName": "Bemol",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 12499,
+    "listPrice": 13599,
+    "effectivePrice": 12499,
+    "discountPct": 8,
+    "priceBand": "acima-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/581930/390520.jpg?v=639091695415300000",
+    "originalUrl": "https://www.bemol.com.br/smartphone-samsung-galaxy-s26-ultra-azul-512gb-tela-6-9--camera-200mp-12gb-ram/p",
+    "monetizedUrl": "https://www.bemol.com.br/smartphone-samsung-galaxy-s26-ultra-azul-512gb-tela-6-9--camera-200mp-12gb-ram/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "bemol",
+        "storeLabel": "Bemol (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.bemol.com.br/smartphone-samsung-galaxy-s26-ultra-azul-512gb-tela-6-9--camera-200mp-12gb-ram/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 12499,00"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20S26%20Ultra%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20S26%20Ultra%20512GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-s26-ultra-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20S26%20Ultra%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-s26-ultra-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy S26 Ultra",
+      "storageGb": 512,
+      "ramGb": 12,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,9\" Dynamic AMOLED 2X 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "200MP Quad Pro + Zoom Óptico",
+      "chipset": "Snapdragon Elite / Flagship",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 35
+    },
+    "priceStats": {
+      "minObservedPrice": 8999,
+      "maxObservedPrice": 13599,
+      "avgObservedPrice": 11449.09,
+      "observationsCount": 64,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 8,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 73,
+    "scoreBreakdown": {
+      "technical": 35,
+      "discount": 7,
+      "trust": 17,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Bemol: Samsung Galaxy S26 Ultra (512 GB) sai a R$ 12.499,00 com preço em linha com o varejo.",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "pros": [
+        "Tela 6,9\" Dynamic AMOLED 2X 120Hz aliada a Snapdragon Elite / Flagship",
+        "512 GB com 12 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy S26 Ultra vendido na Bemol é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 12.499,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 12.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 8.999,00 e a média é R$ 11.449,09. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "bemol-156258-156261",
+    "replacementSlug": "samsung-galaxy-s26-ultra-512gb-bemol-156258"
+  },
+  {
+    "id": "fastshop-198017-208734",
+    "slug": "motorola-moto-g75-g77-g86-5g-256gb-fastshop-198017",
+    "canonicalKey": "motorola-moto-g75-g77-g86-5g-256gb-novo",
+    "title": "Smartphone Motorola Moto G77 5G 256GB 24GB RAM Boost – Verde",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2199.9,
+    "listPrice": 2199.9,
+    "effectivePrice": 2067.91,
+    "discountPct": 6,
+    "priceBand": "1200-2200",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5775450/17872536197698.jpg?v=639299444353630000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g77-5g-256gb-24gb-ram-boost-–-verde-198017/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g77-5g-256gb-24gb-ram-boost-–-verde-198017/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g77-5g-256gb-24gb-ram-boost-–-verde-198017/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2067,91"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G75%2FG77%2FG86%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G75%2FG77%2FG86%205G%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g75%2Fg77%2Fg86-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G75%2FG77%2FG86%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g75%2Fg77%2Fg86-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G75/G77/G86 5G",
+      "storageGb": 256,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\"–6,8\" AMOLED/IPS 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP–108MP OIS",
+      "chipset": "Snapdragon 6 Gen / Dimensity 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 28
+    },
+    "priceStats": {
+      "minObservedPrice": 1999,
+      "maxObservedPrice": 2199,
+      "avgObservedPrice": 2087.11,
+      "observationsCount": 228,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 6,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 68,
+    "scoreBreakdown": {
+      "technical": 30,
+      "discount": 5,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G75/G77/G86 5G (256 GB) sai a R$ 2.067,91 com preço em linha com o varejo.",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,7\"–6,8\" AMOLED/IPS 120Hz aliada a Snapdragon 6 Gen / Dimensity 5G",
+        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G75/G77/G86 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.067,91 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.067,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.999,00 e a média é R$ 2.087,11. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "motorola-369-1707",
+    "replacementSlug": "motorola-moto-g75-g77-g86-5g-256gb-motorola-369"
+  },
+  {
+    "id": "fastshop-201222-212362",
+    "slug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201222",
+    "canonicalKey": "motorola-signature-6-8-512gb-5g-512gb-novo",
+    "title": "Smartphone Motorola Signature 6.8” 512GB 5G 165Hz Câmera Tripla 50MP",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 5983.95,
+    "listPrice": 5983.95,
+    "effectivePrice": 5565.07,
+    "discountPct": 7,
+    "priceBand": "acima-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814578/17955572884884.jpg?v=639318986431130000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201222/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201222/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201222/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 5565,07"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Signature 6.8” 512GB 5G",
+      "storageGb": 512,
+      "ramGb": null,
+      "has5g": true,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Octa-Core",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 25
+    },
+    "priceStats": {
+      "minObservedPrice": 5565.07,
+      "maxObservedPrice": 5983.95,
+      "avgObservedPrice": 5629.51,
+      "observationsCount": 56,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 7,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 68,
+    "scoreBreakdown": {
+      "technical": 25,
+      "discount": 11,
+      "trust": 19,
+      "commercial": 13
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Signature 6.8” 512GB 5G (512 GB) sai a R$ 5.565,07 com menor preço observado no histórico.",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
+        "512 GB e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Signature 6.8” 512GB 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 5.565,07 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 5.565,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 5.565,07 e a média é R$ 5.629,51. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "fastshop-201221-212361",
+    "replacementSlug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201221"
+  },
+  {
+    "id": "fastshop-161410-171556",
+    "slug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161410",
+    "canonicalKey": "samsung-galaxy-a36-a37-5g-128gb-novo",
+    "title": "Smartphone Samsung Galaxy A37 5G Tela 6.7\" 128GB Câmera 50MP Verde",
+    "brand": "Samsung",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2658.83,
+    "listPrice": 2658.83,
+    "effectivePrice": 2472.71,
+    "discountPct": 7,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5869331/17979766152958.jpg?v=639337765466100000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-verde-161410/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-verde-161410/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-verde-161410/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2472,71"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A36/A37 5G",
+      "storageGb": 128,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP OIS + IP67",
+      "chipset": "Snapdragon / Exynos 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 25
+    },
+    "priceStats": {
+      "minObservedPrice": 1424,
+      "maxObservedPrice": 3819.11,
+      "avgObservedPrice": 2525.47,
+      "observationsCount": 82,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 7,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 66,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 6,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A36/A37 5G (128 GB) sai a R$ 2.472,71 com preço em linha com o varejo.",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
+        "128 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A36/A37 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.472,71 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.424,00 e a média é R$ 2.525,47. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "fastshop-188230-198671",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-188230"
+  },
+  {
+    "id": "trocafone-91602-66685",
+    "slug": "apple-iphone-x-prateado-std-trocafone-91602",
+    "canonicalKey": "apple-iphone-x-prateado-std-recondicionado",
+    "title": "iPhone X Prateado",
+    "brand": "Apple",
+    "storeKey": "trocafone",
+    "storeName": "Trocafone (Recondicionado)",
+    "condition": "recondicionado",
+    "isBundle": false,
+    "price": 1088,
+    "listPrice": 1088,
+    "effectivePrice": 979.2,
+    "discountPct": 10,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/404018/image-10cd8973c1a04efbaa3b7b3b520d92a3.jpg?v=638780855831370000",
+    "originalUrl": "https://www.trocafone.com.br/iphone-x-prateado-91602/p",
+    "monetizedUrl": "https://www.trocafone.com.br/iphone-x-prateado-91602/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "trocafone",
+        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.trocafone.com.br/iphone-x-prateado-91602/p",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–8%",
+        "note": "Preço auditado: R$ 979,20"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20X%20Prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20X%20Prateado/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/apple-iphone-x-prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20X%20Prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/apple-iphone-x-prateado",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Apple iPhone X Prateado",
+      "storageGb": null,
+      "ramGb": null,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 3400,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Apple Silicon",
+      "os": "iOS",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 20
+    },
+    "priceStats": {
+      "minObservedPrice": 979.2,
+      "maxObservedPrice": 1109.7,
+      "avgObservedPrice": 1007.16,
+      "observationsCount": 45,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 10,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 64,
+    "scoreBreakdown": {
+      "technical": 24,
+      "discount": 14,
+      "trust": 15,
+      "commercial": 11
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone X Prateado (armazenamento padrão) sai a R$ 979,20 com menor preço observado no histórico.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
+        "armazenamento padrão e bateria de 3400 mAh",
+        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
+      ],
+      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
+      "faqs": [
+        {
+          "question": "O Apple iPhone X Prateado vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
+        },
+        {
+          "question": "O preço de R$ 979,20 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 979,20 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 979,20 e a média é R$ 1.007,16. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
+  },
+  {
+    "id": "fastshop-198012-208729",
+    "slug": "motorola-moto-g-entrada-128gb-fastshop-198012",
+    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
+    "title": "Smartphone Motorola Moto G17 128GB 4G 12GB RAM Boost – Azul",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1099.9,
+    "listPrice": 1099.9,
+    "effectivePrice": 1033.91,
+    "discountPct": 6,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5775349/17872536530492.jpg?v=639299444327100000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g17-128gb-4g-12gb-ram-boost-–-azul-198012/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g17-128gb-4g-12gb-ram-boost-–-azul-198012/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g17-128gb-4g-12gb-ram-boost-–-azul-198012/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1033,91"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 17
+    },
+    "priceStats": {
+      "minObservedPrice": 899.1,
+      "maxObservedPrice": 1362.54,
+      "avgObservedPrice": 1078.75,
+      "observationsCount": 268,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 6,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 57,
+    "scoreBreakdown": {
+      "technical": 21,
+      "discount": 5,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (128 GB) sai a R$ 1.033,91 com preço em linha com o varejo.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.033,91 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.033,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.078,75. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-29T20:03:28.839Z",
+    "expiredAt": "2026-12-30T06:40:25.539Z",
+    "replacementOfferId": "motorola-407-1788",
+    "replacementSlug": "motorola-moto-g-entrada-128gb-motorola-407"
+  },
+  {
     "id": "bemol-133396-133398",
     "slug": "motorola-moto-g75-g77-g86-5g-256gb-bemol-133396",
     "canonicalKey": "motorola-moto-g75-g77-g86-5g-256gb-novo",
@@ -703,149 +2402,8 @@
     "status": "expired",
     "observedAt": "2026-12-29T07:16:40.977Z",
     "expiredAt": "2026-12-29T20:03:28.839Z",
-    "replacementOfferId": "trocafone-91602-66685",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
-  },
-  {
-    "id": "trocafone-91601-66684",
-    "slug": "apple-iphone-x-prateado-std-trocafone-91601",
-    "canonicalKey": "apple-iphone-x-prateado-std-recondicionado",
-    "title": "iPhone X Prateado",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 1233,
-    "listPrice": 1233,
-    "effectivePrice": 1109.7,
-    "discountPct": 10,
-    "priceBand": "ate-1200",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/404012/image-f4c0e55779ef42d495672a2e962d7487.jpg?v=638780855827300000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-x-prateado-91601/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 1109,70"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20X%20Prateado",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20X%20Prateado/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-x-prateado",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20X%20Prateado",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-x-prateado",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone X Prateado",
-      "storageGb": null,
-      "ramGb": null,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 3400,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Apple Silicon",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 20
-    },
-    "priceStats": {
-      "minObservedPrice": 979.2,
-      "maxObservedPrice": 1109.7,
-      "avgObservedPrice": 1008.2,
-      "observationsCount": 43,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 10,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 59,
-    "scoreBreakdown": {
-      "technical": 24,
-      "discount": 9,
-      "trust": 15,
-      "commercial": 11
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Trocafone (Recondicionado): Apple iPhone X Prateado (armazenamento padrão) sai a R$ 1.109,70 com preço em linha com o varejo.",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Apple Silicon",
-        "armazenamento padrão e bateria de 3400 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone X Prateado vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 1.109,70 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.109,70 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-28 22:35 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 979,20 e a média é R$ 1.008,20. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-28T22:35:00.583Z",
-    "expiredAt": "2026-12-29T07:16:40.977Z",
-    "replacementOfferId": "trocafone-91602-66685",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
   },
   {
     "id": "bemol-139515-139514",
@@ -2119,8 +3677,8 @@
     "status": "expired",
     "observedAt": "2026-12-27T22:22:57.838Z",
     "expiredAt": "2026-12-28T06:48:08.338Z",
-    "replacementOfferId": "trocafone-91602-66685",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
   },
   {
     "id": "fastshop-161428-171574",
@@ -2261,149 +3819,8 @@
     "status": "expired",
     "observedAt": "2026-12-27T22:22:57.838Z",
     "expiredAt": "2026-12-28T06:48:08.338Z",
-    "replacementOfferId": "fastshop-161410-171556",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161410"
-  },
-  {
-    "id": "fastshop-201221-212361",
-    "slug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201221",
-    "canonicalKey": "motorola-signature-6-8-512gb-5g-512gb-novo",
-    "title": "Smartphone Motorola Signature 6.8” 512GB 5G 165Hz Câmera Tripla 50MP",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 5983.95,
-    "listPrice": 5983.95,
-    "effectivePrice": 5565.07,
-    "discountPct": 7,
-    "priceBand": "acima-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814489/17950323299997.jpg?v=639318986409500000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201221/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201221/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201221/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 5565,07"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Signature 6.8” 512GB 5G",
-      "storageGb": 512,
-      "ramGb": null,
-      "has5g": true,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Octa-Core",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 25
-    },
-    "priceStats": {
-      "minObservedPrice": 5565.07,
-      "maxObservedPrice": 5983.95,
-      "avgObservedPrice": 5634.88,
-      "observationsCount": 52,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 7,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 68,
-    "scoreBreakdown": {
-      "technical": 25,
-      "discount": 11,
-      "trust": 19,
-      "commercial": 13
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Signature 6.8” 512GB 5G (512 GB) sai a R$ 5.565,07 com menor preço observado no histórico.",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
-        "512 GB e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Signature 6.8” 512GB 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 5.565,07 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 5.565,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-27 22:22 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 5.565,07 e a média é R$ 5.634,88. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-27T22:22:57.838Z",
-    "expiredAt": "2026-12-28T06:48:08.338Z",
-    "replacementOfferId": "fastshop-201222-212362",
-    "replacementSlug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201222"
+    "replacementOfferId": "fastshop-188230-198671",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-188230"
   },
   {
     "id": "trocafone-63860-26084",
@@ -2543,8 +3960,8 @@
     "status": "expired",
     "observedAt": "2026-12-27T13:28:32.907Z",
     "expiredAt": "2026-12-27T22:22:57.838Z",
-    "replacementOfferId": "trocafone-74029-26023",
-    "replacementSlug": "apple-iphone-12-128gb-128gb-trocafone-74029"
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
   },
   {
     "id": "trocafone-100638-80051",
@@ -2970,148 +4387,6 @@
     "expiredAt": "2026-12-27T05:53:35.784Z",
     "replacementOfferId": "motorola-407-1788",
     "replacementSlug": "motorola-moto-g-entrada-128gb-motorola-407"
-  },
-  {
-    "id": "bemol-156258-156261",
-    "slug": "samsung-galaxy-s26-ultra-512gb-bemol-156258",
-    "canonicalKey": "samsung-galaxy-s26-ultra-512gb-novo",
-    "title": "Smartphone Samsung Galaxy S26 Ultra Branco 512GB Tela 6.9\" Câmera 200MP 12GB RAM",
-    "brand": "Samsung",
-    "storeKey": "bemol",
-    "storeName": "Bemol",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 12499,
-    "listPrice": 13599,
-    "effectivePrice": 12499,
-    "discountPct": 8,
-    "priceBand": "acima-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/581935/390522.jpg?v=639305268735370000",
-    "originalUrl": "https://www.bemol.com.br/smartphone-samsung-galaxy-s26-ultra-branco-512gb-tela-6-9--camera-200mp-12gb-ram/p",
-    "monetizedUrl": "https://www.bemol.com.br/smartphone-samsung-galaxy-s26-ultra-branco-512gb-tela-6-9--camera-200mp-12gb-ram/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "bemol",
-        "storeLabel": "Bemol (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.bemol.com.br/smartphone-samsung-galaxy-s26-ultra-branco-512gb-tela-6-9--camera-200mp-12gb-ram/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 12499,00"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20S26%20Ultra%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20S26%20Ultra%20512GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-s26-ultra-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20S26%20Ultra%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-s26-ultra-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy S26 Ultra",
-      "storageGb": 512,
-      "ramGb": 12,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,9\" Dynamic AMOLED 2X 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "200MP Quad Pro + Zoom Óptico",
-      "chipset": "Snapdragon Elite / Flagship",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 35
-    },
-    "priceStats": {
-      "minObservedPrice": 8999,
-      "maxObservedPrice": 13599,
-      "avgObservedPrice": 11374.1,
-      "observationsCount": 58,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 8,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 73,
-    "scoreBreakdown": {
-      "technical": 35,
-      "discount": 7,
-      "trust": 17,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Bemol: Samsung Galaxy S26 Ultra (512 GB) sai a R$ 12.499,00 com preço em linha com o varejo.",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
-      "pros": [
-        "Tela 6,9\" Dynamic AMOLED 2X 120Hz aliada a Snapdragon Elite / Flagship",
-        "512 GB com 12 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy S26 Ultra vendido na Bemol é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 12.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 12.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-26 21:57 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 8.999,00 e a média é R$ 11.374,10. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-26T21:57:08.719Z",
-    "expiredAt": "2026-12-27T05:53:35.784Z",
-    "replacementOfferId": "bemol-156257-156260",
-    "replacementSlug": "samsung-galaxy-s26-ultra-512gb-bemol-156257"
   },
   {
     "id": "fastshop-201204-212344",
@@ -3818,8 +5093,8 @@
     "status": "expired",
     "observedAt": "2026-12-25T06:15:03.756Z",
     "expiredAt": "2026-12-25T14:01:45.826Z",
-    "replacementOfferId": "trocafone-91602-66685",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
   },
   {
     "id": "motorola-458-1903",
@@ -4244,8 +5519,8 @@
     "status": "expired",
     "observedAt": "2026-12-23T13:56:38.376Z",
     "expiredAt": "2026-12-23T23:05:48.385Z",
-    "replacementOfferId": "bemol-183626-183609",
-    "replacementSlug": "samsung-galaxy-s26-256gb-bemol-183626"
+    "replacementOfferId": "angeloni-739655-1555055",
+    "replacementSlug": "samsung-galaxy-s26-256gb-angeloni-739655"
   },
   {
     "id": "bemol-163841-163842",
@@ -4386,8 +5661,8 @@
     "status": "expired",
     "observedAt": "2026-12-23T13:56:38.376Z",
     "expiredAt": "2026-12-23T23:05:48.385Z",
-    "replacementOfferId": "bemol-183626-183609",
-    "replacementSlug": "samsung-galaxy-s26-256gb-bemol-183626"
+    "replacementOfferId": "angeloni-739655-1555055",
+    "replacementSlug": "samsung-galaxy-s26-256gb-angeloni-739655"
   },
   {
     "id": "fastshop-161448-171594",
@@ -4528,8 +5803,8 @@
     "status": "expired",
     "observedAt": "2026-12-23T13:56:38.376Z",
     "expiredAt": "2026-12-23T23:05:48.385Z",
-    "replacementOfferId": "fastshop-161422-171568",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-161422"
+    "replacementOfferId": "fastshop-186221-196553",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-186221"
   },
   {
     "id": "bemol-185601-185586",
@@ -4812,8 +6087,8 @@
     "status": "expired",
     "observedAt": "2026-12-23T06:08:50.150Z",
     "expiredAt": "2026-12-23T13:56:38.376Z",
-    "replacementOfferId": "trocafone-72233-31877",
-    "replacementSlug": "apple-iphone-13-128gb-trocafone-72233"
+    "replacementOfferId": "trocafone-72237-31890",
+    "replacementSlug": "apple-iphone-13-512gb-trocafone-72237"
   },
   {
     "id": "motorola-450-1883",
@@ -5100,148 +6375,6 @@
     "replacementSlug": "motorola-edge-5g-512gb-fastshop-201210"
   },
   {
-    "id": "fastshop-188230-198671",
-    "slug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-188230",
-    "canonicalKey": "samsung-galaxy-a36-a37-5g-128gb-novo",
-    "title": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Violeta",
-    "brand": "Samsung",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1424,
-    "listPrice": 1809,
-    "effectivePrice": 1424,
-    "discountPct": 46,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5605886/17883602336458.jpg?v=639253424953700000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-violeta-188230/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-violeta-188230/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-violeta-188230/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1424,00"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy A36/A37 5G",
-      "storageGb": 128,
-      "ramGb": 6,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" Super AMOLED 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP OIS + IP67",
-      "chipset": "Snapdragon / Exynos 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 25
-    },
-    "priceStats": {
-      "minObservedPrice": 1424,
-      "maxObservedPrice": 3819.11,
-      "avgObservedPrice": 2647.51,
-      "observationsCount": 62,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 46,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 92,
-    "scoreBreakdown": {
-      "technical": 29,
-      "discount": 30,
-      "trust": 19,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Samsung Galaxy A36/A37 5G (128 GB) por R$ 1.424,00 atinge Score 92/100 (Menor preço observado no histórico).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
-        "128 GB com 6 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy A36/A37 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 1.424,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.424,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-22 14:13 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.424,00 e a média é R$ 2.647,51. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-22T14:13:05.106Z",
-    "expiredAt": "2026-12-22T23:13:28.335Z",
-    "replacementOfferId": "fastshop-161410-171556",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161410"
-  },
-  {
     "id": "trocafone-96592-72638",
     "slug": "motorola-edge-fusion-5g-256gb-trocafone-96592",
     "canonicalKey": "motorola-edge-fusion-5g-256gb-recondicionado",
@@ -5522,8 +6655,8 @@
     "status": "expired",
     "observedAt": "2026-12-22T00:43:29.985Z",
     "expiredAt": "2026-12-22T14:13:05.106Z",
-    "replacementOfferId": "fastshop-161422-171568",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-161422"
+    "replacementOfferId": "fastshop-186221-196553",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-186221"
   },
   {
     "id": "trocafone-63893-26752",
@@ -5663,8 +6796,8 @@
     "status": "expired",
     "observedAt": "2026-12-21T05:48:16.827Z",
     "expiredAt": "2026-12-21T15:36:56.763Z",
-    "replacementOfferId": "trocafone-91602-66685",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
   },
   {
     "id": "fastshop-140424-149434",
@@ -5945,8 +7078,8 @@
     "status": "expired",
     "observedAt": "2026-12-20T21:42:14.358Z",
     "expiredAt": "2026-12-21T05:48:16.827Z",
-    "replacementOfferId": "trocafone-91602-66685",
-    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91602"
+    "replacementOfferId": "trocafone-91601-66684",
+    "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
   },
   {
     "id": "bemol-178561-178561",
@@ -6089,148 +7222,6 @@
     "expiredAt": "2026-12-20T21:42:14.358Z",
     "replacementOfferId": "bemol-178563-178563",
     "replacementSlug": "apple-iphone-pro-max-nova-geracao-512gb-bemol-178563"
-  },
-  {
-    "id": "trocafone-74491-40720",
-    "slug": "apple-iphone-14-256gb-trocafone-74491",
-    "canonicalKey": "apple-iphone-14-256gb-recondicionado",
-    "title": "iPhone 14 256GB",
-    "brand": "Apple",
-    "storeKey": "trocafone",
-    "storeName": "Trocafone (Recondicionado)",
-    "condition": "recondicionado",
-    "isBundle": false,
-    "price": 3219,
-    "listPrice": 3959,
-    "effectivePrice": 2736.15,
-    "discountPct": 31,
-    "priceBand": "2200-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://trocafone.vteximg.com.br/arquivos/ids/441118/smpapl0033este-p.jpg?v=639094496628730000",
-    "originalUrl": "https://www.trocafone.com.br/iphone-14-256gb/p",
-    "monetizedUrl": "https://www.trocafone.com.br/iphone-14-256gb/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "trocafone",
-        "storeLabel": "Trocafone (Recondicionado) (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.trocafone.com.br/iphone-14-256gb/p",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–8%",
-        "note": "Preço auditado: R$ 2736,15"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%2014%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%2014%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-14-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%2014%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-14-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone 14",
-      "storageGb": 256,
-      "ramGb": 6,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,1\" OLED Super Retina XDR 60Hz",
-      "batteryMah": 3279,
-      "cameraSummary": "12MP Dupla com Modo Cinema",
-      "chipset": "Apple A15 Bionic",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 27
-    },
-    "priceStats": {
-      "minObservedPrice": 2497.47,
-      "maxObservedPrice": 2850.32,
-      "avgObservedPrice": 2765.85,
-      "observationsCount": 14,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 31,
-      "priceAlertLabel": "Desconto verificado de 31%"
-    },
-    "opportunityScore": 81,
-    "scoreBreakdown": {
-      "technical": 27,
-      "discount": 25,
-      "trust": 15,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Apple iPhone 14 (256 GB) por R$ 2.736,15 atinge Score 81/100 (Desconto verificado de 31%).",
-      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
-      "pros": [
-        "Tela 6,1\" OLED Super Retina XDR 60Hz aliada a Apple A15 Bionic",
-        "256 GB com 6 GB de RAM e bateria de 3279 mAh",
-        "Economia expressiva em aparelho recondicionado certificado pela Trocafone (Recondicionado)",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Aparelho recondicionado: verifique a classificação estética (Excelente/Muito Bom/Bom) e a política de bateria na página da loja antes de finalizar.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone 14 vendido na Trocafone (Recondicionado) é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Trocafone (Recondicionado) no Brasil (aparelho seminovo/recondicionado revisado com garantia legal)."
-        },
-        {
-          "question": "O preço de R$ 2.736,15 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.736,15 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-20 05:11 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.497,47 e a média é R$ 2.765,85. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-20T05:11:40.935Z",
-    "expiredAt": "2026-12-20T12:28:17.633Z",
-    "replacementOfferId": "trocafone-72237-31890",
-    "replacementSlug": "apple-iphone-13-512gb-trocafone-72237"
   },
   {
     "id": "trocafone-74412-34404",
@@ -6513,8 +7504,8 @@
     "status": "expired",
     "observedAt": "2026-12-19T12:21:43.950Z",
     "expiredAt": "2026-12-19T21:26:03.787Z",
-    "replacementOfferId": "bemol-183626-183609",
-    "replacementSlug": "samsung-galaxy-s26-256gb-bemol-183626"
+    "replacementOfferId": "angeloni-739655-1555055",
+    "replacementSlug": "samsung-galaxy-s26-256gb-angeloni-739655"
   },
   {
     "id": "angeloni-505022-1326860",
@@ -7506,147 +8497,5 @@
     "expiredAt": "2026-12-18T22:05:58.604Z",
     "replacementOfferId": "motorola-384-1737",
     "replacementSlug": "motorola-moto-g-entrada-256gb-motorola-384"
-  },
-  {
-    "id": "angeloni-739660-1555060",
-    "slug": "samsung-galaxy-s26-256gb-angeloni-739660",
-    "canonicalKey": "samsung-galaxy-s26-256gb-novo",
-    "title": "Smartphone Samsung Galaxy S26 Câmera Tripla 50 MP 256GB 5G S942B - Preto",
-    "brand": "Samsung",
-    "storeKey": "angeloni",
-    "storeName": "Angeloni Eletro",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 6277.91,
-    "listPrice": 13370.93,
-    "effectivePrice": 6277.91,
-    "discountPct": 0,
-    "priceBand": "acima-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://eletroangeloni.vteximg.com.br/arquivos/ids/5250269/17818981518302.jpg?v=639306217665970000",
-    "originalUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-s26-camera-tripla-50-mp-256gb-5g-s942b---preto-739660/p",
-    "monetizedUrl": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-s26-camera-tripla-50-mp-256gb-5g-s942b---preto-739660/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "angeloni",
-        "storeLabel": "Angeloni Eletro (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://eletro.angeloni.com.br/smartphone-samsung-galaxy-s26-camera-tripla-50-mp-256gb-5g-s942b---preto-739660/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 6277,91"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20S26%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20S26%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-s26-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20S26%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-s26-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy S26",
-      "storageGb": 256,
-      "ramGb": 12,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,3\" Dynamic AMOLED 2X 120Hz",
-      "batteryMah": 4300,
-      "cameraSummary": "50MP OIS + 12MP + Tele 10MP",
-      "chipset": "Flagship Galaxy AI",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 35
-    },
-    "priceStats": {
-      "minObservedPrice": 4824.42,
-      "maxObservedPrice": 8982.83,
-      "avgObservedPrice": 5925.07,
-      "observationsCount": 139,
-      "suspiciousListPrice": true,
-      "verifiedDiscountPct": 0,
-      "priceAlertLabel": "Preço de tabela inflado filtrado (desconto real recalculado)"
-    },
-    "opportunityScore": 65,
-    "scoreBreakdown": {
-      "technical": 35,
-      "discount": 0,
-      "trust": 16,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Angeloni Eletro: Samsung Galaxy S26 (256 GB) sai a R$ 6.277,91 com preço de tabela inflado filtrado (desconto real recalculado).",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
-      "pros": [
-        "Tela 6,3\" Dynamic AMOLED 2X 120Hz aliada a Flagship Galaxy AI",
-        "256 GB com 12 GB de RAM e bateria de 4300 mAh",
-        "Vendido por varejista nacional (Angeloni Eletro) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Detectamos preço de tabela anterior elevado na loja; o RadarSmart filtrou o desconto real para 0% com base no histórico.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy S26 vendido na Angeloni Eletro é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Angeloni Eletro no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 6.277,91 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 6.277,91 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-18 12:54 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 4.824,42 e a média é R$ 5.925,07. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-18T12:54:36.570Z",
-    "expiredAt": "2026-12-18T22:05:58.604Z",
-    "replacementOfferId": "bemol-183626-183609",
-    "replacementSlug": "samsung-galaxy-s26-256gb-bemol-183626"
   }
 ]
