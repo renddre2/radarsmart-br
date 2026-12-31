@@ -1,5 +1,1138 @@
 [
   {
+    "id": "bemol-155239-155242",
+    "slug": "motorola-moto-g-5g-128gb-bemol-155239",
+    "canonicalKey": "motorola-moto-g-5g-128gb-novo",
+    "title": "Smartphone Motorola Moto G67 Verde 128GB 5G Tela 6.8\" Câmera 32MP 4GB RAM + 8GB RAM Boost Inteligente",
+    "brand": "Motorola",
+    "storeKey": "bemol",
+    "storeName": "Bemol",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1499,
+    "listPrice": 2399,
+    "effectivePrice": 1499,
+    "discountPct": 38,
+    "priceBand": "1200-2200",
+    "availableQuantity": 0,
+    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/579567/390560.jpg?v=639087430040570000",
+    "originalUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g67-verde-128gb-5g-tela-68-camera-32mp-12gb-4gb-ram-8gb-ram-boost-inteligente/p",
+    "monetizedUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g67-verde-128gb-5g-tela-68-camera-32mp-12gb-4gb-ram-8gb-ram-boost-inteligente/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "bemol",
+        "storeLabel": "Bemol (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.bemol.com.br/smartphone-motorola-moto-g67-verde-128gb-5g-tela-68-camera-32mp-12gb-4gb-ram-8gb-ram-boost-inteligente/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1499,00"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G 5G",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" FHD+ 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
+      "chipset": "Dimensity / Snapdragon 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 23
+    },
+    "priceStats": {
+      "minObservedPrice": 989.1,
+      "maxObservedPrice": 1499,
+      "avgObservedPrice": 1252.36,
+      "observationsCount": 215,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 38,
+      "priceAlertLabel": "Desconto verificado de 38%"
+    },
+    "opportunityScore": 83,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 25,
+      "trust": 17,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Excelente janela de compra: Motorola Moto G 5G (128 GB) por R$ 1.499,00 atinge Score 83/100 (Desconto verificado de 38%).",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G 5G vendido na Bemol é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.499,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.252,36. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "motorola-482-1965",
+    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-482"
+  },
+  {
+    "id": "fastshop-172580-182736",
+    "slug": "samsung-galaxy-a56-a57-128gb-fastshop-172580",
+    "canonicalKey": "samsung-galaxy-a56-a57-128gb-novo",
+    "title": "Smartphone Samsung Galaxy A57 5G Tela 6.7\" 128GB Câmera 50MP Azul Escuro",
+    "brand": "Samsung",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2728.95,
+    "listPrice": 2887.78,
+    "effectivePrice": 2537.92,
+    "discountPct": 12,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5866007/17980186243147.jpg?v=639336901820930000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-172580/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-172580/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-172580/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2537,92"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A56%2FA57%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A56%2FA57%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a56%2Fa57-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A56%2FA57%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a56%2Fa57-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A56/A57",
+      "storageGb": 128,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP OIS + 12MP + 5MP (IP67)",
+      "chipset": "Exynos 1580 / 1680",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 28
+    },
+    "priceStats": {
+      "minObservedPrice": 2263.9,
+      "maxObservedPrice": 3799,
+      "avgObservedPrice": 2866.94,
+      "observationsCount": 188,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 12,
+      "priceAlertLabel": "Abaixo da média observada"
+    },
+    "opportunityScore": 74,
+    "scoreBreakdown": {
+      "technical": 30,
+      "discount": 11,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A56/A57 (128 GB) sai a R$ 2.537,92 com abaixo da média observada.",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 120Hz aliada a Exynos 1580 / 1680",
+        "128 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A56/A57 vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.537,92 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.537,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 2.263,90 e a média é R$ 2.866,94. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "angeloni-739366-1554767",
+    "replacementSlug": "samsung-galaxy-a56-a57-128gb-angeloni-739366"
+  },
+  {
+    "id": "fastshop-201198-212338",
+    "slug": "motorola-edge-5g-256gb-fastshop-201198",
+    "canonicalKey": "motorola-edge-5g-256gb-novo",
+    "title": "Smartphone Motorola Edge 70 6.7” 256GB 5G Câmera Dupla 50MP",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 3462.9,
+    "listPrice": 3462.9,
+    "effectivePrice": 3220.5,
+    "discountPct": 7,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814404/17950323136602.jpg?v=639318986393270000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-256gb-5g-camera-dupla-50mp-201198/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-256gb-5g-camera-dupla-50mp-201198/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-256gb-5g-camera-dupla-50mp-201198/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 3220,50"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Edge%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Edge%205G%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-edge-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Edge%205G%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-edge-5g-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Edge 5G",
+      "storageGb": 256,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,67\" pOLED 120Hz+",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Sony LYTIA com OIS",
+      "chipset": "Snapdragon / Dimensity 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 29
+    },
+    "priceStats": {
+      "minObservedPrice": 3220.5,
+      "maxObservedPrice": 3599,
+      "avgObservedPrice": 3372.83,
+      "observationsCount": 205,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 7,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 73,
+    "scoreBreakdown": {
+      "technical": 29,
+      "discount": 11,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Edge 5G (256 GB) sai a R$ 3.220,50 com menor preço observado no histórico.",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,67\" pOLED 120Hz+ aliada a Snapdragon / Dimensity 5G",
+        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Edge 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 3.220,50 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 3.220,50 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 3.220,50 e a média é R$ 3.372,83. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "fastshop-201209-212349",
+    "replacementSlug": "motorola-edge-5g-256gb-fastshop-201209"
+  },
+  {
+    "id": "bemol-156303-156306",
+    "slug": "samsung-galaxy-a16-a17-256gb-bemol-156303",
+    "canonicalKey": "samsung-galaxy-a16-a17-256gb-novo",
+    "title": "Smartphone Samsung A17 Preto 5G 256GB Tela 6.7\" Câmera 50MP 8GB RAM",
+    "brand": "Samsung",
+    "storeKey": "bemol",
+    "storeName": "Bemol",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2269,
+    "listPrice": 2749,
+    "effectivePrice": 2269,
+    "discountPct": 17,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/582068/371717.jpg?v=639094314315000000",
+    "originalUrl": "https://www.bemol.com.br/smartphone-samsung-a17-preto-5g-256gb-tela-6-7--camera-50mp-8gb-ram/p",
+    "monetizedUrl": "https://www.bemol.com.br/smartphone-samsung-a17-preto-5g-256gb-tela-6-7--camera-50mp-8gb-ram/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "bemol",
+        "storeLabel": "Bemol (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://www.bemol.com.br/smartphone-samsung-a17-preto-5g-256gb-tela-6-7--camera-50mp-8gb-ram/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2269,00"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A16%2FA17%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A16%2FA17%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a16%2Fa17-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A16%2FA17%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a16%2Fa17-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A16/A17",
+      "storageGb": 256,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Tripla",
+      "chipset": "Helio G99 / Exynos",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 22
+    },
+    "priceStats": {
+      "minObservedPrice": 1337.9,
+      "maxObservedPrice": 2269,
+      "avgObservedPrice": 1637.1,
+      "observationsCount": 173,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 17,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 68,
+    "scoreBreakdown": {
+      "technical": 22,
+      "discount": 15,
+      "trust": 17,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Bemol: Samsung Galaxy A16/A17 (256 GB) sai a R$ 2.269,00 com preço em linha com o varejo.",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 90Hz aliada a Helio G99 / Exynos",
+        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A16/A17 vendido na Bemol é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.269,00 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.269,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.337,90 e a média é R$ 1.637,10. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "angeloni-670849-1487980",
+    "replacementSlug": "samsung-galaxy-a16-a17-256gb-angeloni-670849"
+  },
+  {
+    "id": "fastshop-201221-212361",
+    "slug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201221",
+    "canonicalKey": "motorola-signature-6-8-512gb-5g-512gb-novo",
+    "title": "Smartphone Motorola Signature 6.8” 512GB 5G 165Hz Câmera Tripla 50MP",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 5983.95,
+    "listPrice": 5983.95,
+    "effectivePrice": 5565.07,
+    "discountPct": 7,
+    "priceBand": "acima-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814489/17950323299997.jpg?v=639318986409500000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201221/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201221/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201221/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 5565,07"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Signature 6.8” 512GB 5G",
+      "storageGb": 512,
+      "ramGb": null,
+      "has5g": true,
+      "hasNfc": false,
+      "screenSummary": "6,6\"+ Tela Full HD+",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP Principal",
+      "chipset": "Octa-Core",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 25
+    },
+    "priceStats": {
+      "minObservedPrice": 5565.07,
+      "maxObservedPrice": 5983.95,
+      "avgObservedPrice": 5627.13,
+      "observationsCount": 58,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 7,
+      "priceAlertLabel": "Menor preço observado no histórico"
+    },
+    "opportunityScore": 68,
+    "scoreBreakdown": {
+      "technical": 25,
+      "discount": 11,
+      "trust": 19,
+      "commercial": 13
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Signature 6.8” 512GB 5G (512 GB) sai a R$ 5.565,07 com menor preço observado no histórico.",
+      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
+      "pros": [
+        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
+        "512 GB e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Signature 6.8” 512GB 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 5.565,07 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 5.565,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 5.565,07 e a média é R$ 5.627,13. O preço atual está praticamente no piso histórico."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "fastshop-201222-212362",
+    "replacementSlug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201222"
+  },
+  {
+    "id": "fastshop-172584-182740",
+    "slug": "motorola-moto-g-entrada-256gb-fastshop-172584",
+    "canonicalKey": "motorola-moto-g-entrada-256gb-novo",
+    "title": "Smartphone Motorola G17 Tela 6,7” 256GB 4G Câmera 50MP Bordeaux",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1426.95,
+    "listPrice": 1538.71,
+    "effectivePrice": 1327.06,
+    "discountPct": 14,
+    "priceBand": "1200-2200",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5853675/17979775970495.jpg?v=639336554041730000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-172584/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-172584/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-172584/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1327,06"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20256GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20256GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-256gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 256,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 19
+    },
+    "priceStats": {
+      "minObservedPrice": 1079,
+      "maxObservedPrice": 1327.06,
+      "avgObservedPrice": 1218.07,
+      "observationsCount": 249,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 14,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 67,
+    "scoreBreakdown": {
+      "technical": 23,
+      "discount": 13,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (256 GB) sai a R$ 1.327,06 com preço em linha com o varejo.",
+      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
+      "pros": [
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.327,06 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.327,06 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.079,00 e a média é R$ 1.218,07. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "motorola-384-1737",
+    "replacementSlug": "motorola-moto-g-entrada-256gb-motorola-384"
+  },
+  {
+    "id": "fastshop-161410-171556",
+    "slug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161410",
+    "canonicalKey": "samsung-galaxy-a36-a37-5g-128gb-novo",
+    "title": "Smartphone Samsung Galaxy A37 5G Tela 6.7\" 128GB Câmera 50MP Verde",
+    "brand": "Samsung",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 2658.83,
+    "listPrice": 2658.83,
+    "effectivePrice": 2472.71,
+    "discountPct": 7,
+    "priceBand": "2200-4000",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5869331/17979766152958.jpg?v=639337765466100000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-verde-161410/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-verde-161410/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-verde-161410/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 2472,71"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Samsung Galaxy A36/A37 5G",
+      "storageGb": 128,
+      "ramGb": 8,
+      "has5g": true,
+      "hasNfc": true,
+      "screenSummary": "6,7\" Super AMOLED 120Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP OIS + IP67",
+      "chipset": "Snapdragon / Exynos 5G",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 25
+    },
+    "priceStats": {
+      "minObservedPrice": 1424,
+      "maxObservedPrice": 3819.11,
+      "avgObservedPrice": 2471.65,
+      "observationsCount": 84,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 7,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 66,
+    "scoreBreakdown": {
+      "technical": 27,
+      "discount": 6,
+      "trust": 19,
+      "commercial": 14
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A36/A37 5G (128 GB) sai a R$ 2.472,71 com preço em linha com o varejo.",
+      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
+      "pros": [
+        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
+        "128 GB com 8 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
+        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Samsung Galaxy A36/A37 5G vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 2.472,71 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 1.424,00 e a média é R$ 2.471,65. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "fastshop-161428-171574",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161428"
+  },
+  {
+    "id": "fastshop-199557-210374",
+    "slug": "motorola-moto-g-entrada-128gb-fastshop-199557",
+    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
+    "title": "Smartphone Motorola Moto g06 4G Tela 6,9” 128GB Câmera 50MP Verde",
+    "brand": "Motorola",
+    "storeKey": "fastshop",
+    "storeName": "Fast Shop",
+    "condition": "novo",
+    "isBundle": false,
+    "price": 1120.35,
+    "listPrice": 1120.35,
+    "effectivePrice": 1120.35,
+    "discountPct": 0,
+    "priceBand": "ate-1200",
+    "availableQuantity": 0,
+    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5873884/17974246974686.jpg?v=639340672951970000",
+    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69”-128gb-camera-50mp-verde-199557/p",
+    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69”-128gb-camera-50mp-verde-199557/p",
+    "monetizedProgram": "direto-sem-tag",
+    "isDirectlyMonetized": false,
+    "comparisonLinks": [
+      {
+        "storeId": "fastshop",
+        "storeLabel": "Fast Shop (Oferta Verificada)",
+        "program": "direto-sem-tag",
+        "url": "https://site.fastshop.com.br/smartphone-motorola-moto-g06-4g-tela-69”-128gb-camera-50mp-verde-199557/p",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–5%",
+        "note": "Preço auditado: R$ 1120,35"
+      },
+      {
+        "storeId": "amazon",
+        "storeLabel": "Amazon Brasil",
+        "program": "busca-direta",
+        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "1%–3%",
+        "note": "Comparar preço e entrega Prime"
+      },
+      {
+        "storeId": "magalu",
+        "storeLabel": "Magalu (Parceiro)",
+        "program": "busca-direta",
+        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
+        "monetized": false,
+        "estimatedCommissionPct": "4%–6%",
+        "note": "Retira na loja / garantia nacional"
+      },
+      {
+        "storeId": "mercadolivre",
+        "storeLabel": "Mercado Livre",
+        "program": "busca-direta",
+        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Entrega Full em capitais"
+      },
+      {
+        "storeId": "shopee",
+        "storeLabel": "Shopee Lojas Oficiais",
+        "program": "busca-direta",
+        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–10%",
+        "note": "Cupons de plataforma e lojas oficiais"
+      },
+      {
+        "storeId": "kabum",
+        "storeLabel": "KaBuM! (via Awin)",
+        "program": "busca-direta",
+        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
+        "monetized": false,
+        "estimatedCommissionPct": "2%–4%",
+        "note": "Desconto no Pix em hardware/smartphones"
+      }
+    ],
+    "specs": {
+      "canonicalModel": "Motorola Moto G Entrada",
+      "storageGb": 128,
+      "ramGb": 4,
+      "has5g": false,
+      "hasNfc": false,
+      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
+      "batteryMah": 5000,
+      "cameraSummary": "50MP IA",
+      "chipset": "MediaTek Helio G81/G99",
+      "os": "Android",
+      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
+      "baseTechnicalScore": 17
+    },
+    "priceStats": {
+      "minObservedPrice": 899.1,
+      "maxObservedPrice": 1362.54,
+      "avgObservedPrice": 1084.61,
+      "observationsCount": 276,
+      "suspiciousListPrice": false,
+      "verifiedDiscountPct": 0,
+      "priceAlertLabel": "Preço em linha com o varejo"
+    },
+    "opportunityScore": 52,
+    "scoreBreakdown": {
+      "technical": 21,
+      "discount": 0,
+      "trust": 19,
+      "commercial": 12
+    },
+    "analysis": {
+      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (128 GB) sai a R$ 1.120,35 com preço em linha com o varejo.",
+      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
+      "pros": [
+        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
+        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
+        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
+      ],
+      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
+      "faqs": [
+        {
+          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
+          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
+        },
+        {
+          "question": "O preço de R$ 1.120,35 já está atualizado e pode mudar?",
+          "answer": "O valor R$ 1.120,35 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 23:20 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
+        },
+        {
+          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
+          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
+        },
+        {
+          "question": "Vale a pena comprar agora ou esperar baixar mais?",
+          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.084,61. Considere comparar na matriz de lojas parceiras antes de fechar."
+        }
+      ]
+    },
+    "status": "expired",
+    "observedAt": "2026-12-30T23:20:30.186Z",
+    "expiredAt": "2026-12-31T06:35:59.165Z",
+    "replacementOfferId": "motorola-385-1738",
+    "replacementSlug": "motorola-moto-g-entrada-128gb-motorola-385"
+  },
+  {
     "id": "fastshop-186221-196553",
     "slug": "samsung-galaxy-a36-a37-5g-256gb-fastshop-186221",
     "canonicalKey": "samsung-galaxy-a36-a37-5g-256gb-novo",
@@ -280,150 +1413,8 @@
     "status": "expired",
     "observedAt": "2026-12-30T06:40:25.539Z",
     "expiredAt": "2026-12-30T23:20:30.186Z",
-    "replacementOfferId": "fastshop-161410-171556",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161410"
-  },
-  {
-    "id": "fastshop-201209-212349",
-    "slug": "motorola-edge-5g-256gb-fastshop-201209",
-    "canonicalKey": "motorola-edge-5g-256gb-novo",
-    "title": "Smartphone Motorola Edge 70 6.7” 256GB 5G Câmera Dupla 50MP",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 3462.9,
-    "listPrice": 4032.12,
-    "effectivePrice": 3220.5,
-    "discountPct": 20,
-    "priceBand": "2200-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814554/17955573254492.jpg?v=639318986426900000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-256gb-5g-camera-dupla-50mp-201209/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-256gb-5g-camera-dupla-50mp-201209/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-edge-70-6-7”-256gb-5g-camera-dupla-50mp-201209/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 3220,50"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Edge%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Edge%205G%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-edge-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Edge%205G%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-edge-5g-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Edge 5G",
-      "storageGb": 256,
-      "ramGb": 8,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,67\" pOLED 120Hz+",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA com OIS",
-      "chipset": "Snapdragon / Dimensity 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 29
-    },
-    "priceStats": {
-      "minObservedPrice": 3220.5,
-      "maxObservedPrice": 3599,
-      "avgObservedPrice": 3372.83,
-      "observationsCount": 202,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 20,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 85,
-    "scoreBreakdown": {
-      "technical": 29,
-      "discount": 23,
-      "trust": 19,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Edge 5G (256 GB) por R$ 3.220,50 atinge Score 85/100 (Menor preço observado no histórico).",
-      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
-      "pros": [
-        "Tela 6,67\" pOLED 120Hz+ aliada a Snapdragon / Dimensity 5G",
-        "256 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Edge 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 3.220,50 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 3.220,50 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 06:40 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 3.220,50 e a média é R$ 3.372,83. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-30T06:40:25.539Z",
-    "expiredAt": "2026-12-30T23:20:30.186Z",
-    "replacementOfferId": "fastshop-201198-212338",
-    "replacementSlug": "motorola-edge-5g-256gb-fastshop-201198"
+    "replacementOfferId": "fastshop-161428-171574",
+    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161428"
   },
   {
     "id": "fastshop-160410-170521",
@@ -710,147 +1701,6 @@
     "replacementSlug": "apple-iphone-15-128gb-bemol-8545"
   },
   {
-    "id": "fastshop-173046-183200",
-    "slug": "motorola-moto-g-entrada-256gb-fastshop-173046",
-    "canonicalKey": "motorola-moto-g-entrada-256gb-novo",
-    "title": "Smartphone Motorola G17 Tela 6,7” 256GB 4G Câmera 50MP Bordeaux",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1426.95,
-    "listPrice": 1538.25,
-    "effectivePrice": 1327.06,
-    "discountPct": 14,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5853225/17980201039314.jpg?v=639336550669930000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-256gb-4g-camera-50mp-bordeaux-173046/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1327,06"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G Entrada",
-      "storageGb": 256,
-      "ramGb": 4,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP IA",
-      "chipset": "MediaTek Helio G81/G99",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 19
-    },
-    "priceStats": {
-      "minObservedPrice": 1079,
-      "maxObservedPrice": 1327.06,
-      "avgObservedPrice": 1216.77,
-      "observationsCount": 246,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 14,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 67,
-    "scoreBreakdown": {
-      "technical": 23,
-      "discount": 13,
-      "trust": 19,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (256 GB) sai a R$ 1.327,06 com preço em linha com o varejo.",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
-        "256 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 1.327,06 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.327,06 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 06:40 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.079,00 e a média é R$ 1.216,77. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-30T06:40:25.539Z",
-    "expiredAt": "2026-12-30T23:20:30.186Z",
-    "replacementOfferId": "motorola-384-1737",
-    "replacementSlug": "motorola-moto-g-entrada-256gb-motorola-384"
-  },
-  {
     "id": "fastshop-201192-212331",
     "slug": "samsung-galaxy-a08-tela-6-7-128gb-fastshop-201192",
     "canonicalKey": "samsung-galaxy-a08-tela-6-7-128gb-novo",
@@ -990,147 +1840,6 @@
     "expiredAt": "2026-12-30T23:20:30.186Z",
     "replacementOfferId": "fastshop-201195-212335",
     "replacementSlug": "samsung-galaxy-a08-tela-6-7-128gb-fastshop-201195"
-  },
-  {
-    "id": "fastshop-152352-162126",
-    "slug": "motorola-moto-g-entrada-128gb-fastshop-152352",
-    "canonicalKey": "motorola-moto-g-entrada-128gb-novo",
-    "title": "Smartphone Motorola G17 Tela 6,7” 128GB 4G Câmera 50MP Rosa Quartzo",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1205.4,
-    "listPrice": 1332.2,
-    "effectivePrice": 1121.02,
-    "discountPct": 16,
-    "priceBand": "ate-1200",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5860918/17979802938203.jpg?v=639336718675070000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-128gb-4g-camera-50mp-rosa-quartzo-152352/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-128gb-4g-camera-50mp-rosa-quartzo-152352/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-g17-tela-67”-128gb-4g-camera-50mp-rosa-quartzo-152352/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1121,02"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%20Entrada%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%20Entrada%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-entrada-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%20Entrada%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-entrada-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G Entrada",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": false,
-      "hasNfc": false,
-      "screenSummary": "6,7\"–6,9\" HD+/FHD+ 90Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP IA",
-      "chipset": "MediaTek Helio G81/G99",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 17
-    },
-    "priceStats": {
-      "minObservedPrice": 899.1,
-      "maxObservedPrice": 1362.54,
-      "avgObservedPrice": 1082.69,
-      "observationsCount": 272,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 16,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 66,
-    "scoreBreakdown": {
-      "technical": 21,
-      "discount": 14,
-      "trust": 19,
-      "commercial": 12
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Moto G Entrada (128 GB) sai a R$ 1.121,02 com preço em linha com o varejo.",
-      "idealFor": "Uso essencial equilibrado (WhatsApp, bancos, redes sociais e chamadas com ótima autonomia de bateria)",
-      "pros": [
-        "Tela 6,7\"–6,9\" HD+/FHD+ 90Hz aliada a MediaTek Helio G81/G99",
-        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G Entrada vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 1.121,02 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.121,02 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-30 06:40 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Este modelo específico opera em 4G/LTE. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 899,10 e a média é R$ 1.082,69. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-30T06:40:25.539Z",
-    "expiredAt": "2026-12-30T23:20:30.186Z",
-    "replacementOfferId": "motorola-385-1738",
-    "replacementSlug": "motorola-moto-g-entrada-128gb-motorola-385"
   },
   {
     "id": "motorola-407-1788",
@@ -1839,147 +2548,6 @@
     "expiredAt": "2026-12-30T06:40:25.539Z",
     "replacementOfferId": "bemol-156258-156261",
     "replacementSlug": "samsung-galaxy-s26-ultra-512gb-bemol-156258"
-  },
-  {
-    "id": "fastshop-201222-212362",
-    "slug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201222",
-    "canonicalKey": "motorola-signature-6-8-512gb-5g-512gb-novo",
-    "title": "Smartphone Motorola Signature 6.8” 512GB 5G 165Hz Câmera Tripla 50MP",
-    "brand": "Motorola",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 5983.95,
-    "listPrice": 5983.95,
-    "effectivePrice": 5565.07,
-    "discountPct": 7,
-    "priceBand": "acima-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5814578/17955572884884.jpg?v=639318986431130000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201222/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201222/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-motorola-signature-6-8”-512gb-5g-165hz-camera-tripla-50mp-201222/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 5565,07"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Signature%206.8%E2%80%9D%20512GB%205G%20512GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-signature-6.8%E2%80%9D-512gb-5g-512gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Signature 6.8” 512GB 5G",
-      "storageGb": 512,
-      "ramGb": null,
-      "has5g": true,
-      "hasNfc": false,
-      "screenSummary": "6,6\"+ Tela Full HD+",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Principal",
-      "chipset": "Octa-Core",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 25
-    },
-    "priceStats": {
-      "minObservedPrice": 5565.07,
-      "maxObservedPrice": 5983.95,
-      "avgObservedPrice": 5629.51,
-      "observationsCount": 56,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 7,
-      "priceAlertLabel": "Menor preço observado no histórico"
-    },
-    "opportunityScore": 68,
-    "scoreBreakdown": {
-      "technical": 25,
-      "discount": 11,
-      "trust": 19,
-      "commercial": 13
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Motorola Signature 6.8” 512GB 5G (512 GB) sai a R$ 5.565,07 com menor preço observado no histórico.",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
-      "pros": [
-        "Tela 6,6\"+ Tela Full HD+ aliada a Octa-Core",
-        "512 GB e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Signature 6.8” 512GB 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 5.565,07 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 5.565,07 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-29 20:03 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Não possui NFC confirmado nesta ficha; confira as especificações da loja caso use pagamento por aproximação."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 5.565,07 e a média é R$ 5.629,51. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-29T20:03:28.839Z",
-    "expiredAt": "2026-12-30T06:40:25.539Z",
-    "replacementOfferId": "fastshop-201221-212361",
-    "replacementSlug": "motorola-signature-6-8-512gb-5g-512gb-fastshop-201221"
   },
   {
     "id": "trocafone-91602-66685",
@@ -3539,148 +4107,6 @@
     "replacementSlug": "motorola-moto-g-max-5g-std-motorola-459"
   },
   {
-    "id": "bemol-155238-155241",
-    "slug": "motorola-moto-g-5g-128gb-bemol-155238",
-    "canonicalKey": "motorola-moto-g-5g-128gb-novo",
-    "title": "Smartphone Motorola Moto G67 Chumbo 128GB 5G Tela 6.8\" Câmera 50MP 4GB RAM + 8GB RAM Boost Inteligente",
-    "brand": "Motorola",
-    "storeKey": "bemol",
-    "storeName": "Bemol",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 1499,
-    "listPrice": 2399,
-    "effectivePrice": 1499,
-    "discountPct": 38,
-    "priceBand": "1200-2200",
-    "availableQuantity": 0,
-    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/579562/390559.jpg?v=639087429470530000",
-    "originalUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g67-chumbo-128gb-5gtela-68-camera-50mp-12gb-4gb-ram-8gb-ram-boost-inteligente/p",
-    "monetizedUrl": "https://www.bemol.com.br/smartphone-motorola-moto-g67-chumbo-128gb-5gtela-68-camera-50mp-12gb-4gb-ram-8gb-ram-boost-inteligente/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "bemol",
-        "storeLabel": "Bemol (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.bemol.com.br/smartphone-motorola-moto-g67-chumbo-128gb-5gtela-68-camera-50mp-12gb-4gb-ram-8gb-ram-boost-inteligente/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 1499,00"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Motorola%20Moto%20G%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Motorola%20Moto%20G%205G%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/motorola-moto-g-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Motorola%20Moto%20G%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/motorola-moto-g-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Motorola Moto G 5G",
-      "storageGb": 128,
-      "ramGb": 4,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" FHD+ 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP Sony LYTIA / Quad Pixel",
-      "chipset": "Dimensity / Snapdragon 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 23
-    },
-    "priceStats": {
-      "minObservedPrice": 989.1,
-      "maxObservedPrice": 1499,
-      "avgObservedPrice": 1243.69,
-      "observationsCount": 197,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 38,
-      "priceAlertLabel": "Desconto verificado de 38%"
-    },
-    "opportunityScore": 83,
-    "scoreBreakdown": {
-      "technical": 27,
-      "discount": 25,
-      "trust": 17,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Motorola Moto G 5G (128 GB) por R$ 1.499,00 atinge Score 83/100 (Desconto verificado de 38%).",
-      "idealFor": "Custo-benefício diário (multitarefa fluida, boas fotos, pagamentos NFC e longevidade de sistema)",
-      "pros": [
-        "Tela 6,7\" FHD+ 120Hz aliada a Dimensity / Snapdragon 5G",
-        "128 GB com 4 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Motorola Moto G 5G vendido na Bemol é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 1.499,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 1.499,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-27 22:22 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 989,10 e a média é R$ 1.243,69. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-27T22:22:57.838Z",
-    "expiredAt": "2026-12-28T06:48:08.338Z",
-    "replacementOfferId": "motorola-482-1965",
-    "replacementSlug": "motorola-moto-g-5g-128gb-motorola-482"
-  },
-  {
     "id": "angeloni-696781-1513669",
     "slug": "samsung-galaxy-a16-a17-128gb-angeloni-696781",
     "canonicalKey": "samsung-galaxy-a16-a17-128gb-novo",
@@ -3822,148 +4248,6 @@
     "replacementSlug": "samsung-galaxy-a16-a17-128gb-angeloni-728375"
   },
   {
-    "id": "fastshop-173064-183218",
-    "slug": "samsung-galaxy-a56-a57-128gb-fastshop-173064",
-    "canonicalKey": "samsung-galaxy-a56-a57-128gb-novo",
-    "title": "Smartphone Samsung Galaxy A57 5G Tela 6.7\" 128GB Câmera 50MP Azul Escuro",
-    "brand": "Samsung",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 2728.95,
-    "listPrice": 3176.56,
-    "effectivePrice": 2537.92,
-    "discountPct": 20,
-    "priceBand": "2200-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5866005/17980213103117.jpg?v=639336901811430000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-173064/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-173064/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a57-5g-tela-6-7--128gb-camera-50mp-azul-escuro-173064/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 2537,92"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A56%2FA57%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A56%2FA57%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a56%2Fa57-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A56%2FA57%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a56%2Fa57-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy A56/A57",
-      "storageGb": 128,
-      "ramGb": 8,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" Super AMOLED 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP OIS + 12MP + 5MP (IP67)",
-      "chipset": "Exynos 1580 / 1680",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 28
-    },
-    "priceStats": {
-      "minObservedPrice": 2263.9,
-      "maxObservedPrice": 3799,
-      "avgObservedPrice": 2866.94,
-      "observationsCount": 171,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 20,
-      "priceAlertLabel": "Desconto verificado de 20%"
-    },
-    "opportunityScore": 81,
-    "scoreBreakdown": {
-      "technical": 30,
-      "discount": 18,
-      "trust": 19,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Excelente janela de compra: Samsung Galaxy A56/A57 (128 GB) por R$ 2.537,92 atinge Score 81/100 (Desconto verificado de 20%).",
-      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
-      "pros": [
-        "Tela 6,7\" Super AMOLED 120Hz aliada a Exynos 1580 / 1680",
-        "128 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy A56/A57 vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 2.537,92 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.537,92 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-27 22:22 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 2.263,90 e a média é R$ 2.866,94. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-27T22:22:57.838Z",
-    "expiredAt": "2026-12-28T06:48:08.338Z",
-    "replacementOfferId": "angeloni-739366-1554767",
-    "replacementSlug": "samsung-galaxy-a56-a57-128gb-angeloni-739366"
-  },
-  {
     "id": "trocafone-65860-34222",
     "slug": "apple-iphone-xs-64gb-64gb-trocafone-65860",
     "canonicalKey": "apple-iphone-xs-64gb-64gb-recondicionado",
@@ -4103,148 +4387,6 @@
     "expiredAt": "2026-12-28T06:48:08.338Z",
     "replacementOfferId": "trocafone-91601-66684",
     "replacementSlug": "apple-iphone-x-prateado-std-trocafone-91601"
-  },
-  {
-    "id": "fastshop-161428-171574",
-    "slug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161428",
-    "canonicalKey": "samsung-galaxy-a36-a37-5g-128gb-novo",
-    "title": "Smartphone Samsung Galaxy A37 5G Tela 6.7\" 128GB Câmera 50MP Preto",
-    "brand": "Samsung",
-    "storeKey": "fastshop",
-    "storeName": "Fast Shop",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 2658.83,
-    "listPrice": 2740.49,
-    "effectivePrice": 2472.71,
-    "discountPct": 10,
-    "priceBand": "2200-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://fastshopbr.vteximg.com.br/arquivos/ids/5855283/17979784439227.jpg?v=639336562799330000",
-    "originalUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161428/p",
-    "monetizedUrl": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161428/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "fastshop",
-        "storeLabel": "Fast Shop (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://site.fastshop.com.br/smartphone-samsung-galaxy-a37-5g-tela-6-7--128gb-camera-50mp-preto-161428/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 2472,71"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Samsung%20Galaxy%20A36%2FA37%205G%20128GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36%2Fa37-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Samsung%20Galaxy%20A36%2FA37%205G%20128GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/samsung-galaxy-a36%2Fa37-5g-128gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Samsung Galaxy A36/A37 5G",
-      "storageGb": 128,
-      "ramGb": 8,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,7\" Super AMOLED 120Hz",
-      "batteryMah": 5000,
-      "cameraSummary": "50MP OIS + IP67",
-      "chipset": "Snapdragon / Exynos 5G",
-      "os": "Android",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 25
-    },
-    "priceStats": {
-      "minObservedPrice": 1424,
-      "maxObservedPrice": 3819.11,
-      "avgObservedPrice": 2555.98,
-      "observationsCount": 78,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 10,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 69,
-    "scoreBreakdown": {
-      "technical": 27,
-      "discount": 9,
-      "trust": 19,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Fast Shop: Samsung Galaxy A36/A37 5G (128 GB) sai a R$ 2.472,71 com preço em linha com o varejo.",
-      "idealFor": "Usuários exigentes, criação de conteúdo móvel, jogos pesados e telas premium de alta fluidez",
-      "pros": [
-        "Tela 6,7\" Super AMOLED 120Hz aliada a Snapdragon / Exynos 5G",
-        "128 GB com 8 GB de RAM e bateria de 5000 mAh",
-        "Vendido por varejista nacional (Fast Shop) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Versão de 128 GB: considere 256 GB se costuma gravar muitos vídeos em 4K ou instalar jogos pesados. Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Samsung Galaxy A36/A37 5G vendido na Fast Shop é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Fast Shop no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 2.472,71 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 2.472,71 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-27 22:22 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 1.424,00 e a média é R$ 2.555,98. Considere comparar na matriz de lojas parceiras antes de fechar."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-27T22:22:57.838Z",
-    "expiredAt": "2026-12-28T06:48:08.338Z",
-    "replacementOfferId": "fastshop-161410-171556",
-    "replacementSlug": "samsung-galaxy-a36-a37-5g-128gb-fastshop-161410"
   },
   {
     "id": "trocafone-63860-26084",
@@ -5376,8 +5518,8 @@
     "status": "expired",
     "observedAt": "2026-12-24T06:15:34.746Z",
     "expiredAt": "2026-12-24T14:05:23.577Z",
-    "replacementOfferId": "fastshop-201198-212338",
-    "replacementSlug": "motorola-edge-5g-256gb-fastshop-201198"
+    "replacementOfferId": "fastshop-201209-212349",
+    "replacementSlug": "motorola-edge-5g-256gb-fastshop-201209"
   },
   {
     "id": "motorola-421-1831",
@@ -8355,147 +8497,5 @@
     "expiredAt": "2026-12-18T22:05:58.604Z",
     "replacementOfferId": "bemol-168702-168706",
     "replacementSlug": "apple-iphone-17-256gb-tela-256gb-bemol-168702"
-  },
-  {
-    "id": "bemol-143067-143069",
-    "slug": "apple-iphone-pro-max-nova-geracao-256gb-bemol-143067",
-    "canonicalKey": "apple-iphone-pro-max-nova-geracao-256gb-novo",
-    "title": "Apple Iphone 17 Pro Max 256gb Laranja",
-    "brand": "Apple",
-    "storeKey": "bemol",
-    "storeName": "Bemol",
-    "condition": "novo",
-    "isBundle": false,
-    "price": 11699,
-    "listPrice": 11699,
-    "effectivePrice": 11699,
-    "discountPct": 4,
-    "priceBand": "acima-4000",
-    "availableQuantity": 0,
-    "imageUrl": "https://bemol.vteximg.com.br/arquivos/ids/543218/373987.jpg?v=639110989406130000",
-    "originalUrl": "https://www.bemol.com.br/apple-iphone-17-pro-max-256gb-laranja-1/p",
-    "monetizedUrl": "https://www.bemol.com.br/apple-iphone-17-pro-max-256gb-laranja-1/p",
-    "monetizedProgram": "direto-sem-tag",
-    "isDirectlyMonetized": false,
-    "comparisonLinks": [
-      {
-        "storeId": "bemol",
-        "storeLabel": "Bemol (Oferta Verificada)",
-        "program": "direto-sem-tag",
-        "url": "https://www.bemol.com.br/apple-iphone-17-pro-max-256gb-laranja-1/p",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–5%",
-        "note": "Preço auditado: R$ 11699,00"
-      },
-      {
-        "storeId": "amazon",
-        "storeLabel": "Amazon Brasil",
-        "program": "busca-direta",
-        "url": "https://www.amazon.com.br/s?k=Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "1%–3%",
-        "note": "Comparar preço e entrega Prime"
-      },
-      {
-        "storeId": "magalu",
-        "storeLabel": "Magalu (Parceiro)",
-        "program": "busca-direta",
-        "url": "https://www.magazineluiza.com.br/busca/Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20256GB/",
-        "monetized": false,
-        "estimatedCommissionPct": "4%–6%",
-        "note": "Retira na loja / garantia nacional"
-      },
-      {
-        "storeId": "mercadolivre",
-        "storeLabel": "Mercado Livre",
-        "program": "busca-direta",
-        "url": "https://lista.mercadolivre.com.br/apple-iphone-pro-max-(nova-gera%C3%A7%C3%A3o)-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Entrega Full em capitais"
-      },
-      {
-        "storeId": "shopee",
-        "storeLabel": "Shopee Lojas Oficiais",
-        "program": "busca-direta",
-        "url": "https://shopee.com.br/search?keyword=Apple%20iPhone%20Pro%20Max%20(Nova%20Gera%C3%A7%C3%A3o)%20256GB",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–10%",
-        "note": "Cupons de plataforma e lojas oficiais"
-      },
-      {
-        "storeId": "kabum",
-        "storeLabel": "KaBuM! (via Awin)",
-        "program": "busca-direta",
-        "url": "https://www.kabum.com.br/busca/apple-iphone-pro-max-(nova-gera%C3%A7%C3%A3o)-256gb",
-        "monetized": false,
-        "estimatedCommissionPct": "2%–4%",
-        "note": "Desconto no Pix em hardware/smartphones"
-      }
-    ],
-    "specs": {
-      "canonicalModel": "Apple iPhone Pro Max (Nova Geração)",
-      "storageGb": 256,
-      "ramGb": 12,
-      "has5g": true,
-      "hasNfc": true,
-      "screenSummary": "6,9\" OLED ProMotion 120Hz",
-      "batteryMah": 4800,
-      "cameraSummary": "48MP Tripla Pro + Teleobjetiva",
-      "chipset": "Apple A-Series Pro",
-      "os": "iOS",
-      "anatelNote": "Loja nacional oficial sujeita às normas de homologação Anatel e garantia legal CDC.",
-      "baseTechnicalScore": 35
-    },
-    "priceStats": {
-      "minObservedPrice": 11499,
-      "maxObservedPrice": 12999,
-      "avgObservedPrice": 12164.38,
-      "observationsCount": 42,
-      "suspiciousListPrice": false,
-      "verifiedDiscountPct": 4,
-      "priceAlertLabel": "Preço em linha com o varejo"
-    },
-    "opportunityScore": 70,
-    "scoreBreakdown": {
-      "technical": 35,
-      "discount": 4,
-      "trust": 17,
-      "commercial": 14
-    },
-    "analysis": {
-      "verdict": "Opção sólida verificada em Bemol: Apple iPhone Pro Max (Nova Geração) (256 GB) sai a R$ 11.699,00 com preço em linha com o varejo.",
-      "idealFor": "Público entusiasta/profissional que busca o topo em câmeras, desempenho e anos de atualizações",
-      "pros": [
-        "Tela 6,9\" OLED ProMotion 120Hz aliada a Apple A-Series Pro",
-        "256 GB com 12 GB de RAM e bateria de 4800 mAh",
-        "Vendido por varejista nacional (Bemol) com emissão de NF-e e garantia legal",
-        "Conectividade completa com 5G nacional e NFC para pagamentos por aproximação"
-      ],
-      "watchout": "Preços no varejo brasileiro oscilam por forma de pagamento (Pix vs parcelado) — compare na matriz abaixo antes do checkout.",
-      "faqs": [
-        {
-          "question": "O Apple iPhone Pro Max (Nova Geração) vendido na Bemol é original e homologado pela Anatel?",
-          "answer": "Sim. A oferta é coletada diretamente do catálogo oficial da Bemol no Brasil (produto nacional com nota fiscal e garantia do fabricante/varejista conforme CDC)."
-        },
-        {
-          "question": "O preço de R$ 11.699,00 já está atualizado e pode mudar?",
-          "answer": "O valor R$ 11.699,00 foi verificado no snapshot mais recente do RadarSmart BR (2026-12-18 12:54 UTC). Lojas alteram estoques e condições Pix/parcelado sem aviso prévio; sempre confira o valor final no carrinho."
-        },
-        {
-          "question": "Este modelo tem 5G e NFC para pagamento por aproximação?",
-          "answer": "Sim, possui suporte a redes 5G. Conta com NFC compatível com carteiras digitais (Google Wallet / Apple Pay)."
-        },
-        {
-          "question": "Vale a pena comprar agora ou esperar baixar mais?",
-          "answer": "No nosso histórico, o menor valor observado foi R$ 11.499,00 e a média é R$ 12.164,38. O preço atual está praticamente no piso histórico."
-        }
-      ]
-    },
-    "status": "expired",
-    "observedAt": "2026-12-18T12:54:36.570Z",
-    "expiredAt": "2026-12-18T22:05:58.604Z",
-    "replacementOfferId": "bemol-178558-178558",
-    "replacementSlug": "apple-iphone-pro-max-nova-geracao-256gb-bemol-178558"
   }
 ]
